@@ -1,0 +1,68 @@
+2025-10-22 11:48:24,252 - __main__ - INFO - ================================================================================
+2025-10-22 11:48:24,252 - __main__ - INFO - 基于ImprovedGLMScorerV2的论文评分系统（测试版本）
+2025-10-22 11:48:24,252 - __main__ - INFO - ================================================================================
+2025-10-22 11:48:24,253 - __main__ - INFO - 加载论文元数据: papers_metadata.json
+2025-10-22 11:48:24,254 - __main__ - INFO - 成功加载 48 篇论文的元数据
+2025-10-22 11:48:24,256 - __main__ - INFO - 论文按类别分组完成（每类最多3篇）:
+2025-10-22 11:48:24,256 - __main__ - INFO -   cs.CV: 3 篇
+2025-10-22 11:48:24,256 - __main__ - INFO -   quant-ph: 1 篇
+2025-10-22 11:48:24,256 - __main__ - INFO -   cs.CL: 1 篇
+2025-10-22 11:48:24,257 - __main__ - INFO - 
+初始化ImprovedGLMScorerV2...
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - ImprovedGLMScorerV2 initialized with model: glm-4
+2025-10-22 11:48:24,257 - __main__ - INFO - 
+开始评分...
+2025-10-22 11:48:24,257 - __main__ - INFO - ================================================================================
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - 开始多子类评分和排序
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - 子类数量: 3
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - 
+============================================================
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - 处理子类: cs.CV (3 篇论文)
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:48:24,257 - improved_glm_scorer_v2 - INFO - [cs.CV] 第1阶段：单篇评分 3 篇论文...
+2025-10-22 11:48:30,163 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Thep-θrelation in mating of trees... WPS=3.22
+2025-10-22 11:48:38,160 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Published as a conference paper at ICLR 2025... WPS=3.62
+2025-10-22 11:48:44,183 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Internal Diffusion Limited Aggregation... WPS=3.51
+2025-10-22 11:48:45,685 - improved_glm_scorer_v2 - INFO - [cs.CV] 第2阶段：成对比较...
+2025-10-22 11:48:45,686 - improved_glm_scorer_v2 - INFO - [cs.CV] 将进行 3 次成对比较...
+2025-10-22 11:48:56,431 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 11:49:08,150 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:49:18,332 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:49:19,834 - improved_glm_scorer_v2 - INFO - [cs.CV] 第3阶段：BTL聚合...
+2025-10-22 11:49:19,836 - improved_glm_scorer_v2 - INFO - BTL收敛于第 9 次迭代
+2025-10-22 11:49:19,840 - improved_glm_scorer_v2 - INFO - 
+============================================================
+2025-10-22 11:49:19,840 - improved_glm_scorer_v2 - INFO - 处理子类: quant-ph (1 篇论文)
+2025-10-22 11:49:19,840 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:49:19,840 - improved_glm_scorer_v2 - INFO - [quant-ph] 第1阶段：单篇评分 1 篇论文...
+2025-10-22 11:49:27,437 - improved_glm_scorer_v2 - INFO - [quant-ph] 单篇评分成功: Decoherence-Aware Entangling and Swapping... WPS=3.71
+2025-10-22 11:49:28,939 - improved_glm_scorer_v2 - INFO - [quant-ph] 第2阶段：成对比较...
+2025-10-22 11:49:28,940 - improved_glm_scorer_v2 - INFO - [quant-ph] 将进行 0 次成对比较...
+2025-10-22 11:49:28,941 - improved_glm_scorer_v2 - INFO - [quant-ph] 第3阶段：BTL聚合...
+2025-10-22 11:49:28,941 - improved_glm_scorer_v2 - INFO - BTL收敛于第 1 次迭代
+2025-10-22 11:49:28,941 - improved_glm_scorer_v2 - INFO - 
+============================================================
+2025-10-22 11:49:28,941 - improved_glm_scorer_v2 - INFO - 处理子类: cs.CL (1 篇论文)
+2025-10-22 11:49:28,944 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:49:28,945 - improved_glm_scorer_v2 - INFO - [cs.CL] 第1阶段：单篇评分 1 篇论文...
+2025-10-22 11:49:35,151 - improved_glm_scorer_v2 - INFO - [cs.CL] 单篇评分成功: LaSeR: Reinforcement Learning with Last-Token Self... WPS=4.19
+2025-10-22 11:49:36,653 - improved_glm_scorer_v2 - INFO - [cs.CL] 第2阶段：成对比较...
+2025-10-22 11:49:36,655 - improved_glm_scorer_v2 - INFO - [cs.CL] 将进行 0 次成对比较...
+2025-10-22 11:49:36,655 - improved_glm_scorer_v2 - INFO - [cs.CL] 第3阶段：BTL聚合...
+2025-10-22 11:49:36,655 - improved_glm_scorer_v2 - INFO - BTL收敛于第 1 次迭代
+2025-10-22 11:49:36,655 - improved_glm_scorer_v2 - INFO - 
+第2步：子类内强制分散...
+2025-10-22 11:49:36,655 - improved_glm_scorer_v2 - INFO - 
+第3步：跨类对齐...
+2025-10-22 11:49:36,656 - improved_glm_scorer_v2 - INFO - 
+第4步：生成全局排名...
+2025-10-22 11:49:36,659 - improved_glm_scorer_v2 - INFO - 
+✅ 多子类评分和排序完成！
+2025-10-22 11:49:36,668 - __main__ - INFO - 评分结果已保存到: scoring_results_test.json
+2025-10-22 11:49:36,672 - __main__ - INFO - 排名报告已保存到: scoring_report_test.txt
+2025-10-22 11:49:36,673 - __main__ - INFO - 
+================================================================================
+2025-10-22 11:49:36,673 - __main__ - INFO - 评分完成！
+2025-10-22 11:49:36,673 - __main__ - INFO - ================================================================================

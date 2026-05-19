@@ -1,0 +1,100 @@
+{
+  "dimension_defs": [
+    {
+      "name": "innovation",
+      "description": "创新性和技术深度的定义",
+      "weight_hint": 0.4
+    },
+    {
+      "name": "algorithm_efficiency",
+      "description": "算法效率和保真度优化的定义",
+      "weight_hint": 0.3
+    },
+    {
+      "name": "theoretical_depth",
+      "description": "理论深度和NP难性证明的定义",
+      "weight_hint": 0.2
+    },
+    {
+      "name": "experiment_reliability",
+      "description": "实验可靠性和验证的定义",
+      "weight_hint": 0.1
+    },
+    {
+      "name": "application_potential",
+      "description": "应用潜力和问题解决的定义",
+      "weight_hint": 0.05
+    },
+    {
+      "name": "methodological_innovation",
+      "description": "方法论创新和双准则近似算法的定义",
+      "weight_hint": 0.05
+    }
+  ],
+  "priority": [
+    "innovation",
+    "algorithm_efficiency",
+    "theoretical_depth",
+    "experiment_reliability",
+    "application_potential",
+    "methodological_innovation"
+  ],
+  "positive_evidence_patterns": {
+    "innovation": [
+      "提出新的量子网络协议或算法",
+      "解决现有问题的创新方法",
+      "在量子计算领域的技术突破"
+    ],
+    "algorithm_efficiency": [
+      "算法优化保真度",
+      "提高算法效率",
+      "算法在实验中表现出色"
+    ],
+    "theoretical_depth": [
+      "NP难性证明",
+      "理论分析深入",
+      "对量子计算理论的贡献"
+    ],
+    "experiment_reliability": [
+      "实验设置详细",
+      "实验结果可靠",
+      "实验验证了算法的有效性"
+    ],
+    "application_potential": [
+      "解决实际问题",
+      "具有实际应用价值",
+      "对量子计算领域的贡献"
+    ],
+    "methodological_innovation": [
+      "提出新的方法论",
+      "双准则近似算法的创新应用",
+      "方法论对量子计算领域的推动"
+    ]
+  },
+  "negative_patterns": {
+    "innovation": [
+      "缺乏创新性，仅是现有方法的改进",
+      "未提出新的量子网络协议或算法"
+    ],
+    "algorithm_efficiency": [
+      "算法效率低",
+      "保真度未得到显著提升"
+    ],
+    "theoretical_depth": [
+      "缺乏理论深度",
+      "未进行NP难性证明"
+    ],
+    "experiment_reliability": [
+      "实验设置不详细",
+      "实验结果不可靠"
+    ],
+    "application_potential": [
+      "缺乏应用潜力",
+      "未解决实际问题"
+    ],
+    "methodological_innovation": [
+      "缺乏方法论创新",
+      "未提出新的方法论"
+    ]
+  }
+}

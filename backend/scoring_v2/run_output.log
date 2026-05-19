@@ -1,0 +1,74 @@
+2025-10-27 07:58:02,670 - __main__ - INFO - Loading paper categories from test_categories.json
+2025-10-27 07:58:02,671 - __main__ - INFO - Found 5 papers across 1 categories
+2025-10-27 07:58:02,671 - __main__ - INFO - Initializing scoring pipeline...
+2025-10-27 07:58:02,674 - __main__ - INFO - Starting scoring pipeline...
+2025-10-27 07:58:02,674 - main - INFO - Starting V2 scoring pipeline for 5 papers
+2025-10-27 07:58:02,674 - main - INFO - Loading existing rubrics...
+2025-10-27 07:58:02,675 - main - INFO - Reading 5 papers...
+2025-10-27 07:58:02,783 - agents.reader - INFO - Extracted from 2510.13683v1.pdf: title=True, abstract=1000 chars, evidence=1039 chars, images=0
+2025-10-27 07:58:02,818 - agents.reader - INFO - Extracted from 2510.13697v1.pdf: title=True, abstract=1000 chars, evidence=764 chars, images=0
+2025-10-27 07:58:02,879 - agents.reader - INFO - Extracted from 2510.13733v1.pdf: title=True, abstract=1000 chars, evidence=460 chars, images=0
+2025-10-27 07:58:02,965 - agents.reader - INFO - Extracted from 2510.14036v1.pdf: title=True, abstract=1000 chars, evidence=1107 chars, images=0
+2025-10-27 07:58:03,027 - agents.reader - INFO - Extracted from 2510.14055v1.pdf: title=True, abstract=1000 chars, evidence=1079 chars, images=0
+2025-10-27 07:58:03,027 - main - INFO - Read 5 papers successfully
+2025-10-27 07:58:03,027 - main - INFO - Scoring all papers...
+2025-10-27 07:58:03,028 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 07:58:03,028 - agents.single_scorer - ERROR - Failed to score paper: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,028 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 07:58:03,028 - agents.single_scorer - ERROR - Failed to score paper: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,028 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 07:58:03,028 - agents.single_scorer - ERROR - Failed to score paper: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,029 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 07:58:03,029 - agents.single_scorer - ERROR - Failed to score paper: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,029 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 07:58:03,029 - agents.single_scorer - ERROR - Failed to score paper: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,029 - main - INFO - Scored 5 papers
+2025-10-27 07:58:03,029 - main - INFO - Category cs.CV: 5 papers
+2025-10-27 07:58:03,029 - main - INFO - Comparing papers within categories...
+2025-10-27 07:58:03,030 - agents.pairwise_referee - INFO - Comparing 2510.13683v1 vs 2510.13697v1
+2025-10-27 07:58:03,030 - agents.pairwise_referee - ERROR - Failed to compare papers: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,030 - agents.pairwise_referee - INFO - Comparing 2510.13697v1 vs 2510.13733v1
+2025-10-27 07:58:03,030 - agents.pairwise_referee - ERROR - Failed to compare papers: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,030 - agents.pairwise_referee - INFO - Comparing 2510.13733v1 vs 2510.14036v1
+2025-10-27 07:58:03,030 - agents.pairwise_referee - ERROR - Failed to compare papers: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,031 - agents.pairwise_referee - INFO - Comparing 2510.14036v1 vs 2510.14055v1
+2025-10-27 07:58:03,031 - agents.pairwise_referee - ERROR - Failed to compare papers: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,031 - agents.listwise_referee - INFO - Ranking group of 5 papers
+2025-10-27 07:58:03,031 - agents.listwise_referee - ERROR - Failed to rank group: GLM_API_KEY is not set in environment
+2025-10-27 07:58:03,031 - main - INFO - Listwise ranking for cs.CV: ['2510.13683v1', '2510.13697v1', '2510.13733v1', '2510.14036v1', '2510.14055v1']
+2025-10-27 07:58:03,031 - main - INFO - Aggregating rankings with BTL...
+2025-10-27 07:58:03,034 - main - INFO - Enforcing score dispersion within categories...
+2025-10-27 07:58:03,034 - main - INFO - Dispersion adjustments for cs.CV: 3 pairs adjusted
+2025-10-27 07:58:03,034 - main - INFO - Aligning scores across categories...
+2025-10-27 07:58:03,035 - agents.rank_aggregator - INFO - Category cs.CV: mean 1.70 → 1.70, std 1.14 → 0.91
+2025-10-27 07:58:03,035 - main - INFO - Generating final results...
+2025-10-27 07:58:03,039 - agents.writer - INFO - Results written to output/test_run_no_vision/glm_ranking_v2.json
+2025-10-27 07:58:03,043 - agents.writer - INFO - Ranking written to output/test_run_no_vision/ranking_v2.txt
+2025-10-27 07:58:03,043 - main - INFO - Pipeline completed. Results: output/test_run_no_vision/glm_ranking_v2.json, Ranking: output/test_run_no_vision/ranking_v2.txt
+2025-10-27 07:58:03,043 - __main__ - INFO - ✓ Pipeline completed successfully!
+2025-10-27 07:58:03,043 - __main__ - INFO - ✓ Processed 5 papers
+2025-10-27 07:58:03,043 - __main__ - INFO - ✓ Output saved to output/test_run_no_vision
+
+================================================================================
+Top 10 Papers:
+================================================================================
+1. [cs.CV] 2510.14055v1
+   Score: 3.44/5.0
+   评分失败，使用默认分数
+
+2. [cs.CV] 2510.14036v1
+   Score: 1.57/5.0
+   评分失败，使用默认分数
+
+3. [cs.CV] 2510.13733v1
+   Score: 1.41/5.0
+   评分失败，使用默认分数
+
+4. [cs.CV] 2510.13697v1
+   Score: 1.32/5.0
+   评分失败，使用默认分数
+
+5. [cs.CV] 2510.13683v1
+   Score: 0.76/5.0
+   评分失败，使用默认分数
+

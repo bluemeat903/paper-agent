@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Database
+*.db
+
+# Data & outputs
+papers/
+papers_extracted/
+output/
+logs/
+old_files_archive/
+test_papers/
+calibration_data.json
+papers_metadata.json
+
+# Archives
+*.zip
+*.tar.gz
+
+# Node
+node_modules/
+
+# General
+.ipynb_checkpoints/
+.claude/
+.env
+venv/
+backend/venv/
+backend/backend/uploads/
+*.pdf
+*.docx
+.pids/
+.paper-agent.pid
+*.backup*
+.archive/

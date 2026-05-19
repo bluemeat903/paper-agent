@@ -1,0 +1,800 @@
+2025-10-27 11:10:07,137 - __main__ - INFO - Loading paper categories from merged_categories.json
+2025-10-27 11:10:07,138 - __main__ - INFO - Found 48 papers across 5 categories
+2025-10-27 11:10:07,138 - __main__ - INFO - Initializing scoring pipeline...
+2025-10-27 11:10:07,142 - __main__ - INFO - Starting scoring pipeline...
+2025-10-27 11:10:07,142 - main - INFO - Starting V2 scoring pipeline for 48 papers
+2025-10-27 11:10:07,142 - main - INFO - Loading existing rubrics...
+2025-10-27 11:10:07,145 - agents.rubric_builder - WARNING - Rubric not found for cs.SE, using default
+2025-10-27 11:10:07,145 - agents.rubric_builder - WARNING - Rubric not found for math.PR, using default
+2025-10-27 11:10:07,145 - main - INFO - Reading 48 papers...
+2025-10-27 11:10:07,312 - agents.reader - INFO - Extracted from 2510.14952v1.pdf: title=True, abstract=1000 chars, evidence=1351 chars, images=0
+2025-10-27 11:10:07,420 - agents.reader - INFO - Extracted from 2510.14919v1.pdf: title=True, abstract=1000 chars, evidence=1335 chars, images=0
+2025-10-27 11:10:07,529 - agents.reader - INFO - Extracted from 2510.14279v1.pdf: title=True, abstract=1000 chars, evidence=434 chars, images=0
+2025-10-27 11:10:07,606 - agents.reader - INFO - Extracted from 2510.14740v1.pdf: title=True, abstract=674 chars, evidence=498 chars, images=0
+2025-10-27 11:10:07,756 - agents.reader - INFO - Extracted from 2510.14943v1.pdf: title=True, abstract=1000 chars, evidence=1427 chars, images=0
+2025-10-27 11:10:07,976 - agents.reader - INFO - Extracted from 2510.14755v1.pdf: title=True, abstract=0 chars, evidence=825 chars, images=0
+2025-10-27 11:10:08,085 - agents.reader - INFO - Extracted from 2510.14913v1.pdf: title=True, abstract=1000 chars, evidence=1297 chars, images=0
+2025-10-27 11:10:08,167 - agents.reader - INFO - Extracted from 2510.14635v1.pdf: title=True, abstract=1000 chars, evidence=1275 chars, images=0
+2025-10-27 11:10:08,240 - agents.reader - INFO - Extracted from 2510.13733v1.pdf: title=True, abstract=1000 chars, evidence=460 chars, images=0
+2025-10-27 11:10:08,368 - agents.reader - INFO - Extracted from 2510.14744v1.pdf: title=True, abstract=0 chars, evidence=988 chars, images=0
+2025-10-27 11:10:08,518 - agents.reader - INFO - Extracted from 2510.14912v1.pdf: title=True, abstract=0 chars, evidence=1252 chars, images=0
+2025-10-27 11:10:08,645 - agents.reader - INFO - Extracted from 2510.14480v1.pdf: title=True, abstract=0 chars, evidence=422 chars, images=0
+2025-10-27 11:10:08,750 - agents.reader - INFO - Extracted from 2510.14979v1.pdf: title=True, abstract=1000 chars, evidence=1328 chars, images=0
+2025-10-27 11:10:08,817 - agents.reader - INFO - Extracted from 2510.14055v1.pdf: title=True, abstract=1000 chars, evidence=1079 chars, images=0
+2025-10-27 11:10:08,884 - agents.reader - INFO - Extracted from 2510.14786v1.pdf: title=True, abstract=1000 chars, evidence=316 chars, images=0
+2025-10-27 11:10:08,969 - agents.reader - INFO - Extracted from 2510.14949v1.pdf: title=True, abstract=1000 chars, evidence=1238 chars, images=0
+2025-10-27 11:10:09,031 - agents.reader - INFO - Extracted from 2510.14971v1.pdf: title=True, abstract=1000 chars, evidence=70 chars, images=0
+2025-10-27 11:10:09,093 - agents.reader - INFO - Extracted from 2510.14153v1.pdf: title=True, abstract=1000 chars, evidence=130 chars, images=0
+2025-10-27 11:10:09,161 - agents.reader - INFO - Extracted from 2510.14625v1.pdf: title=True, abstract=1000 chars, evidence=1099 chars, images=0
+2025-10-27 11:10:09,249 - agents.reader - INFO - Extracted from 2510.14410v1.pdf: title=True, abstract=1000 chars, evidence=0 chars, images=0
+2025-10-27 11:10:09,327 - agents.reader - INFO - Extracted from 2510.14659v1.pdf: title=True, abstract=1000 chars, evidence=0 chars, images=0
+2025-10-27 11:10:09,422 - agents.reader - INFO - Extracted from 2510.14341v1.pdf: title=True, abstract=0 chars, evidence=1350 chars, images=0
+2025-10-27 11:10:09,490 - agents.reader - INFO - Extracted from 2510.14928v1.pdf: title=True, abstract=0 chars, evidence=978 chars, images=0
+2025-10-27 11:10:09,562 - agents.reader - INFO - Extracted from 2510.14972v1.pdf: title=True, abstract=1000 chars, evidence=914 chars, images=0
+2025-10-27 11:10:09,689 - agents.reader - INFO - Extracted from 2510.14958v1.pdf: title=True, abstract=1000 chars, evidence=1399 chars, images=0
+2025-10-27 11:10:09,783 - agents.reader - INFO - Extracted from 2510.13683v1.pdf: title=True, abstract=1000 chars, evidence=1039 chars, images=0
+2025-10-27 11:10:09,825 - agents.reader - INFO - Extracted from 2510.13697v1.pdf: title=True, abstract=1000 chars, evidence=764 chars, images=0
+2025-10-27 11:10:10,003 - agents.reader - INFO - Extracted from 2510.14976v1.pdf: title=True, abstract=1000 chars, evidence=1401 chars, images=0
+2025-10-27 11:10:10,091 - agents.reader - INFO - Extracted from 2510.14968v1.pdf: title=True, abstract=1000 chars, evidence=1380 chars, images=0
+2025-10-27 11:10:10,174 - agents.reader - INFO - Extracted from 2510.14901v1.pdf: title=True, abstract=1000 chars, evidence=1279 chars, images=0
+2025-10-27 11:10:10,234 - agents.reader - INFO - Extracted from 2510.14761v1.pdf: title=True, abstract=0 chars, evidence=1315 chars, images=0
+2025-10-27 11:10:10,297 - agents.reader - INFO - Extracted from 2510.14936v1.pdf: title=True, abstract=1000 chars, evidence=1253 chars, images=0
+2025-10-27 11:10:10,945 - agents.reader - INFO - Extracted from 2510.14739v1.pdf: title=True, abstract=0 chars, evidence=1244 chars, images=0
+2025-10-27 11:10:11,045 - agents.reader - INFO - Extracted from 2510.14679v1.pdf: title=True, abstract=0 chars, evidence=163 chars, images=0
+2025-10-27 11:10:11,111 - agents.reader - INFO - Extracted from 2510.14925v1.pdf: title=True, abstract=1000 chars, evidence=823 chars, images=0
+2025-10-27 11:10:11,332 - agents.reader - INFO - Extracted from 2510.14981v1.pdf: title=True, abstract=1000 chars, evidence=1368 chars, images=0
+2025-10-27 11:10:11,411 - agents.reader - INFO - Extracted from 2510.14384v1.pdf: title=True, abstract=0 chars, evidence=1565 chars, images=0
+2025-10-27 11:10:11,477 - agents.reader - INFO - Extracted from 2510.14284v1.pdf: title=True, abstract=0 chars, evidence=827 chars, images=0
+2025-10-27 11:10:11,597 - agents.reader - INFO - Extracted from 2510.14955v1.pdf: title=True, abstract=1000 chars, evidence=1364 chars, images=0
+2025-10-27 11:10:11,683 - agents.reader - INFO - Extracted from 2510.14811v1.pdf: title=True, abstract=0 chars, evidence=914 chars, images=0
+2025-10-27 11:10:11,758 - agents.reader - INFO - Extracted from 2510.14734v1.pdf: title=True, abstract=1000 chars, evidence=486 chars, images=0
+2025-10-27 11:10:11,858 - agents.reader - INFO - Extracted from 2510.14904v1.pdf: title=True, abstract=1000 chars, evidence=1168 chars, images=0
+2025-10-27 11:10:11,937 - agents.reader - INFO - Extracted from 2510.14798v1.pdf: title=True, abstract=1000 chars, evidence=316 chars, images=0
+2025-10-27 11:10:12,246 - agents.reader - INFO - Extracted from 2510.14813v1.pdf: title=True, abstract=0 chars, evidence=1021 chars, images=0
+2025-10-27 11:10:12,388 - agents.reader - INFO - Extracted from 2510.14961v1.pdf: title=True, abstract=1000 chars, evidence=1153 chars, images=0
+2025-10-27 11:10:12,483 - agents.reader - INFO - Extracted from 2510.14967v1.pdf: title=True, abstract=1000 chars, evidence=984 chars, images=0
+2025-10-27 11:10:12,578 - agents.reader - INFO - Extracted from 2510.14036v1.pdf: title=True, abstract=1000 chars, evidence=1107 chars, images=0
+2025-10-27 11:10:12,752 - agents.reader - INFO - Extracted from 2510.14975v1.pdf: title=True, abstract=1000 chars, evidence=1331 chars, images=0
+2025-10-27 11:10:12,753 - main - INFO - Read 48 papers successfully
+2025-10-27 11:10:12,753 - main - INFO - Scoring all papers...
+2025-10-27 11:10:12,754 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,781 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,789 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,812 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,814 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,839 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,841 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,865 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,866 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,890 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,892 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,917 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,918 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,941 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,943 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,967 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,975 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:12,998 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:12,999 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,023 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,024 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,048 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,050 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,074 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,075 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,100 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,105 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,129 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,130 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,155 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,156 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,179 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,181 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,204 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,205 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,230 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,231 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,255 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,256 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,279 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,280 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,303 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,304 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,328 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,329 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,354 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,355 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,379 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,380 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,405 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,406 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,431 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,432 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,456 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,457 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,482 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,485 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,508 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,510 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,535 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,536 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,561 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,561 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,589 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,590 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,614 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,614 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,639 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,640 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,664 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,665 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,690 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,691 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,716 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,717 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,743 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,743 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,767 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,768 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,793 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,793 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,818 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,820 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,844 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,845 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,870 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,871 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,896 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,897 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,924 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,926 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,950 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,950 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:13,975 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:13,976 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 11:10:14,001 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:16,916 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:16,917 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:16,917 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:16,985 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:16,986 - services.glm_client - INFO - GLM API response received, length: 232
+2025-10-27 11:10:16,986 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,020 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,020 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:17,020 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,065 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,066 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:17,066 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,472 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,473 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:17,473 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,561 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,561 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:17,562 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,562 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,562 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 11:10:17,563 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,702 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,702 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:17,703 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:17,922 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:17,923 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:17,923 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,081 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,082 - services.glm_client - INFO - GLM API response received, length: 271
+2025-10-27 11:10:18,082 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 11:10:18,096 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,096 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:18,096 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,139 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,139 - services.glm_client - INFO - GLM API response received, length: 221
+2025-10-27 11:10:18,139 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,140 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,140 - services.glm_client - INFO - GLM API response received, length: 247
+2025-10-27 11:10:18,141 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,213 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,213 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:18,214 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,239 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,240 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:18,240 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,290 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,290 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:18,290 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,311 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,312 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 11:10:18,312 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,313 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,313 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 11:10:18,313 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,352 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,352 - services.glm_client - INFO - GLM API response received, length: 244
+2025-10-27 11:10:18,353 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,353 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,354 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:18,354 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,443 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,443 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:18,444 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,482 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,482 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:18,482 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,485 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,485 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 11:10:18,485 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,604 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,605 - services.glm_client - INFO - GLM API response received, length: 247
+2025-10-27 11:10:18,605 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,609 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,610 - services.glm_client - INFO - GLM API response received, length: 232
+2025-10-27 11:10:18,610 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,632 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,633 - services.glm_client - INFO - GLM API response received, length: 247
+2025-10-27 11:10:18,633 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,672 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,673 - services.glm_client - INFO - GLM API response received, length: 276
+2025-10-27 11:10:18,673 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 11:10:18,708 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,709 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:18,709 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,821 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,822 - services.glm_client - INFO - GLM API response received, length: 276
+2025-10-27 11:10:18,822 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 11:10:18,876 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,877 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:18,877 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:18,884 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,885 - services.glm_client - INFO - GLM API response received, length: 276
+2025-10-27 11:10:18,885 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 11:10:18,958 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:18,959 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 11:10:18,959 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,178 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,179 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:19,179 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,191 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,192 - services.glm_client - INFO - GLM API response received, length: 246
+2025-10-27 11:10:19,192 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,224 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,225 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 11:10:19,225 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,340 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,341 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:19,341 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,739 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,740 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:19,740 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,753 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,754 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:19,754 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,782 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,783 - services.glm_client - INFO - GLM API response received, length: 221
+2025-10-27 11:10:19,783 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,911 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,912 - services.glm_client - INFO - GLM API response received, length: 221
+2025-10-27 11:10:19,912 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:19,930 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:19,930 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 11:10:19,930 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:20,165 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:20,166 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 11:10:20,166 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:20,298 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:20,299 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:20,299 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:21,021 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:21,022 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 11:10:21,022 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:21,093 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:21,094 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 11:10:21,094 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:21,838 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:21,839 - services.glm_client - INFO - GLM API response received, length: 390
+2025-10-27 11:10:21,839 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 11:10:26,822 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:26,823 - services.glm_client - INFO - GLM API response received, length: 1956
+2025-10-27 11:10:26,823 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:26,858 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:26,859 - services.glm_client - INFO - GLM API response received, length: 2048
+2025-10-27 11:10:26,859 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 11:10:26,860 - main - INFO - Scored 48 papers
+2025-10-27 11:10:26,860 - main - INFO - Category cs.CV: 10 papers
+2025-10-27 11:10:26,860 - main - INFO - Category cs.CL: 8 papers
+2025-10-27 11:10:26,860 - main - INFO - Category cs.SE: 10 papers
+2025-10-27 11:10:26,860 - main - INFO - Category quant-ph: 10 papers
+2025-10-27 11:10:26,860 - main - INFO - Category math.PR: 10 papers
+2025-10-27 11:10:26,860 - main - INFO - Comparing papers within categories...
+2025-10-27 11:10:26,860 - main - INFO - Starting FULL pairwise comparisons for cs.CV: 45 pairs (C(10,2))
+2025-10-27 11:10:26,861 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14936v1
+2025-10-27 11:10:26,886 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:34,025 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:34,026 - services.glm_client - INFO - GLM API response received, length: 495
+2025-10-27 11:10:34,026 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:10:34,026 - main - INFO - [cs.CV] Completed comparison 1/45: 2510.14979v1 vs 2510.14936v1
+2025-10-27 11:10:34,027 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14952v1
+2025-10-27 11:10:34,052 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:40,048 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:40,049 - services.glm_client - INFO - GLM API response received, length: 461
+2025-10-27 11:10:40,049 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:10:40,049 - main - INFO - [cs.CV] Completed comparison 2/45: 2510.14979v1 vs 2510.14952v1
+2025-10-27 11:10:40,050 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14958v1
+2025-10-27 11:10:40,077 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:45,336 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:45,336 - services.glm_client - INFO - GLM API response received, length: 453
+2025-10-27 11:10:45,336 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:10:45,337 - main - INFO - [cs.CV] Completed comparison 3/45: 2510.14979v1 vs 2510.14958v1
+2025-10-27 11:10:45,337 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14976v1
+2025-10-27 11:10:45,363 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:10:53,743 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:10:53,744 - services.glm_client - INFO - GLM API response received, length: 436
+2025-10-27 11:10:53,744 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:10:53,744 - main - INFO - [cs.CV] Completed comparison 4/45: 2510.14979v1 vs 2510.14976v1
+2025-10-27 11:10:53,745 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14968v1
+2025-10-27 11:10:53,771 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:01,085 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:01,086 - services.glm_client - INFO - GLM API response received, length: 579
+2025-10-27 11:11:01,086 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:01,086 - main - INFO - [cs.CV] Completed comparison 5/45: 2510.14979v1 vs 2510.14968v1
+2025-10-27 11:11:01,087 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14981v1
+2025-10-27 11:11:01,113 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:07,580 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:07,581 - services.glm_client - INFO - GLM API response received, length: 442
+2025-10-27 11:11:07,581 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:07,581 - main - INFO - [cs.CV] Completed comparison 6/45: 2510.14979v1 vs 2510.14981v1
+2025-10-27 11:11:07,582 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14955v1
+2025-10-27 11:11:07,608 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:14,700 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:14,701 - services.glm_client - INFO - GLM API response received, length: 439
+2025-10-27 11:11:14,701 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:14,701 - main - INFO - [cs.CV] Completed comparison 7/45: 2510.14979v1 vs 2510.14955v1
+2025-10-27 11:11:14,702 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14904v1
+2025-10-27 11:11:14,727 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:19,532 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:19,533 - services.glm_client - INFO - GLM API response received, length: 437
+2025-10-27 11:11:19,533 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:19,533 - main - INFO - [cs.CV] Completed comparison 8/45: 2510.14979v1 vs 2510.14904v1
+2025-10-27 11:11:19,534 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14975v1
+2025-10-27 11:11:19,558 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:24,975 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:24,976 - services.glm_client - INFO - GLM API response received, length: 439
+2025-10-27 11:11:24,976 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:24,976 - main - INFO - [cs.CV] Completed comparison 9/45: 2510.14979v1 vs 2510.14975v1
+2025-10-27 11:11:24,977 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14952v1
+2025-10-27 11:11:25,003 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:29,953 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:29,954 - services.glm_client - INFO - GLM API response received, length: 425
+2025-10-27 11:11:29,954 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:29,954 - main - INFO - [cs.CV] Completed comparison 10/45: 2510.14936v1 vs 2510.14952v1
+2025-10-27 11:11:29,955 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14958v1
+2025-10-27 11:11:29,980 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:45,644 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:45,644 - services.glm_client - INFO - GLM API response received, length: 510
+2025-10-27 11:11:45,645 - agents.pairwise_referee - INFO - Comparison result (attempt 1): B wins with clear margin
+2025-10-27 11:11:45,645 - main - INFO - [cs.CV] Completed comparison 11/45: 2510.14936v1 vs 2510.14958v1
+2025-10-27 11:11:45,646 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14976v1
+2025-10-27 11:11:45,672 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:52,081 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:52,082 - services.glm_client - INFO - GLM API response received, length: 442
+2025-10-27 11:11:52,082 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:52,082 - main - INFO - [cs.CV] Completed comparison 12/45: 2510.14936v1 vs 2510.14976v1
+2025-10-27 11:11:52,082 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14968v1
+2025-10-27 11:11:52,108 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:11:58,796 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:11:58,797 - services.glm_client - INFO - GLM API response received, length: 511
+2025-10-27 11:11:58,797 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:11:58,797 - main - INFO - [cs.CV] Completed comparison 13/45: 2510.14936v1 vs 2510.14968v1
+2025-10-27 11:11:58,798 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14981v1
+2025-10-27 11:11:58,823 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:04,797 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:04,798 - services.glm_client - INFO - GLM API response received, length: 429
+2025-10-27 11:12:04,798 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:04,798 - main - INFO - [cs.CV] Completed comparison 14/45: 2510.14936v1 vs 2510.14981v1
+2025-10-27 11:12:04,799 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14955v1
+2025-10-27 11:12:04,824 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:09,463 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:09,464 - services.glm_client - INFO - GLM API response received, length: 459
+2025-10-27 11:12:09,464 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:09,464 - main - INFO - [cs.CV] Completed comparison 15/45: 2510.14936v1 vs 2510.14955v1
+2025-10-27 11:12:09,464 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14904v1
+2025-10-27 11:12:09,488 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:15,090 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:15,091 - services.glm_client - INFO - GLM API response received, length: 521
+2025-10-27 11:12:15,091 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:15,091 - main - INFO - [cs.CV] Completed comparison 16/45: 2510.14936v1 vs 2510.14904v1
+2025-10-27 11:12:15,091 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14975v1
+2025-10-27 11:12:15,117 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:20,497 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:20,498 - services.glm_client - INFO - GLM API response received, length: 540
+2025-10-27 11:12:20,498 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:20,498 - main - INFO - [cs.CV] Completed comparison 17/45: 2510.14936v1 vs 2510.14975v1
+2025-10-27 11:12:20,499 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14958v1
+2025-10-27 11:12:20,524 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:25,571 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:25,572 - services.glm_client - INFO - GLM API response received, length: 440
+2025-10-27 11:12:25,572 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:25,572 - main - INFO - [cs.CV] Completed comparison 18/45: 2510.14952v1 vs 2510.14958v1
+2025-10-27 11:12:25,573 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14976v1
+2025-10-27 11:12:25,599 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:30,827 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:30,828 - services.glm_client - INFO - GLM API response received, length: 484
+2025-10-27 11:12:30,828 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:30,828 - main - INFO - [cs.CV] Completed comparison 19/45: 2510.14952v1 vs 2510.14976v1
+2025-10-27 11:12:30,829 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14968v1
+2025-10-27 11:12:30,861 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:35,991 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:35,991 - services.glm_client - INFO - GLM API response received, length: 470
+2025-10-27 11:12:35,992 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:35,992 - main - INFO - [cs.CV] Completed comparison 20/45: 2510.14952v1 vs 2510.14968v1
+2025-10-27 11:12:35,992 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14981v1
+2025-10-27 11:12:36,018 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:42,406 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:42,407 - services.glm_client - INFO - GLM API response received, length: 432
+2025-10-27 11:12:42,407 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:42,407 - main - INFO - [cs.CV] Completed comparison 21/45: 2510.14952v1 vs 2510.14981v1
+2025-10-27 11:12:42,407 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14955v1
+2025-10-27 11:12:42,432 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:51,848 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:51,849 - services.glm_client - INFO - GLM API response received, length: 438
+2025-10-27 11:12:51,849 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:51,849 - main - INFO - [cs.CV] Completed comparison 22/45: 2510.14952v1 vs 2510.14955v1
+2025-10-27 11:12:51,850 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14904v1
+2025-10-27 11:12:51,876 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:12:57,928 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:12:57,929 - services.glm_client - INFO - GLM API response received, length: 510
+2025-10-27 11:12:57,929 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:12:57,929 - main - INFO - [cs.CV] Completed comparison 23/45: 2510.14952v1 vs 2510.14904v1
+2025-10-27 11:12:57,930 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14975v1
+2025-10-27 11:12:57,957 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:04,270 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:04,280 - services.glm_client - INFO - GLM API response received, length: 487
+2025-10-27 11:13:04,280 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:04,280 - main - INFO - [cs.CV] Completed comparison 24/45: 2510.14952v1 vs 2510.14975v1
+2025-10-27 11:13:04,280 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14976v1
+2025-10-27 11:13:04,305 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:12,429 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:12,430 - services.glm_client - INFO - GLM API response received, length: 479
+2025-10-27 11:13:12,431 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:12,431 - main - INFO - [cs.CV] Completed comparison 25/45: 2510.14958v1 vs 2510.14976v1
+2025-10-27 11:13:12,431 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14968v1
+2025-10-27 11:13:12,457 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:18,291 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:18,292 - services.glm_client - INFO - GLM API response received, length: 551
+2025-10-27 11:13:18,292 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:18,292 - main - INFO - [cs.CV] Completed comparison 26/45: 2510.14958v1 vs 2510.14968v1
+2025-10-27 11:13:18,292 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14981v1
+2025-10-27 11:13:18,317 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:24,793 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:24,793 - services.glm_client - INFO - GLM API response received, length: 532
+2025-10-27 11:13:24,794 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:24,794 - main - INFO - [cs.CV] Completed comparison 27/45: 2510.14958v1 vs 2510.14981v1
+2025-10-27 11:13:24,794 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14955v1
+2025-10-27 11:13:24,820 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:31,026 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:31,027 - services.glm_client - INFO - GLM API response received, length: 532
+2025-10-27 11:13:31,027 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:31,028 - main - INFO - [cs.CV] Completed comparison 28/45: 2510.14958v1 vs 2510.14955v1
+2025-10-27 11:13:31,028 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14904v1
+2025-10-27 11:13:31,053 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:37,413 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:37,414 - services.glm_client - INFO - GLM API response received, length: 502
+2025-10-27 11:13:37,414 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:37,414 - main - INFO - [cs.CV] Completed comparison 29/45: 2510.14958v1 vs 2510.14904v1
+2025-10-27 11:13:37,415 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14975v1
+2025-10-27 11:13:37,440 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:42,503 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:42,511 - services.glm_client - INFO - GLM API response received, length: 468
+2025-10-27 11:13:42,511 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:42,512 - main - INFO - [cs.CV] Completed comparison 30/45: 2510.14958v1 vs 2510.14975v1
+2025-10-27 11:13:42,514 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14968v1
+2025-10-27 11:13:42,540 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:48,410 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:48,411 - services.glm_client - INFO - GLM API response received, length: 471
+2025-10-27 11:13:48,411 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:48,411 - main - INFO - [cs.CV] Completed comparison 31/45: 2510.14976v1 vs 2510.14968v1
+2025-10-27 11:13:48,411 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14981v1
+2025-10-27 11:13:48,436 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:13:54,312 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:13:54,313 - services.glm_client - INFO - GLM API response received, length: 491
+2025-10-27 11:13:54,313 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:13:54,314 - main - INFO - [cs.CV] Completed comparison 32/45: 2510.14976v1 vs 2510.14981v1
+2025-10-27 11:13:54,314 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14955v1
+2025-10-27 11:13:54,341 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:00,512 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:00,513 - services.glm_client - INFO - GLM API response received, length: 482
+2025-10-27 11:14:00,513 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:00,514 - main - INFO - [cs.CV] Completed comparison 33/45: 2510.14976v1 vs 2510.14955v1
+2025-10-27 11:14:00,514 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14904v1
+2025-10-27 11:14:00,539 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:05,853 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:05,854 - services.glm_client - INFO - GLM API response received, length: 479
+2025-10-27 11:14:05,854 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:05,854 - main - INFO - [cs.CV] Completed comparison 34/45: 2510.14976v1 vs 2510.14904v1
+2025-10-27 11:14:05,854 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14975v1
+2025-10-27 11:14:05,880 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:14,472 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:14,473 - services.glm_client - INFO - GLM API response received, length: 577
+2025-10-27 11:14:14,473 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:14,473 - main - INFO - [cs.CV] Completed comparison 35/45: 2510.14976v1 vs 2510.14975v1
+2025-10-27 11:14:14,474 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14981v1
+2025-10-27 11:14:14,498 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:19,323 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:19,324 - services.glm_client - INFO - GLM API response received, length: 472
+2025-10-27 11:14:19,324 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:19,324 - main - INFO - [cs.CV] Completed comparison 36/45: 2510.14968v1 vs 2510.14981v1
+2025-10-27 11:14:19,325 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14955v1
+2025-10-27 11:14:19,351 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:24,992 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:24,993 - services.glm_client - INFO - GLM API response received, length: 498
+2025-10-27 11:14:24,993 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:24,993 - main - INFO - [cs.CV] Completed comparison 37/45: 2510.14968v1 vs 2510.14955v1
+2025-10-27 11:14:24,994 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14904v1
+2025-10-27 11:14:25,020 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:30,019 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:30,020 - services.glm_client - INFO - GLM API response received, length: 500
+2025-10-27 11:14:30,020 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:30,020 - main - INFO - [cs.CV] Completed comparison 38/45: 2510.14968v1 vs 2510.14904v1
+2025-10-27 11:14:30,021 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14975v1
+2025-10-27 11:14:30,045 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:36,049 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:36,050 - services.glm_client - INFO - GLM API response received, length: 478
+2025-10-27 11:14:36,050 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:36,050 - main - INFO - [cs.CV] Completed comparison 39/45: 2510.14968v1 vs 2510.14975v1
+2025-10-27 11:14:36,050 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14955v1
+2025-10-27 11:14:36,076 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:40,445 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:40,446 - services.glm_client - INFO - GLM API response received, length: 451
+2025-10-27 11:14:40,447 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:40,447 - main - INFO - [cs.CV] Completed comparison 40/45: 2510.14981v1 vs 2510.14955v1
+2025-10-27 11:14:40,447 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14904v1
+2025-10-27 11:14:40,473 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:47,474 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:47,475 - services.glm_client - INFO - GLM API response received, length: 503
+2025-10-27 11:14:47,475 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:47,475 - main - INFO - [cs.CV] Completed comparison 41/45: 2510.14981v1 vs 2510.14904v1
+2025-10-27 11:14:47,475 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14975v1
+2025-10-27 11:14:47,501 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:52,499 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:52,501 - services.glm_client - INFO - GLM API response received, length: 489
+2025-10-27 11:14:52,501 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:52,501 - main - INFO - [cs.CV] Completed comparison 42/45: 2510.14981v1 vs 2510.14975v1
+2025-10-27 11:14:52,501 - agents.pairwise_referee - INFO - Comparing 2510.14955v1 vs 2510.14904v1
+2025-10-27 11:14:52,526 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:14:58,592 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:14:58,593 - services.glm_client - INFO - GLM API response received, length: 494
+2025-10-27 11:14:58,593 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:14:58,594 - main - INFO - [cs.CV] Completed comparison 43/45: 2510.14955v1 vs 2510.14904v1
+2025-10-27 11:14:58,594 - agents.pairwise_referee - INFO - Comparing 2510.14955v1 vs 2510.14975v1
+2025-10-27 11:14:58,620 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:15:11,348 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:15:11,349 - services.glm_client - INFO - GLM API response received, length: 511
+2025-10-27 11:15:11,349 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:15:11,349 - main - INFO - [cs.CV] Completed comparison 44/45: 2510.14955v1 vs 2510.14975v1
+2025-10-27 11:15:11,350 - agents.pairwise_referee - INFO - Comparing 2510.14904v1 vs 2510.14975v1
+2025-10-27 11:15:11,374 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:15:18,451 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:15:18,452 - services.glm_client - INFO - GLM API response received, length: 561
+2025-10-27 11:15:18,453 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:15:18,453 - main - INFO - [cs.CV] Completed comparison 45/45: 2510.14904v1 vs 2510.14975v1
+2025-10-27 11:15:18,454 - agents.listwise_referee - INFO - Ranking group of 5 papers
+2025-10-27 11:15:18,479 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:15:34,525 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:15:34,527 - services.glm_client - INFO - GLM API response received, length: 924
+2025-10-27 11:15:34,527 - agents.listwise_referee - WARNING - Invalid ranking on attempt 1, retrying...
+2025-10-27 11:15:35,553 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:15:46,687 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:15:46,688 - services.glm_client - INFO - GLM API response received, length: 734
+2025-10-27 11:15:46,688 - agents.listwise_referee - WARNING - Invalid ranking on attempt 2, retrying...
+2025-10-27 11:15:47,716 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:00,154 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:00,155 - services.glm_client - INFO - GLM API response received, length: 737
+2025-10-27 11:16:00,155 - agents.listwise_referee - WARNING - All attempts failed, using fallback
+2025-10-27 11:16:00,155 - main - INFO - Listwise ranking for cs.CV: ['2510.14979v1', '2510.14936v1', '2510.14952v1', '2510.14958v1', '2510.14976v1']
+2025-10-27 11:16:00,156 - main - INFO - Starting FULL pairwise comparisons for cs.CL: 28 pairs (C(8,2))
+2025-10-27 11:16:00,156 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14919v1
+2025-10-27 11:16:00,181 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:07,305 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:07,306 - services.glm_client - INFO - GLM API response received, length: 498
+2025-10-27 11:16:07,306 - agents.pairwise_referee - INFO - Comparison result (attempt 1): B wins with clear margin
+2025-10-27 11:16:07,306 - main - INFO - [cs.CL] Completed comparison 1/28: 2510.14967v1 vs 2510.14919v1
+2025-10-27 11:16:07,307 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14943v1
+2025-10-27 11:16:07,333 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:14,277 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:14,279 - services.glm_client - INFO - GLM API response received, length: 430
+2025-10-27 11:16:14,279 - agents.pairwise_referee - INFO - Comparison result (attempt 1): B wins with clear margin
+2025-10-27 11:16:14,279 - main - INFO - [cs.CL] Completed comparison 2/28: 2510.14967v1 vs 2510.14943v1
+2025-10-27 11:16:14,280 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14913v1
+2025-10-27 11:16:14,317 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:19,323 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:19,324 - services.glm_client - INFO - GLM API response received, length: 469
+2025-10-27 11:16:19,324 - agents.pairwise_referee - INFO - Comparison result (attempt 1): B wins with clear margin
+2025-10-27 11:16:19,324 - main - INFO - [cs.CL] Completed comparison 3/28: 2510.14967v1 vs 2510.14913v1
+2025-10-27 11:16:19,325 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14949v1
+2025-10-27 11:16:19,350 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:25,029 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:25,030 - services.glm_client - INFO - GLM API response received, length: 469
+2025-10-27 11:16:25,030 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:16:25,030 - main - INFO - [cs.CL] Completed comparison 4/28: 2510.14967v1 vs 2510.14949v1
+2025-10-27 11:16:25,031 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14972v1
+2025-10-27 11:16:25,056 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:31,237 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:31,238 - services.glm_client - INFO - GLM API response received, length: 524
+2025-10-27 11:16:31,239 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:16:31,239 - main - INFO - [cs.CL] Completed comparison 5/28: 2510.14967v1 vs 2510.14972v1
+2025-10-27 11:16:31,239 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14901v1
+2025-10-27 11:16:31,263 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:40,803 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:40,804 - services.glm_client - INFO - GLM API response received, length: 462
+2025-10-27 11:16:40,804 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:16:40,804 - main - INFO - [cs.CL] Completed comparison 6/28: 2510.14967v1 vs 2510.14901v1
+2025-10-27 11:16:40,805 - agents.pairwise_referee - INFO - Comparing 2510.14967v1 vs 2510.14925v1
+2025-10-27 11:16:40,831 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:46,519 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:46,520 - services.glm_client - INFO - GLM API response received, length: 487
+2025-10-27 11:16:46,520 - agents.pairwise_referee - INFO - Comparison result (attempt 1): B wins with clear margin
+2025-10-27 11:16:46,521 - main - INFO - [cs.CL] Completed comparison 7/28: 2510.14967v1 vs 2510.14925v1
+2025-10-27 11:16:46,521 - agents.pairwise_referee - INFO - Comparing 2510.14919v1 vs 2510.14943v1
+2025-10-27 11:16:46,545 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:51,674 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:51,686 - services.glm_client - INFO - GLM API response received, length: 472
+2025-10-27 11:16:51,687 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:16:51,687 - main - INFO - [cs.CL] Completed comparison 8/28: 2510.14919v1 vs 2510.14943v1
+2025-10-27 11:16:51,687 - agents.pairwise_referee - INFO - Comparing 2510.14919v1 vs 2510.14913v1
+2025-10-27 11:16:51,711 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:16:57,593 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:16:57,593 - services.glm_client - INFO - GLM API response received, length: 491
+2025-10-27 11:16:57,594 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:16:57,594 - main - INFO - [cs.CL] Completed comparison 9/28: 2510.14919v1 vs 2510.14913v1
+2025-10-27 11:16:57,594 - agents.pairwise_referee - INFO - Comparing 2510.14919v1 vs 2510.14949v1
+2025-10-27 11:16:57,619 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:03,998 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:03,999 - services.glm_client - INFO - GLM API response received, length: 458
+2025-10-27 11:17:03,999 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:03,999 - main - INFO - [cs.CL] Completed comparison 10/28: 2510.14919v1 vs 2510.14949v1
+2025-10-27 11:17:04,000 - agents.pairwise_referee - INFO - Comparing 2510.14919v1 vs 2510.14972v1
+2025-10-27 11:17:04,025 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:15,213 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:15,214 - services.glm_client - INFO - GLM API response received, length: 523
+2025-10-27 11:17:15,215 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:15,215 - main - INFO - [cs.CL] Completed comparison 11/28: 2510.14919v1 vs 2510.14972v1
+2025-10-27 11:17:15,216 - agents.pairwise_referee - INFO - Comparing 2510.14919v1 vs 2510.14901v1
+2025-10-27 11:17:15,241 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:21,387 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:21,388 - services.glm_client - INFO - GLM API response received, length: 482
+2025-10-27 11:17:21,389 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:21,389 - main - INFO - [cs.CL] Completed comparison 12/28: 2510.14919v1 vs 2510.14901v1
+2025-10-27 11:17:21,389 - agents.pairwise_referee - INFO - Comparing 2510.14919v1 vs 2510.14925v1
+2025-10-27 11:17:21,414 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:29,865 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:29,866 - services.glm_client - INFO - GLM API response received, length: 464
+2025-10-27 11:17:29,866 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:29,866 - main - INFO - [cs.CL] Completed comparison 13/28: 2510.14919v1 vs 2510.14925v1
+2025-10-27 11:17:29,867 - agents.pairwise_referee - INFO - Comparing 2510.14943v1 vs 2510.14913v1
+2025-10-27 11:17:29,893 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:35,327 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:35,336 - services.glm_client - INFO - GLM API response received, length: 516
+2025-10-27 11:17:35,336 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:35,336 - main - INFO - [cs.CL] Completed comparison 14/28: 2510.14943v1 vs 2510.14913v1
+2025-10-27 11:17:35,336 - agents.pairwise_referee - INFO - Comparing 2510.14943v1 vs 2510.14949v1
+2025-10-27 11:17:35,362 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:41,701 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:41,702 - services.glm_client - INFO - GLM API response received, length: 561
+2025-10-27 11:17:41,702 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:41,702 - main - INFO - [cs.CL] Completed comparison 15/28: 2510.14943v1 vs 2510.14949v1
+2025-10-27 11:17:41,702 - agents.pairwise_referee - INFO - Comparing 2510.14943v1 vs 2510.14972v1
+2025-10-27 11:17:41,727 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:48,199 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:48,200 - services.glm_client - INFO - GLM API response received, length: 567
+2025-10-27 11:17:48,200 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:48,200 - main - INFO - [cs.CL] Completed comparison 16/28: 2510.14943v1 vs 2510.14972v1
+2025-10-27 11:17:48,201 - agents.pairwise_referee - INFO - Comparing 2510.14943v1 vs 2510.14901v1
+2025-10-27 11:17:48,227 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:17:56,652 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:17:56,653 - services.glm_client - INFO - GLM API response received, length: 580
+2025-10-27 11:17:56,653 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:17:56,653 - main - INFO - [cs.CL] Completed comparison 17/28: 2510.14943v1 vs 2510.14901v1
+2025-10-27 11:17:56,654 - agents.pairwise_referee - INFO - Comparing 2510.14943v1 vs 2510.14925v1
+2025-10-27 11:17:56,679 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:02,099 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:02,100 - services.glm_client - INFO - GLM API response received, length: 479
+2025-10-27 11:18:02,100 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:02,100 - main - INFO - [cs.CL] Completed comparison 18/28: 2510.14943v1 vs 2510.14925v1
+2025-10-27 11:18:02,101 - agents.pairwise_referee - INFO - Comparing 2510.14913v1 vs 2510.14949v1
+2025-10-27 11:18:02,128 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:09,914 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:09,915 - services.glm_client - INFO - GLM API response received, length: 536
+2025-10-27 11:18:09,915 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:09,915 - main - INFO - [cs.CL] Completed comparison 19/28: 2510.14913v1 vs 2510.14949v1
+2025-10-27 11:18:09,916 - agents.pairwise_referee - INFO - Comparing 2510.14913v1 vs 2510.14972v1
+2025-10-27 11:18:09,942 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:16,014 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:16,022 - services.glm_client - INFO - GLM API response received, length: 542
+2025-10-27 11:18:16,022 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:16,022 - main - INFO - [cs.CL] Completed comparison 20/28: 2510.14913v1 vs 2510.14972v1
+2025-10-27 11:18:16,024 - agents.pairwise_referee - INFO - Comparing 2510.14913v1 vs 2510.14901v1
+2025-10-27 11:18:16,050 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:21,240 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:21,241 - services.glm_client - INFO - GLM API response received, length: 468
+2025-10-27 11:18:21,242 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:21,242 - main - INFO - [cs.CL] Completed comparison 21/28: 2510.14913v1 vs 2510.14901v1
+2025-10-27 11:18:21,242 - agents.pairwise_referee - INFO - Comparing 2510.14913v1 vs 2510.14925v1
+2025-10-27 11:18:21,268 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:28,319 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:28,320 - services.glm_client - INFO - GLM API response received, length: 486
+2025-10-27 11:18:28,320 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:28,320 - main - INFO - [cs.CL] Completed comparison 22/28: 2510.14913v1 vs 2510.14925v1
+2025-10-27 11:18:28,320 - agents.pairwise_referee - INFO - Comparing 2510.14949v1 vs 2510.14972v1
+2025-10-27 11:18:28,345 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:36,306 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:36,308 - services.glm_client - INFO - GLM API response received, length: 536
+2025-10-27 11:18:36,308 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:36,308 - main - INFO - [cs.CL] Completed comparison 23/28: 2510.14949v1 vs 2510.14972v1
+2025-10-27 11:18:36,308 - agents.pairwise_referee - INFO - Comparing 2510.14949v1 vs 2510.14901v1
+2025-10-27 11:18:36,333 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:44,193 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:44,194 - services.glm_client - INFO - GLM API response received, length: 491
+2025-10-27 11:18:44,194 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:44,194 - main - INFO - [cs.CL] Completed comparison 24/28: 2510.14949v1 vs 2510.14901v1
+2025-10-27 11:18:44,195 - agents.pairwise_referee - INFO - Comparing 2510.14949v1 vs 2510.14925v1
+2025-10-27 11:18:44,219 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:48,271 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:48,272 - services.glm_client - INFO - GLM API response received, length: 432
+2025-10-27 11:18:48,272 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:48,272 - main - INFO - [cs.CL] Completed comparison 25/28: 2510.14949v1 vs 2510.14925v1
+2025-10-27 11:18:48,273 - agents.pairwise_referee - INFO - Comparing 2510.14972v1 vs 2510.14901v1
+2025-10-27 11:18:48,298 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:18:56,172 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:18:56,181 - services.glm_client - INFO - GLM API response received, length: 496
+2025-10-27 11:18:56,181 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:18:56,181 - main - INFO - [cs.CL] Completed comparison 26/28: 2510.14972v1 vs 2510.14901v1
+2025-10-27 11:18:56,182 - agents.pairwise_referee - INFO - Comparing 2510.14972v1 vs 2510.14925v1
+2025-10-27 11:18:56,207 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:19:04,516 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:19:04,516 - services.glm_client - INFO - GLM API response received, length: 507
+2025-10-27 11:19:04,517 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:19:04,517 - main - INFO - [cs.CL] Completed comparison 27/28: 2510.14972v1 vs 2510.14925v1
+2025-10-27 11:19:04,517 - agents.pairwise_referee - INFO - Comparing 2510.14901v1 vs 2510.14925v1
+2025-10-27 11:19:04,543 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:19:11,517 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:19:11,518 - services.glm_client - INFO - GLM API response received, length: 462
+2025-10-27 11:19:11,518 - agents.pairwise_referee - INFO - Comparison result (attempt 1): B wins with clear margin
+2025-10-27 11:19:11,518 - main - INFO - [cs.CL] Completed comparison 28/28: 2510.14901v1 vs 2510.14925v1
+2025-10-27 11:19:11,519 - agents.listwise_referee - INFO - Ranking group of 5 papers
+2025-10-27 11:19:11,546 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:19:24,150 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:19:24,151 - services.glm_client - INFO - GLM API response received, length: 812
+2025-10-27 11:19:24,151 - agents.listwise_referee - WARNING - Invalid ranking on attempt 1, retrying...
+2025-10-27 11:19:25,178 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:19:42,680 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:19:42,681 - services.glm_client - INFO - GLM API response received, length: 819
+2025-10-27 11:19:42,681 - agents.listwise_referee - WARNING - Invalid ranking on attempt 2, retrying...
+2025-10-27 11:19:43,706 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:19:59,169 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:19:59,170 - services.glm_client - INFO - GLM API response received, length: 795
+2025-10-27 11:19:59,170 - agents.listwise_referee - WARNING - All attempts failed, using fallback
+2025-10-27 11:19:59,170 - main - INFO - Listwise ranking for cs.CL: ['2510.14967v1', '2510.14919v1', '2510.14943v1', '2510.14913v1', '2510.14949v1']
+2025-10-27 11:19:59,170 - main - INFO - Starting FULL pairwise comparisons for cs.SE: 45 pairs (C(10,2))
+2025-10-27 11:19:59,171 - agents.pairwise_referee - INFO - Comparing 2510.14279v1 vs 2510.14635v1
+2025-10-27 11:19:59,195 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:20:06,295 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:20:06,296 - services.glm_client - INFO - GLM API response received, length: 440
+2025-10-27 11:20:06,296 - agents.pairwise_referee - INFO - Comparison result (attempt 1): A wins with clear margin
+2025-10-27 11:20:06,296 - main - INFO - [cs.SE] Completed comparison 1/45: 2510.14279v1 vs 2510.14635v1
+2025-10-27 11:20:06,297 - __main__ - ERROR - ✗ Pipeline failed: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/run_scoring_v2.py", line 102, in main
+    results = await pipeline.run(
+              ^^^^^^^^^^^^^^^^^^^
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/main.py", line 113, in run
+    await self._compare_within_categories()
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/main.py", line 228, in _compare_within_categories
+    await self._pairwise_comparisons(category, paper_ids, rubric)
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/main.py", line 265, in _pairwise_comparisons
+    result = await referee.compare(paper_A, paper_B, max_retries=3)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/agents/pairwise_referee.py", line 87, in compare
+    user_message = self._build_user_message(template, paper_A, paper_B)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/agents/pairwise_referee.py", line 176, in _build_user_message
+    **摘要**：{paper_B.get('abstract', 'N/A')[:500]}
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+TypeError: 'NoneType' object is not subscriptable

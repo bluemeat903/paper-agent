@@ -1,0 +1,815 @@
+2025-10-27 09:03:57,888 - __main__ - INFO - Loading paper categories from all_papers_categories.json
+2025-10-27 09:03:57,889 - __main__ - INFO - Found 48 papers across 5 categories
+2025-10-27 09:03:57,889 - __main__ - INFO - Initializing scoring pipeline...
+2025-10-27 09:03:57,892 - __main__ - INFO - Starting scoring pipeline...
+2025-10-27 09:03:57,892 - main - INFO - Starting V2 scoring pipeline for 48 papers
+2025-10-27 09:03:57,892 - main - INFO - Loading existing rubrics...
+2025-10-27 09:03:57,892 - agents.rubric_builder - WARNING - Rubric not found for cs.SE, using default
+2025-10-27 09:03:57,894 - agents.rubric_builder - WARNING - Rubric not found for math.PR, using default
+2025-10-27 09:03:57,894 - main - INFO - Reading 48 papers...
+2025-10-27 09:03:58,066 - agents.reader - INFO - Extracted from 2510.14979v1.pdf: title=True, abstract=1000 chars, evidence=1328 chars, images=0
+2025-10-27 09:03:58,227 - agents.reader - INFO - Extracted from 2510.14955v1.pdf: title=True, abstract=1000 chars, evidence=1364 chars, images=0
+2025-10-27 09:03:58,349 - agents.reader - INFO - Extracted from 2510.14958v1.pdf: title=True, abstract=1000 chars, evidence=1399 chars, images=0
+2025-10-27 09:03:58,567 - agents.reader - INFO - Extracted from 2510.14981v1.pdf: title=True, abstract=1000 chars, evidence=1368 chars, images=0
+2025-10-27 09:03:58,654 - agents.reader - INFO - Extracted from 2510.14949v1.pdf: title=True, abstract=1000 chars, evidence=1238 chars, images=0
+2025-10-27 09:03:58,750 - agents.reader - INFO - Extracted from 2510.14904v1.pdf: title=True, abstract=1000 chars, evidence=1168 chars, images=0
+2025-10-27 09:03:58,832 - agents.reader - INFO - Extracted from 2510.14968v1.pdf: title=True, abstract=1000 chars, evidence=1380 chars, images=0
+2025-10-27 09:03:58,983 - agents.reader - INFO - Extracted from 2510.14975v1.pdf: title=True, abstract=1000 chars, evidence=1331 chars, images=0
+2025-10-27 09:03:59,083 - agents.reader - INFO - Extracted from 2510.14952v1.pdf: title=True, abstract=1000 chars, evidence=1351 chars, images=0
+2025-10-27 09:03:59,201 - agents.reader - INFO - Extracted from 2510.14976v1.pdf: title=True, abstract=1000 chars, evidence=1401 chars, images=0
+2025-10-27 09:03:59,268 - agents.reader - INFO - Extracted from 2510.14284v1.pdf: title=True, abstract=0 chars, evidence=827 chars, images=0
+2025-10-27 09:03:59,339 - agents.reader - INFO - Extracted from 2510.14055v1.pdf: title=True, abstract=1000 chars, evidence=1079 chars, images=0
+2025-10-27 09:03:59,420 - agents.reader - INFO - Extracted from 2510.14798v1.pdf: title=True, abstract=1000 chars, evidence=316 chars, images=0
+2025-10-27 09:03:59,517 - agents.reader - INFO - Extracted from 2510.13683v1.pdf: title=True, abstract=1000 chars, evidence=1039 chars, images=0
+2025-10-27 09:03:59,611 - agents.reader - INFO - Extracted from 2510.14659v1.pdf: title=True, abstract=1000 chars, evidence=0 chars, images=0
+2025-10-27 09:03:59,675 - agents.reader - INFO - Extracted from 2510.13733v1.pdf: title=True, abstract=1000 chars, evidence=460 chars, images=0
+2025-10-27 09:03:59,750 - agents.reader - INFO - Extracted from 2510.14786v1.pdf: title=True, abstract=1000 chars, evidence=316 chars, images=0
+2025-10-27 09:03:59,830 - agents.reader - INFO - Extracted from 2510.14734v1.pdf: title=True, abstract=1000 chars, evidence=486 chars, images=0
+2025-10-27 09:03:59,920 - agents.reader - INFO - Extracted from 2510.14410v1.pdf: title=True, abstract=1000 chars, evidence=0 chars, images=0
+2025-10-27 09:03:59,986 - agents.reader - INFO - Extracted from 2510.14153v1.pdf: title=True, abstract=1000 chars, evidence=130 chars, images=0
+2025-10-27 09:04:00,673 - agents.reader - INFO - Extracted from 2510.14739v1.pdf: title=True, abstract=0 chars, evidence=1244 chars, images=0
+2025-10-27 09:04:00,793 - agents.reader - INFO - Extracted from 2510.14744v1.pdf: title=True, abstract=0 chars, evidence=988 chars, images=0
+2025-10-27 09:04:00,883 - agents.reader - INFO - Extracted from 2510.14811v1.pdf: title=True, abstract=0 chars, evidence=914 chars, images=0
+2025-10-27 09:04:01,028 - agents.reader - INFO - Extracted from 2510.14912v1.pdf: title=True, abstract=0 chars, evidence=1252 chars, images=0
+2025-10-27 09:04:01,228 - agents.reader - INFO - Extracted from 2510.14755v1.pdf: title=True, abstract=0 chars, evidence=825 chars, images=0
+2025-10-27 09:04:01,563 - agents.reader - INFO - Extracted from 2510.14813v1.pdf: title=True, abstract=0 chars, evidence=1021 chars, images=0
+2025-10-27 09:04:01,630 - agents.reader - INFO - Extracted from 2510.14740v1.pdf: title=True, abstract=674 chars, evidence=498 chars, images=0
+2025-10-27 09:04:01,694 - agents.reader - INFO - Extracted from 2510.14761v1.pdf: title=True, abstract=0 chars, evidence=1315 chars, images=0
+2025-10-27 09:04:01,795 - agents.reader - INFO - Extracted from 2510.14679v1.pdf: title=True, abstract=0 chars, evidence=163 chars, images=0
+2025-10-27 09:04:01,859 - agents.reader - INFO - Extracted from 2510.14971v1.pdf: title=True, abstract=1000 chars, evidence=70 chars, images=0
+2025-10-27 09:04:01,952 - agents.reader - INFO - Extracted from 2510.14036v1.pdf: title=True, abstract=1000 chars, evidence=1107 chars, images=0
+2025-10-27 09:04:02,055 - agents.reader - INFO - Extracted from 2510.14279v1.pdf: title=True, abstract=1000 chars, evidence=434 chars, images=0
+2025-10-27 09:04:02,128 - agents.reader - INFO - Extracted from 2510.14635v1.pdf: title=True, abstract=1000 chars, evidence=1275 chars, images=0
+2025-10-27 09:04:02,165 - agents.reader - INFO - Extracted from 2510.13697v1.pdf: title=True, abstract=1000 chars, evidence=764 chars, images=0
+2025-10-27 09:04:02,231 - agents.reader - INFO - Extracted from 2510.14928v1.pdf: title=True, abstract=0 chars, evidence=978 chars, images=0
+2025-10-27 09:04:02,330 - agents.reader - INFO - Extracted from 2510.14341v1.pdf: title=True, abstract=0 chars, evidence=1350 chars, images=0
+2025-10-27 09:04:02,421 - agents.reader - INFO - Extracted from 2510.14480v1.pdf: title=True, abstract=0 chars, evidence=422 chars, images=0
+2025-10-27 09:04:02,492 - agents.reader - INFO - Extracted from 2510.14972v1.pdf: title=True, abstract=1000 chars, evidence=914 chars, images=0
+2025-10-27 09:04:02,573 - agents.reader - INFO - Extracted from 2510.14384v1.pdf: title=True, abstract=0 chars, evidence=1565 chars, images=0
+2025-10-27 09:04:02,643 - agents.reader - INFO - Extracted from 2510.14625v1.pdf: title=True, abstract=1000 chars, evidence=1099 chars, images=0
+2025-10-27 09:04:02,723 - agents.reader - INFO - Extracted from 2510.14901v1.pdf: title=True, abstract=1000 chars, evidence=1279 chars, images=0
+2025-10-27 09:04:02,813 - agents.reader - INFO - Extracted from 2510.14913v1.pdf: title=True, abstract=1000 chars, evidence=1297 chars, images=0
+2025-10-27 09:04:02,957 - agents.reader - INFO - Extracted from 2510.14943v1.pdf: title=True, abstract=1000 chars, evidence=1427 chars, images=0
+2025-10-27 09:04:03,053 - agents.reader - INFO - Extracted from 2510.14967v1.pdf: title=True, abstract=1000 chars, evidence=984 chars, images=0
+2025-10-27 09:04:03,147 - agents.reader - INFO - Extracted from 2510.14919v1.pdf: title=True, abstract=1000 chars, evidence=1335 chars, images=0
+2025-10-27 09:04:03,299 - agents.reader - INFO - Extracted from 2510.14961v1.pdf: title=True, abstract=1000 chars, evidence=1153 chars, images=0
+2025-10-27 09:04:03,366 - agents.reader - INFO - Extracted from 2510.14925v1.pdf: title=True, abstract=1000 chars, evidence=823 chars, images=0
+2025-10-27 09:04:03,427 - agents.reader - INFO - Extracted from 2510.14936v1.pdf: title=True, abstract=1000 chars, evidence=1253 chars, images=0
+2025-10-27 09:04:03,427 - main - INFO - Read 48 papers successfully
+2025-10-27 09:04:03,427 - main - INFO - Scoring all papers...
+2025-10-27 09:04:03,429 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,460 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,467 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,493 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,494 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,519 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,520 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,545 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,546 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,571 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,572 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,597 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,597 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,622 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,623 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,651 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,655 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,682 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,682 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,708 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,710 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,736 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,736 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,762 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,763 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,788 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,789 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,815 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,816 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,841 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,841 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,868 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,868 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,894 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,895 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,921 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,921 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,948 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,948 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:03,974 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:03,975 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,002 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,002 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,029 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,029 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,054 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,055 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,080 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,081 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,108 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,109 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,135 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,136 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,159 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,160 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,186 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,187 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,212 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,213 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,238 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,239 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,265 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,265 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,292 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,293 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,319 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,320 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,347 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,347 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,372 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,373 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,399 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,400 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,428 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,429 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,454 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,455 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,480 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,481 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,506 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,507 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,532 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,533 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,559 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,560 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,588 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,589 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,616 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,617 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,646 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,647 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,674 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,675 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,701 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:04,702 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 09:04:04,727 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:04:20,515 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,515 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,516 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,516 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,518 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,518 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,520 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,520 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,521 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,522 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,523 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,523 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,525 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,525 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,526 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,526 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,527 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,528 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,529 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,529 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,530 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,530 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,531 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,532 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,533 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,533 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,535 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,535 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,536 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,537 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,538 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,538 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,540 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,540 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,542 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,542 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,543 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,543 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,545 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,545 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,546 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,546 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,547 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,547 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,549 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,549 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,551 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,551 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,552 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,553 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,554 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,554 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,556 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,556 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,558 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,558 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,559 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,559 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,560 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,561 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,562 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,562 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,564 - services.glm_client - ERROR - GLM API error: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:20,564 - agents.single_scorer - ERROR - Failed to score paper: [Errno -3] Temporary failure in name resolution
+2025-10-27 09:04:23,671 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:23,672 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:23,672 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:23,808 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:23,809 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 09:04:23,809 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:23,871 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:23,872 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 09:04:23,872 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:23,962 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:23,963 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 09:04:23,963 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,017 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,018 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 09:04:24,018 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,091 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,091 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:24,091 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,562 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,563 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:24,563 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,576 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,577 - services.glm_client - INFO - GLM API response received, length: 221
+2025-10-27 09:04:24,577 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,702 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,703 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 09:04:24,703 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,815 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,816 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:24,816 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:24,980 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:24,982 - services.glm_client - INFO - GLM API response received, length: 221
+2025-10-27 09:04:24,982 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:25,029 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:25,030 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:25,030 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:25,316 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:25,318 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:25,318 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:25,731 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:25,732 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 09:04:25,732 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:26,141 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:26,142 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 09:04:26,142 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:47,088 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:04:47,089 - services.glm_client - INFO - GLM API response received, length: 1819
+2025-10-27 09:04:47,090 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 09:04:47,090 - main - INFO - Scored 48 papers
+2025-10-27 09:04:47,090 - main - INFO - Category cs.CV: 9 papers
+2025-10-27 09:04:47,090 - main - INFO - Category cs.SE: 12 papers
+2025-10-27 09:04:47,090 - main - INFO - Category math.PR: 10 papers
+2025-10-27 09:04:47,090 - main - INFO - Category quant-ph: 10 papers
+2025-10-27 09:04:47,090 - main - INFO - Category cs.CL: 7 papers
+2025-10-27 09:04:47,090 - main - INFO - Comparing papers within categories...
+2025-10-27 09:04:47,090 - main - INFO - Starting pairwise comparisons for cs.CV: 8 pairs
+2025-10-27 09:04:47,090 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14955v1
+2025-10-27 09:04:47,116 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:05:13,739 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:05:13,741 - services.glm_client - INFO - GLM API response received, length: 3853
+2025-10-27 09:05:13,741 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:05:13,741 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:05:14,772 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:05:43,524 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:05:43,525 - services.glm_client - INFO - GLM API response received, length: 3879
+2025-10-27 09:05:43,525 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:05:43,525 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:05:44,554 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:06:08,884 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:06:08,885 - services.glm_client - INFO - GLM API response received, length: 3859
+2025-10-27 09:06:08,886 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:06:08,886 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:06:08,886 - main - INFO - Completed comparison 1/8: 2510.14979v1 vs 2510.14955v1
+2025-10-27 09:06:08,887 - agents.pairwise_referee - INFO - Comparing 2510.14955v1 vs 2510.14958v1
+2025-10-27 09:06:08,914 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:06:42,410 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:06:42,411 - services.glm_client - INFO - GLM API response received, length: 6001
+2025-10-27 09:06:42,411 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:06:42,411 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:06:43,438 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:07:22,309 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:07:22,310 - services.glm_client - INFO - GLM API response received, length: 6334
+2025-10-27 09:07:22,311 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:07:22,311 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:07:23,339 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:07:53,882 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:07:53,883 - services.glm_client - INFO - GLM API response received, length: 3752
+2025-10-27 09:07:53,883 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:07:53,883 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:07:53,884 - main - INFO - Completed comparison 2/8: 2510.14955v1 vs 2510.14958v1
+2025-10-27 09:07:53,884 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14981v1
+2025-10-27 09:07:53,910 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:08:15,577 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:08:15,609 - services.glm_client - INFO - GLM API response received, length: 3235
+2025-10-27 09:08:15,610 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:08:15,610 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:08:16,638 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:08:38,958 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:08:38,959 - services.glm_client - INFO - GLM API response received, length: 3235
+2025-10-27 09:08:38,960 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:08:38,960 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:08:39,987 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:08:59,901 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:08:59,902 - services.glm_client - INFO - GLM API response received, length: 3108
+2025-10-27 09:08:59,902 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:08:59,902 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:08:59,902 - main - INFO - Completed comparison 3/8: 2510.14958v1 vs 2510.14981v1
+2025-10-27 09:08:59,903 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14949v1
+2025-10-27 09:08:59,929 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:09:11,010 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:09:11,011 - services.glm_client - INFO - GLM API response received, length: 2055
+2025-10-27 09:09:11,011 - services.glm_client - ERROR - Failed to parse JSON. Raw response: ```json
+{
+  "comparison_result": {
+    "paper_a": {
+      "title": "Preprint - Under Review",
+      "strengths": {
+        "architecture_innovation": "slight",
+        "methodological_innovation": "slight",
+        "technical_depth": "slight",
+        "practicality": "slight",
+        "evidence_quality": "slight",
+        "ethics_and_responsibility": "slight"
+      },
+      "evidence": [
+        "The method is particularly suitable for 3D and multiview editing, which is a clear innovation in architecture.",
+        "The paper leverages pre-trained 2D image editing models for 3D editing, which is a methodological innovation.",
+        "The paper discusses the optimization process and instability issues, indicating a depth in technical understanding."
+      }
+    },
+    "paper_b": {
+      "title": "DIALECTGEN: BENCHMARKING AND IMPROVING DI-",
+      "strengths": {
+        "architecture_innovation": "clear",
+        "methodological_innovation": "clear",
+        "technical_depth": "clear",
+        "practicality": "clear",
+        "evidence_quality": "clear",
+        "ethics_and_responsibility": "clear"
+      },
+      "evidence": [
+        "The paper constructs a new large-scale benchmark for dialectal language, which is a significant architectural innovation.",
+        "The proposed mitigation strategy focuses on updating the text encoder(s), which is a methodological innovation.",
+        "The paper introduces a Dialect Learning loss, indicating a depth in technical understanding and practical application."
+      }
+    },
+    "overall_comparison": {
+      "gap_level": "strong",
+      "reasons": [
+        "Paper B demonstrates a clear architectural innovation with the creation of a new large-scale benchmark for dialectal language.",
+        "Paper B introduces a novel methodological innovation with the proposed mitigation strategy for dialectal robustness.",
+        "Paper B shows a stronger technical depth with the introduction of the Dialect Learning loss and its application in practical scenarios."
+      ]
+    }
+  }
+}
+```
+2025-10-27 09:09:11,011 - services.glm_client - ERROR - Extracted JSON: {
+  "comparison_result": {
+    "paper_a": {
+      "title": "Preprint - Under Review",
+      "strengths": {
+        "architecture_innovation": "slight",
+        "methodological_innovation": "slight",
+        "technical_depth": "slight",
+        "practicality": "slight",
+        "evidence_quality": "slight",
+        "ethics_and_responsibility": "slight"
+      },
+      "evidence": [
+        "The method is particularly suitable for 3D and multiview editing, which is a clear innovation in architecture.",
+        "The paper leverages pre-trained 2D image editing models for 3D editing, which is a methodological innovation.",
+        "The paper discusses the optimization process and instability issues, indicating a depth in technical understanding."
+      }
+    },
+    "paper_b": {
+      "title": "DIALECTGEN: BENCHMARKING AND IMPROVING DI-",
+      "strengths": {
+        "architecture_innovation": "clear",
+        "methodological_innovation": "clear",
+        "technical_depth": "clear",
+        "practicality": "clear",
+        "evidence_quality": "clear",
+        "ethics_and_responsibility": "clear"
+      },
+      "evidence": [
+        "The paper constructs a new large-scale benchmark for dialectal language, which is a significant architectural innovation.",
+        "The proposed mitigation strategy focuses on updating the text encoder(s), which is a methodological innovation.",
+        "The paper introduces a Dialect Learning loss, indicating a depth in technical understanding and practical application."
+      }
+    },
+    "overall_comparison": {
+      "gap_level": "strong",
+      "reasons": [
+        "Paper B demonstrates a clear architectural innovation with the creation of a new large-scale benchmark for dialectal language.",
+        "Paper B introduces a novel methodological innovation with the proposed mitigation strategy for dialectal robustness.",
+        "Paper B shows a stronger technical depth with the introduction of the Dialect Learning loss and its application in practical scenarios."
+      ]
+    }
+  }
+}
+2025-10-27 09:09:11,011 - services.glm_client - ERROR - JSON parse error: Expecting ',' delimiter: line 17 column 7 (char 758)
+2025-10-27 09:09:11,011 - agents.pairwise_referee - WARNING - Attempt 1 failed: Expecting ',' delimiter: line 17 column 7 (char 758), retrying...
+2025-10-27 09:09:13,041 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:09:38,683 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:09:38,684 - services.glm_client - INFO - GLM API response received, length: 3991
+2025-10-27 09:09:38,684 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:09:38,684 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:09:39,712 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:10:10,209 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:10:10,210 - services.glm_client - INFO - GLM API response received, length: 3991
+2025-10-27 09:10:10,210 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:10:10,210 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:10:10,210 - main - INFO - Completed comparison 4/8: 2510.14981v1 vs 2510.14949v1
+2025-10-27 09:10:10,211 - agents.pairwise_referee - INFO - Comparing 2510.14949v1 vs 2510.14904v1
+2025-10-27 09:10:10,239 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:10:37,191 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:10:37,192 - services.glm_client - INFO - GLM API response received, length: 3968
+2025-10-27 09:10:37,192 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:10:37,192 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:10:38,219 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:11:05,729 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:11:05,730 - services.glm_client - INFO - GLM API response received, length: 3980
+2025-10-27 09:11:05,731 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:11:05,731 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:11:06,761 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:11:34,850 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:11:34,851 - services.glm_client - INFO - GLM API response received, length: 3927
+2025-10-27 09:11:34,852 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:11:34,852 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:11:34,852 - main - INFO - Completed comparison 5/8: 2510.14949v1 vs 2510.14904v1
+2025-10-27 09:11:34,852 - agents.pairwise_referee - INFO - Comparing 2510.14904v1 vs 2510.14968v1
+2025-10-27 09:11:34,880 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:11:55,043 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:11:55,044 - services.glm_client - INFO - GLM API response received, length: 2609
+2025-10-27 09:11:55,044 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:11:55,044 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:11:56,073 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:12:13,786 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:12:13,787 - services.glm_client - INFO - GLM API response received, length: 2678
+2025-10-27 09:12:13,787 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:12:13,787 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:12:14,816 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:12:33,631 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:12:33,632 - services.glm_client - INFO - GLM API response received, length: 2673
+2025-10-27 09:12:33,632 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:12:33,632 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:12:33,632 - main - INFO - Completed comparison 6/8: 2510.14904v1 vs 2510.14968v1
+2025-10-27 09:12:33,632 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14975v1
+2025-10-27 09:12:33,660 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:12:56,573 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:12:56,574 - services.glm_client - INFO - GLM API response received, length: 4236
+2025-10-27 09:12:56,574 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:12:56,574 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:12:57,604 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:13:23,958 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:13:23,959 - services.glm_client - INFO - GLM API response received, length: 4525
+2025-10-27 09:13:23,959 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:13:23,959 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:13:24,988 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:13:38,481 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:13:38,483 - services.glm_client - INFO - GLM API response received, length: 2019
+2025-10-27 09:13:38,483 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:13:38,483 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:13:38,483 - main - INFO - Completed comparison 7/8: 2510.14968v1 vs 2510.14975v1
+2025-10-27 09:13:38,484 - agents.pairwise_referee - INFO - Comparing 2510.14975v1 vs 2510.14976v1
+2025-10-27 09:13:38,510 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:14:06,590 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:14:06,592 - services.glm_client - INFO - GLM API response received, length: 2925
+2025-10-27 09:14:06,592 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:14:06,592 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:14:07,621 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:14:27,845 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:14:27,847 - services.glm_client - INFO - GLM API response received, length: 3157
+2025-10-27 09:14:27,847 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:14:27,847 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:14:28,877 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:14:51,095 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:14:51,096 - services.glm_client - INFO - GLM API response received, length: 3158
+2025-10-27 09:14:51,097 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:14:51,097 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:14:51,097 - main - INFO - Completed comparison 8/8: 2510.14975v1 vs 2510.14976v1
+2025-10-27 09:14:51,098 - agents.listwise_referee - INFO - Ranking group of 5 papers
+2025-10-27 09:14:51,124 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:15:03,338 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:15:03,339 - services.glm_client - INFO - GLM API response received, length: 704
+2025-10-27 09:15:03,339 - agents.listwise_referee - WARNING - Invalid ranking on attempt 1, retrying...
+2025-10-27 09:15:04,367 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:15:15,695 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:15:15,696 - services.glm_client - INFO - GLM API response received, length: 786
+2025-10-27 09:15:15,696 - agents.listwise_referee - WARNING - Invalid ranking on attempt 2, retrying...
+2025-10-27 09:15:16,723 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:15:28,600 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:15:28,611 - services.glm_client - INFO - GLM API response received, length: 723
+2025-10-27 09:15:28,611 - agents.listwise_referee - WARNING - All attempts failed, using fallback
+2025-10-27 09:15:28,611 - main - INFO - Listwise ranking for cs.CV: ['2510.14979v1', '2510.14955v1', '2510.14958v1', '2510.14981v1', '2510.14949v1']
+2025-10-27 09:15:28,611 - main - INFO - Starting pairwise comparisons for cs.SE: 11 pairs
+2025-10-27 09:15:28,612 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14036v1
+2025-10-27 09:15:28,640 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:15:51,382 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:15:51,383 - services.glm_client - INFO - GLM API response received, length: 3618
+2025-10-27 09:15:51,383 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:15:51,383 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:15:52,411 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:16:04,941 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:16:04,942 - services.glm_client - INFO - GLM API response received, length: 1904
+2025-10-27 09:16:04,942 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:16:04,942 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:16:05,969 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:16:27,932 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:16:27,933 - services.glm_client - INFO - GLM API response received, length: 3723
+2025-10-27 09:16:27,933 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:16:27,933 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:16:27,933 - main - INFO - Completed comparison 1/11: 2510.14952v1 vs 2510.14036v1
+2025-10-27 09:16:27,934 - agents.pairwise_referee - INFO - Comparing 2510.14036v1 vs 2510.14279v1
+2025-10-27 09:16:27,960 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:16:44,989 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:16:44,990 - services.glm_client - INFO - GLM API response received, length: 2340
+2025-10-27 09:16:44,990 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:16:44,990 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:16:46,017 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:17:05,843 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:17:05,844 - services.glm_client - INFO - GLM API response received, length: 2378
+2025-10-27 09:17:05,844 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:17:05,844 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:17:06,871 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:17:22,285 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:17:22,294 - services.glm_client - INFO - GLM API response received, length: 2331
+2025-10-27 09:17:22,295 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:17:22,295 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:17:22,295 - main - INFO - Completed comparison 2/11: 2510.14036v1 vs 2510.14279v1
+2025-10-27 09:17:22,295 - agents.pairwise_referee - INFO - Comparing 2510.14279v1 vs 2510.14635v1
+2025-10-27 09:17:22,321 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:17:40,322 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:17:40,323 - services.glm_client - INFO - GLM API response received, length: 2128
+2025-10-27 09:17:40,324 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:17:40,324 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:17:41,351 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:17:54,781 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:17:54,783 - services.glm_client - INFO - GLM API response received, length: 2061
+2025-10-27 09:17:54,783 - services.glm_client - ERROR - Failed to parse JSON. Raw response: ```json
+{
+  "comparison": {
+    "paperA": {
+      "title": "Caruca: Effective and Efficient Specification Mining",
+      "scores": {
+        "architecture_primitive": 2.5,
+        "alignment_posttrain": 2.5,
+        "reasoning_method": 2.5,
+        "engineering_practicality": 2.5,
+        "evidence_repro": 2.5,
+        "responsibility_fairness": 2.5
+      },
+      "evidence": {
+        "architecture": "Caruca architecture overview",
+        "example": "Example shell script from the htmx project [41]",
+        "conclusion": "Caruca’s evaluation demonstrates that it is possible to automatically generate reusable and accurate specifications for opaque software components"
+      }
+    },
+    "paperB": {
+      "title": "ATGEN: ADVERSARIAL REINFORCEMENT LEARNING",
+      "scores": {
+        "architecture_primitive": 0, // Not provided
+        "alignment_posttrain": 0, // Not provided
+        "reasoning_method": 0, // Not provided
+        "engineering_practicality": 0, // Not provided
+        "evidence_repro": 0, // Not provided
+        "responsibility_fairness": 0 // Not provided
+      },
+      "evidence": {
+        "method": "demonstrates a superior ability to balance its core objectives, especially on difficult problems",
+        "related_work": "Automated Test Case Generation with LLMs"
+      }
+    },
+    "gap": {
+      "gap_level": "slight",
+      "reasons": [
+        {
+          "dimension": "architecture_primitive",
+          "reason": "Paper A provides an overview of its architecture, which is not provided in Paper B."
+        },
+        {
+          "dimension": "alignment_posttrain",
+          "reason": "Paper A focuses on generating specifications for opaque components, which may require post-training alignment, while Paper B does not specify this."
+        },
+        {
+          "dimension": "reasoning_method",
+          "reason": "Paper A uses a specific method for specification mining, while Paper B discusses a general approach to test generation without specifying the reasoning method."
+        }
+      ]
+    }
+  }
+}
+```
+2025-10-27 09:17:54,783 - services.glm_client - ERROR - Extracted JSON: {
+  "comparison": {
+    "paperA": {
+      "title": "Caruca: Effective and Efficient Specification Mining",
+      "scores": {
+        "architecture_primitive": 2.5,
+        "alignment_posttrain": 2.5,
+        "reasoning_method": 2.5,
+        "engineering_practicality": 2.5,
+        "evidence_repro": 2.5,
+        "responsibility_fairness": 2.5
+      },
+      "evidence": {
+        "architecture": "Caruca architecture overview",
+        "example": "Example shell script from the htmx project [41]",
+        "conclusion": "Caruca’s evaluation demonstrates that it is possible to automatically generate reusable and accurate specifications for opaque software components"
+      }
+    },
+    "paperB": {
+      "title": "ATGEN: ADVERSARIAL REINFORCEMENT LEARNING",
+      "scores": {
+        "architecture_primitive": 0, // Not provided
+        "alignment_posttrain": 0, // Not provided
+        "reasoning_method": 0, // Not provided
+        "engineering_practicality": 0, // Not provided
+        "evidence_repro": 0, // Not provided
+        "responsibility_fairness": 0 // Not provided
+      },
+      "evidence": {
+        "method": "demonstrates a superior ability to balance its core objectives, especially on difficult problems",
+        "related_work": "Automated Test Case Generation with LLMs"
+      }
+    },
+    "gap": {
+      "gap_level": "slight",
+      "reasons": [
+        {
+          "dimension": "architecture_primitive",
+          "reason": "Paper A provides an overview of its architecture, which is not provided in Paper B."
+        },
+        {
+          "dimension": "alignment_posttrain",
+          "reason": "Paper A focuses on generating specifications for opaque components, which may require post-training alignment, while Paper B does not specify this."
+        },
+        {
+          "dimension": "reasoning_method",
+          "reason": "Paper A uses a specific method for specification mining, while Paper B discusses a general approach to test generation without specifying the reasoning method."
+        }
+      ]
+    }
+  }
+}
+2025-10-27 09:17:54,783 - services.glm_client - ERROR - JSON parse error: Expecting property name enclosed in double quotes: line 22 column 38 (char 816)
+2025-10-27 09:17:54,783 - agents.pairwise_referee - WARNING - Attempt 2 failed: Expecting property name enclosed in double quotes: line 22 column 38 (char 816), retrying...
+2025-10-27 09:17:56,812 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:18:11,204 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:18:11,205 - services.glm_client - INFO - GLM API response received, length: 2034
+2025-10-27 09:18:11,205 - services.glm_client - ERROR - Failed to parse JSON. Raw response: ```json
+{
+  "comparison": {
+    "paperA": {
+      "title": "Caruca: Effective and Efficient Specification Mining",
+      "scores": {
+        "architecture_primitive": 2.5,
+        "alignment_posttrain": 2.5,
+        "reasoning_method": 2.5,
+        "engineering_practicality": 2.5,
+        "evidence_repro": 2.5,
+        "responsibility_fairness": 2.5
+      },
+      "evidence": {
+        "architecture": "Caruca architecture overview",
+        "example": "Example shell script from the htmx project [41]",
+        "conclusion": "Caruca’s evaluation demonstrates that it is possible to automatically generate reusable and accurate specifications for opaque software components"
+      }
+    },
+    "paperB": {
+      "title": "ATGEN: ADVERSARIAL REINFORCEMENT LEARNING",
+      "scores": {
+        "architecture_primitive": 0, // Not provided
+        "alignment_posttrain": 0, // Not provided
+        "reasoning_method": 0, // Not provided
+        "engineering_practicality": 0, // Not provided
+        "evidence_repro": 0, // Not provided
+        "responsibility_fairness": 0 // Not provided
+      },
+      "evidence": {
+        "method": "demonstrates a superior ability to balance its core objectives, especially on difficult problems",
+        "related_work": "Automated Test Case Generation with LLMs"
+      }
+    },
+    "gap": {
+      "gap_level": "slight",
+      "reasons": [
+        {
+          "dimension": "architecture_primitive",
+          "reason": "Paper A provides an overview of its architecture, which is not detailed in Paper B."
+        },
+        {
+          "dimension": "alignment_posttrain",
+          "reason": "Paper A focuses on specification mining, which may involve post-training alignment, while Paper B does not specify this."
+        },
+        {
+          "dimension": "reasoning_method",
+          "reason": "Paper A uses a specific method for specification mining, while Paper B discusses a general approach to test generation without specifying the reasoning method."
+        }
+      ]
+    }
+  }
+}
+```
+2025-10-27 09:18:11,205 - services.glm_client - ERROR - Extracted JSON: {
+  "comparison": {
+    "paperA": {
+      "title": "Caruca: Effective and Efficient Specification Mining",
+      "scores": {
+        "architecture_primitive": 2.5,
+        "alignment_posttrain": 2.5,
+        "reasoning_method": 2.5,
+        "engineering_practicality": 2.5,
+        "evidence_repro": 2.5,
+        "responsibility_fairness": 2.5
+      },
+      "evidence": {
+        "architecture": "Caruca architecture overview",
+        "example": "Example shell script from the htmx project [41]",
+        "conclusion": "Caruca’s evaluation demonstrates that it is possible to automatically generate reusable and accurate specifications for opaque software components"
+      }
+    },
+    "paperB": {
+      "title": "ATGEN: ADVERSARIAL REINFORCEMENT LEARNING",
+      "scores": {
+        "architecture_primitive": 0, // Not provided
+        "alignment_posttrain": 0, // Not provided
+        "reasoning_method": 0, // Not provided
+        "engineering_practicality": 0, // Not provided
+        "evidence_repro": 0, // Not provided
+        "responsibility_fairness": 0 // Not provided
+      },
+      "evidence": {
+        "method": "demonstrates a superior ability to balance its core objectives, especially on difficult problems",
+        "related_work": "Automated Test Case Generation with LLMs"
+      }
+    },
+    "gap": {
+      "gap_level": "slight",
+      "reasons": [
+        {
+          "dimension": "architecture_primitive",
+          "reason": "Paper A provides an overview of its architecture, which is not detailed in Paper B."
+        },
+        {
+          "dimension": "alignment_posttrain",
+          "reason": "Paper A focuses on specification mining, which may involve post-training alignment, while Paper B does not specify this."
+        },
+        {
+          "dimension": "reasoning_method",
+          "reason": "Paper A uses a specific method for specification mining, while Paper B discusses a general approach to test generation without specifying the reasoning method."
+        }
+      ]
+    }
+  }
+}
+2025-10-27 09:18:11,205 - services.glm_client - ERROR - JSON parse error: Expecting property name enclosed in double quotes: line 22 column 38 (char 816)
+2025-10-27 09:18:11,205 - agents.pairwise_referee - ERROR - All 3 attempts failed: Expecting property name enclosed in double quotes: line 22 column 38 (char 816)
+2025-10-27 09:18:11,206 - main - INFO - Completed comparison 3/11: 2510.14279v1 vs 2510.14635v1
+2025-10-27 09:18:11,206 - agents.pairwise_referee - INFO - Comparing 2510.14635v1 vs 2510.13697v1
+2025-10-27 09:18:11,233 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:18:26,219 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:18:26,220 - services.glm_client - INFO - GLM API response received, length: 2790
+2025-10-27 09:18:26,220 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:18:26,220 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 09:18:27,252 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:18:42,360 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:18:42,361 - services.glm_client - INFO - GLM API response received, length: 3065
+2025-10-27 09:18:42,361 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:18:42,361 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 09:18:43,388 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 09:18:59,882 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 09:18:59,891 - services.glm_client - INFO - GLM API response received, length: 3210
+2025-10-27 09:18:59,891 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 09:18:59,891 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 09:18:59,891 - main - INFO - Completed comparison 4/11: 2510.14635v1 vs 2510.13697v1
+2025-10-27 09:18:59,892 - __main__ - ERROR - ✗ Pipeline failed: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/run_scoring_v2.py", line 102, in main
+    results = await pipeline.run(
+              ^^^^^^^^^^^^^^^^^^^
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/main.py", line 113, in run
+    await self._compare_within_categories()
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/main.py", line 228, in _compare_within_categories
+    await self._pairwise_comparisons(category, paper_ids, rubric)
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/main.py", line 258, in _pairwise_comparisons
+    result = await referee.compare(paper_A, paper_B, max_retries=3)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/agents/pairwise_referee.py", line 87, in compare
+    user_message = self._build_user_message(template, paper_A, paper_B)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/datacenter/ALEX_undergraduate/workspaces/hanszhao/paper-agent/backend/scoring_v2/agents/pairwise_referee.py", line 176, in _build_user_message
+    **摘要**：{paper_B.get('abstract', 'N/A')[:500]}
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+TypeError: 'NoneType' object is not subscriptable

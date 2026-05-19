@@ -1,0 +1,366 @@
+2025-10-22 11:52:56,298 - __main__ - INFO - ================================================================================
+2025-10-22 11:52:56,298 - __main__ - INFO - 基于ImprovedGLMScorerV2的论文评分系统
+2025-10-22 11:52:56,298 - __main__ - INFO - ================================================================================
+2025-10-22 11:52:56,298 - __main__ - INFO - 加载论文元数据: papers_metadata.json
+2025-10-22 11:52:56,299 - __main__ - INFO - 成功加载 48 篇论文的元数据
+2025-10-22 11:52:56,299 - __main__ - INFO - 论文按类别分组完成:
+2025-10-22 11:52:56,299 - __main__ - INFO -   cs.CV: 46 篇
+2025-10-22 11:52:56,299 - __main__ - INFO -   quant-ph: 1 篇
+2025-10-22 11:52:56,302 - __main__ - INFO -   cs.CL: 1 篇
+2025-10-22 11:52:56,302 - __main__ - INFO - 
+初始化ImprovedGLMScorerV2...
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - ImprovedGLMScorerV2 initialized with model: glm-4
+2025-10-22 11:52:56,302 - __main__ - INFO - 
+开始评分...
+2025-10-22 11:52:56,302 - __main__ - INFO - ================================================================================
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - 开始多子类评分和排序
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - 子类数量: 3
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - 
+============================================================
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - 处理子类: cs.CV (46 篇论文)
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 11:52:56,302 - improved_glm_scorer_v2 - INFO - [cs.CV] 第1阶段：单篇评分 46 篇论文...
+2025-10-22 11:53:02,204 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Thep-θrelation in mating of trees... WPS=3.17
+2025-10-22 11:53:09,009 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Published as a conference paper at ICLR 2025... WPS=3.64
+2025-10-22 11:53:15,516 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Internal Diffusion Limited Aggregation... WPS=2.86
+2025-10-22 11:53:21,055 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: One Bug, Hundreds Behind: LLMs for Large-Scale Bug... WPS=3.71
+2025-10-22 11:53:27,669 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Minimum Hellinger Distance Estimators for Complex... WPS=3.80
+2025-10-22 11:53:34,386 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Multiscaling asymptotic behavior of solutions to... WPS=2.94
+2025-10-22 11:53:40,560 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Caruca: Effective and Efficient Specification Mini... WPS=3.83
+2025-10-22 11:53:47,415 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: STABILITY AND HEA VY-TRAFFIC DELAY OPTIMALITY OF G... WPS=3.18
+2025-10-22 11:53:54,679 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: PathFix: Automated Program Repair with Expected... WPS=3.76
+2025-10-22 11:54:02,822 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Match & Mend: Minimally Invasive Local Reassembly... WPS=3.70
+2025-10-22 11:54:08,139 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: MULTI-SOLITONS TO FOCUSING MASS-SUPERCRITICAL STOC... WPS=2.90
+2025-10-22 11:54:14,814 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Certifying optimal MEV strategies with Lean... WPS=3.84
+2025-10-22 11:54:20,904 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Software Testing Education and Industry Needs... WPS=2.28
+2025-10-22 11:54:27,192 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: ATGEN: ADVERSARIALREINFORCEMENTLEARNING... WPS=4.02
+2025-10-22 11:54:34,460 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: JUMP PROCESSES WITH SELF-INTERACTIONS:... WPS=2.94
+2025-10-22 11:54:41,217 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Nonlinear Landau levels in the almost-bosonic anyo... WPS=3.35
+2025-10-22 11:54:50,275 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: ASYMPTOTICS FOR THE PERCOLATION THRESHOLD OF FINIT... WPS=3.03
+2025-10-22 11:54:55,775 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Multiparameter quantum-enhanced adaptive metrology... WPS=2.74
+2025-10-22 11:55:03,149 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: On Krylov Complexity as a Probe of the Quantum... WPS=2.99
+2025-10-22 11:55:08,688 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Spectral subspace extraction via incoherent quantu... WPS=3.42
+2025-10-22 11:55:15,350 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Impact of rotation on a cold atom interferometer a... WPS=3.18
+2025-10-22 11:55:22,643 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Herman-Kluk-Like Semi-Classical Initial-Value Repr... WPS=3.18
+2025-10-22 11:55:28,552 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: SCALING LIMITS FOR THE CRITICAL LEVEL-SET PERCOLAT... WPS=2.99
+2025-10-22 11:55:35,418 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Balls and Bins and the Infinite Process with Rando... WPS=2.86
+2025-10-22 11:55:42,063 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Efficient adaptive control strategy for multi-para... WPS=2.85
+2025-10-22 11:55:49,081 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Quantum Fisher Information as a Thermal and Dynami... WPS=3.01
+2025-10-22 11:55:55,988 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Reasoning with Sampling:... WPS=4.13
+2025-10-22 11:56:02,116 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: MASKCAPTIONER: LEARNING TO JOINTLY SEGMENT... WPS=3.99
+2025-10-22 11:56:09,235 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: BUDGET-AWARETEST-TIMESCALING VIADISCRIMI-... WPS=4.19
+2025-10-22 11:56:15,074 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Predicting Task Performance with Context-aware Sca... WPS=3.76
+2025-10-22 11:56:20,966 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Stable but Miscalibrated: A Kantian View on Overco... WPS=3.62
+2025-10-22 11:56:28,387 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Instruction Set Migration at Warehouse Scale... WPS=3.85
+2025-10-22 11:56:33,870 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: CIRCUITINSIGHTS: TOWARDSINTERPRETABILITY... WPS=3.76
+2025-10-22 11:56:39,823 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: DIALECTGEN: BENCHMARKING ANDIMPROVINGDI-... WPS=3.74
+2025-10-22 11:56:45,698 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: FROM LANGUAGE TO LOCOMOTION :... WPS=4.08
+2025-10-22 11:56:51,658 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: REALDPO: REAL ORNOTREAL,THAT IS THEPREF-... WPS=4.21
+2025-10-22 11:56:58,693 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: MathCanvas: Intrinsic Visual Chain-of-Thought for ... WPS=3.76
+2025-10-22 11:57:05,598 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: EFFICIENTPARALLELSAMPLERS FORRECURRENT-... WPS=3.99
+2025-10-22 11:57:11,869 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: INFORMATIONGAIN-BASEDPOLICYOPTIMIZATION:... WPS=4.08
+2025-10-22 11:57:18,897 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: RDD: Retrieval-Based Demonstration Decomposer for... WPS=3.99
+2025-10-22 11:57:25,912 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: ON THE INVARIANTS OF FINITE GROUPS ARISING IN A... WPS=2.80
+2025-10-22 11:57:32,276 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: TOKDRIFT: When LLM Speaks in Subwords... WPS=3.62
+2025-10-22 11:57:37,710 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: WithAnyone: Towards Controllable and ID Consistent... WPS=3.94
+2025-10-22 11:57:44,610 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Ponimator: Unfolding Interactive Pose for Versatil... WPS=3.76
+2025-10-22 11:57:50,240 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: FROMPIXELS TOWORDS– TOWARDSNATIVEVISION-... WPS=3.74
+2025-10-22 11:57:56,241 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: Preprint - Under Review... WPS=3.62
+2025-10-22 11:57:57,743 - improved_glm_scorer_v2 - INFO - [cs.CV] 第2阶段：成对比较...
+2025-10-22 11:57:57,753 - improved_glm_scorer_v2 - INFO - [cs.CV] 将进行 1035 次成对比较...
+2025-10-22 11:58:07,126 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 11:58:17,026 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:58:28,439 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 11:58:43,916 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 11:58:54,284 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:59:07,257 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 11:59:18,377 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:59:27,325 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:59:39,255 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 11:59:51,037 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:00:04,219 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:00:16,198 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:00:31,565 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:00:44,073 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:00:54,860 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:01:09,013 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:01:19,207 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:01:29,182 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:01:41,282 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:01:56,705 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:02:06,086 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:02:20,405 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:02:31,338 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:02:39,954 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:02:50,354 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:03:02,827 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:03:15,876 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:03:27,683 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:03:38,460 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:03:51,402 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:04:03,079 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:04:13,963 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:04:26,079 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:04:38,199 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:04:52,095 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:05:02,583 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:05:12,791 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:05:24,458 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:05:36,030 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:05:46,789 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:05:56,729 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:06:06,257 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:06:15,667 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:06:27,595 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:06:42,944 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:06:54,452 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:07:09,032 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:07:22,028 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:07:33,467 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:07:43,595 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:07:53,755 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:08:09,528 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:08:22,434 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:08:34,706 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:08:46,147 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:08:56,669 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:09:07,578 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:09:18,315 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:09:28,246 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:09:39,649 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:09:49,044 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:09:59,928 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:10:14,979 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:10:27,569 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:10:38,370 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:10:54,342 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:11:04,948 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:11:14,379 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:11:24,460 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:11:33,349 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:11:45,894 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:11:58,652 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:12:07,565 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:12:18,842 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:12:29,198 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:12:39,895 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:12:52,915 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:13:03,039 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:13:14,961 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:13:24,167 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:13:36,699 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:13:47,514 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:14:00,429 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:14:13,398 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:14:24,847 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:14:34,307 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:14:48,300 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:14:57,596 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:15:07,794 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:15:19,056 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:15:29,620 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:15:41,210 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:15:52,274 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:16:02,155 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:16:13,607 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:16:24,262 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:16:34,649 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:16:46,343 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:16:57,185 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:17:13,465 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:17:26,301 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:17:35,073 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:17:45,805 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:17:54,555 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:03,444 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:12,375 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:21,795 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:31,885 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:42,061 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:49,576 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:18:59,867 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:19:12,890 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:19:23,367 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:19:34,188 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:19:45,789 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:19:55,468 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:20:04,102 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:20:17,525 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:20:31,183 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:20:42,619 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:20:52,531 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:21:04,200 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:21:13,748 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:21:24,369 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:21:33,910 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:21:45,710 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:21:53,476 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:22:05,851 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:22:19,232 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:22:28,528 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:22:41,307 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:22:50,685 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:23:05,189 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:23:17,975 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:23:30,769 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:23:41,366 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:23:52,124 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:24:03,423 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:24:13,455 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:24:22,791 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:24:33,590 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:24:44,343 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:24:54,472 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:25:06,805 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:25:19,043 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:25:29,089 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:25:38,425 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:25:48,279 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:25:56,926 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:26:07,023 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:26:15,792 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:26:31,987 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:26:44,784 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:26:53,028 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:27:05,271 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:27:18,587 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:27:29,894 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:27:43,057 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:27:54,841 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:28:03,435 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:28:16,326 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:28:25,745 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:28:35,345 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:28:46,934 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:28:57,614 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:29:09,055 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:29:19,948 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:29:29,260 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:29:38,895 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:29:49,536 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:29:58,623 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:30:12,212 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:30:24,859 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:30:36,348 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:30:45,541 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:30:59,946 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:31:09,499 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:31:22,127 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:31:34,786 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:31:44,803 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:31:56,568 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:32:07,557 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:32:17,647 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:32:30,052 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:32:40,318 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:32:52,955 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:33:04,240 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:33:16,725 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:33:28,387 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:33:38,176 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:33:47,465 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:34:01,289 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:34:14,028 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:34:25,076 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:34:37,335 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:34:49,390 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:35:01,460 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:35:14,197 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:35:23,570 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:35:33,851 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:35:44,660 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:35:56,390 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:36:10,533 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:36:25,896 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:36:40,007 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:36:51,121 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:37:05,696 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:37:18,052 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:37:29,403 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:37:42,493 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:37:56,448 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:38:09,265 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:38:21,523 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:38:31,131 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:38:44,444 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:38:58,002 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:39:07,969 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:39:18,645 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:39:26,031 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:39:36,110 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:39:46,651 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:39:57,926 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:40:18,245 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:40:29,316 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:40:40,086 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:40:50,265 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:41:00,934 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:41:11,738 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:41:25,724 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:41:41,156 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:41:53,617 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:42:06,676 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:42:17,558 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:42:25,290 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:42:34,829 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:42:47,121 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:43:00,619 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:43:11,792 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:43:23,263 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:43:34,696 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:43:44,576 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:43:54,867 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:44:05,720 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:44:15,594 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:44:28,674 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:44:38,890 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:44:51,614 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:45:02,927 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:45:16,159 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:45:28,453 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:45:40,519 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:45:52,331 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:46:03,698 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:46:19,096 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: strong)
+2025-10-22 12:46:31,194 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: B 胜出 (差距: slight)
+2025-10-22 12:46:40,331 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:46:50,312 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:47:02,643 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:47:17,109 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:47:32,436 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:47:44,118 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:48:00,310 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: slight)
+2025-10-22 12:48:10,765 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:48:23,513 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:48:36,077 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:48:53,566 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 12:49:06,400 - improved_glm_scorer_v2 - INFO - [cs.CV] 成对比较成功: A 胜出 (差距: strong)
+2025-10-22 13:29:47,705 - __main__ - INFO - ================================================================================
+2025-10-22 13:29:47,705 - __main__ - INFO - 基于ImprovedGLMScorerV2的论文评分系统
+2025-10-22 13:29:47,705 - __main__ - INFO - ================================================================================
+2025-10-22 13:29:47,705 - __main__ - INFO - 加载论文元数据: papers_metadata.json
+2025-10-22 13:29:47,707 - __main__ - INFO - 成功加载 48 篇论文的元数据
+2025-10-22 13:29:47,707 - __main__ - INFO - 论文按类别分组完成:
+2025-10-22 13:29:47,708 - __main__ - INFO -   cs.CV: 9 篇
+2025-10-22 13:29:47,708 - __main__ - INFO -   quant-ph: 7 篇
+2025-10-22 13:29:47,708 - __main__ - INFO -   cs.SE: 10 篇
+2025-10-22 13:29:47,708 - __main__ - INFO -   math.PR: 11 篇
+2025-10-22 13:29:47,709 - __main__ - INFO -   cs.CL: 11 篇
+2025-10-22 13:29:47,709 - __main__ - INFO - 
+初始化ImprovedGLMScorerV2...
+2025-10-22 13:29:47,709 - improved_glm_scorer_v2 - INFO - ImprovedGLMScorerV2 initialized with model: glm-4
+2025-10-22 13:29:47,709 - __main__ - INFO - 
+开始评分...
+2025-10-22 13:29:47,709 - __main__ - INFO - ================================================================================
+2025-10-22 13:29:47,709 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 13:29:47,709 - improved_glm_scorer_v2 - INFO - 开始多子类评分和排序
+2025-10-22 13:29:47,709 - improved_glm_scorer_v2 - INFO - 子类数量: 5
+2025-10-22 13:29:47,710 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 13:29:47,710 - improved_glm_scorer_v2 - INFO - 
+============================================================
+2025-10-22 13:29:47,710 - improved_glm_scorer_v2 - INFO - 处理子类: cs.CV (9 篇论文)
+2025-10-22 13:29:47,710 - improved_glm_scorer_v2 - INFO - ============================================================
+2025-10-22 13:29:47,710 - improved_glm_scorer_v2 - INFO - [cs.CV] 第1阶段：单篇评分 9 篇论文...
+2025-10-22 13:29:52,774 - improved_glm_scorer_v2 - INFO - [cs.CV] 单篇评分成功: WithAnyone: Towards Controllable and ID Consistent... WPS=3.94

@@ -1,0 +1,92 @@
+{
+  "2510.13697v1": {
+    "single_WPS": 3.62,
+    "btl_score": 5.0,
+    "final_score": 4.448,
+    "single_scores": {
+      "architecture_primitive": 4.0,
+      "alignment_posttrain": 3.5,
+      "reasoning_method": 3.5,
+      "engineering_practicality": 4.0,
+      "evidence_repro": 3.0,
+      "responsibility_fairness": 3.0
+    },
+    "takeaway": "扩展OpenCoder上下文窗口，通过小数据集实现高性能代码补全",
+    "category": "cs.CV",
+    "z_score": 1.2600355193590205,
+    "aligned_score": 3.3400236795726803,
+    "global_rank": 1
+  },
+  "2510.13683v1": {
+    "single_WPS": 3.2200000000000006,
+    "btl_score": 2.5000000000000027,
+    "final_score": 2.788000000000002,
+    "single_scores": {
+      "architecture_primitive": 3.5,
+      "alignment_posttrain": 3.0,
+      "reasoning_method": 4.0,
+      "engineering_practicality": 2.5,
+      "evidence_repro": 3.5,
+      "responsibility_fairness": 2.0
+    },
+    "takeaway": "揭示了SLE和LQG中 mating-of-trees 与LCFT的协同作用，为偏斜布朗排列统计提供新方法",
+    "category": "cs.CV",
+    "z_score": -0.0739306554725946,
+    "aligned_score": 2.4507128963516034,
+    "global_rank": 4
+  },
+  "2510.13733v1": {
+    "single_WPS": 3.51,
+    "btl_score": 0.0,
+    "final_score": 1.404,
+    "single_scores": {
+      "architecture_primitive": 4.0,
+      "alignment_posttrain": 3.0,
+      "reasoning_method": 4.0,
+      "engineering_practicality": 3.0,
+      "evidence_repro": 3.5,
+      "responsibility_fairness": 3.0
+    },
+    "takeaway": "揭示了临界分支随机游走驱动下IDLA的相变和球形定理的存在性",
+    "category": "cs.CV",
+    "z_score": -1.1861048638864258,
+    "aligned_score": 1.709263424075716,
+    "global_rank": 5
+  },
+  "2510.14912v1": {
+    "single_WPS": 3.71,
+    "btl_score": 2.5,
+    "final_score": 2.984,
+    "single_scores": {
+      "architecture_primitive": 4.0,
+      "alignment_posttrain": 3.5,
+      "reasoning_method": 4.5,
+      "engineering_practicality": 3.0,
+      "evidence_repro": 3.5,
+      "responsibility_fairness": 3.0
+    },
+    "takeaway": "提出时间槽协议和TETRIS优化问题，显著提升量子通信的保真度",
+    "category": "quant-ph",
+    "aligned_score": 2.984,
+    "z_score": 0.0,
+    "global_rank": 3
+  },
+  "2510.14943v1": {
+    "single_WPS": 4.19,
+    "btl_score": 2.5,
+    "final_score": 3.176,
+    "single_scores": {
+      "architecture_primitive": 4.5,
+      "alignment_posttrain": 4.0,
+      "reasoning_method": 4.5,
+      "engineering_practicality": 4.0,
+      "evidence_repro": 4.0,
+      "responsibility_fairness": 3.5
+    },
+    "takeaway": "LaSeR通过优化最后标记的自我奖励，提高了LLMs的推理能力和自我验证能力",
+    "category": "cs.CL",
+    "aligned_score": 3.176,
+    "z_score": 0.0,
+    "global_rank": 2
+  }
+}

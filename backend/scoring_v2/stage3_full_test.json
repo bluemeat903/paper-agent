@@ -1,0 +1,2162 @@
+{
+  "2510.14979v1.pdf": {
+    "score": 70,
+    "detail": {
+      "total_score": 70,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出原生VLM原语，构建高效视觉语言模型",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#1。",
+      "paper_id": "2510.14979v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018117b89ae988239eac349667f1b24",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3762,
+        "completion_tokens": 807,
+        "total_tokens": 4569,
+        "reasoning_length": 1350,
+        "content_length": 540
+      },
+      "single_WPS": 4.0200000000000005,
+      "btl_score": 5.0,
+      "final_score": 4.6080000000000005,
+      "aligned_score": 3.5444659357341872,
+      "z_score": 1.5666989036012806,
+      "gap_enforced": false,
+      "category": "cs.CV",
+      "global_rank": 1,
+      "is_calibration": true,
+      "calibration_rank": 1
+    }
+  },
+  "2510.14739v1.pdf": {
+    "score": 70,
+    "detail": {
+      "total_score": 70,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 70,
+      "summary": "提出自适应多参数估计策略，实现无先验知识的量子增强相位估计",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#2。",
+      "paper_id": "2510.14739v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018119355dd722e35f9bcb61af82459",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2814,
+        "completion_tokens": 807,
+        "total_tokens": 3621,
+        "reasoning_length": 1350,
+        "content_length": 540
+      },
+      "single_WPS": 4.13,
+      "btl_score": 5.0,
+      "final_score": 4.652,
+      "aligned_score": 3.5444659357341872,
+      "z_score": 1.5666989036012806,
+      "gap_enforced": false,
+      "category": "quant-ph",
+      "global_rank": 2,
+      "is_calibration": true,
+      "calibration_rank": 1
+    }
+  },
+  "2510.14036v1.pdf": {
+    "score": 70,
+    "detail": {
+      "total_score": 70,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 90,
+      "summary": "BugStone通过LLM识别重复模式，有效提升大型程序漏洞发现效率",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀",
+        "责任/公平与风险缓解表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#3。",
+      "paper_id": "2510.14036v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811df386f7028a3a5fa7fc7b94321",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 4256,
+        "completion_tokens": 807,
+        "total_tokens": 5063,
+        "reasoning_length": 1350,
+        "content_length": 540
+      },
+      "single_WPS": 4.11,
+      "btl_score": 5.0,
+      "final_score": 4.644,
+      "aligned_score": 3.544465935734187,
+      "z_score": 1.5666989036012804,
+      "gap_enforced": false,
+      "category": "cs.SE",
+      "global_rank": 3,
+      "is_calibration": true,
+      "calibration_rank": 1
+    }
+  },
+  "2510.14284v1.pdf": {
+    "score": 70,
+    "detail": {
+      "total_score": 70,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提供通用负载均衡策略稳定性与延迟优化条件",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#4。",
+      "paper_id": "2510.14284v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811e14fed43f34cb37e3baf1a771f",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2504,
+        "completion_tokens": 807,
+        "total_tokens": 3311,
+        "reasoning_length": 1350,
+        "content_length": 540
+      },
+      "single_WPS": 3.8600000000000003,
+      "btl_score": 5.0,
+      "final_score": 4.5440000000000005,
+      "aligned_score": 3.544465935734187,
+      "z_score": 1.5666989036012804,
+      "gap_enforced": false,
+      "category": "math.PR",
+      "global_rank": 4,
+      "is_calibration": true,
+      "calibration_rank": 1
+    }
+  },
+  "2510.14901v1.pdf": {
+    "score": 70,
+    "detail": {
+      "total_score": 70,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出基于采样推理新方法，无需额外训练即可提升推理能力",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#5。",
+      "paper_id": "2510.14901v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811c8424b82c79f3772cfdc62c782",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3148,
+        "completion_tokens": 807,
+        "total_tokens": 3955,
+        "reasoning_length": 1350,
+        "content_length": 540
+      },
+      "single_WPS": 4.01,
+      "btl_score": 5.0,
+      "final_score": 4.604,
+      "aligned_score": 3.5183501544346316,
+      "z_score": 1.527525231651947,
+      "gap_enforced": false,
+      "category": "cs.CL",
+      "global_rank": 5,
+      "is_calibration": true,
+      "calibration_rank": 1
+    }
+  },
+  "2510.14955v1.pdf": {
+    "score": 66,
+    "detail": {
+      "total_score": 66,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 90,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "引入真实世界数据优化运动合成，提升视频真实性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#6。",
+      "paper_id": "2510.14955v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018113bc652ce58a8ad6222a1948d93",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3101,
+        "completion_tokens": 806,
+        "total_tokens": 3907,
+        "reasoning_length": 1330,
+        "content_length": 532
+      },
+      "single_WPS": 3.8,
+      "btl_score": 4.169294817513186,
+      "final_score": 3.9080000000000004,
+      "aligned_score": 3.3123623944599236,
+      "z_score": 1.218543591689885,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 6,
+      "is_calibration": true,
+      "calibration_rank": 2
+    }
+  },
+  "2510.14744v1.pdf": {
+    "score": 66,
+    "detail": {
+      "total_score": 66,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出DOS-QPE，扩展量子相估计，适用于多体系统谱重建",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#7。",
+      "paper_id": "2510.14744v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018111f81593ae9e7b5949cbc120be0",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2820,
+        "completion_tokens": 806,
+        "total_tokens": 3626,
+        "reasoning_length": 1330,
+        "content_length": 532
+      },
+      "single_WPS": 4.01,
+      "btl_score": 4.9557995089843825,
+      "final_score": 3.952,
+      "aligned_score": 3.3123623944599236,
+      "z_score": 1.218543591689885,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 7,
+      "is_calibration": true,
+      "calibration_rank": 2
+    }
+  },
+  "2510.14279v1.pdf": {
+    "score": 66,
+    "detail": {
+      "total_score": 66,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "Caruca通过自动挖掘命令规范，显著提高了软件组件的可理解性和安全性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#8。",
+      "paper_id": "2510.14279v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181185f0972ad7948db089bfa089f7",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3527,
+        "completion_tokens": 806,
+        "total_tokens": 4333,
+        "reasoning_length": 1330,
+        "content_length": 532
+      },
+      "single_WPS": 4.0600000000000005,
+      "btl_score": 4.050193604862125,
+      "final_score": 3.944,
+      "aligned_score": 3.312362394459923,
+      "z_score": 1.2185435916898846,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 8,
+      "is_calibration": true,
+      "calibration_rank": 3
+    }
+  },
+  "2510.14798v1.pdf": {
+    "score": 66,
+    "detail": {
+      "total_score": 66,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出新颖的无限球箱过程模型，结合潜在分析和概率耦合，提供负载差异和超载的界限。",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#9。",
+      "paper_id": "2510.14798v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018119ba696cea4ede22597adba153d",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3979,
+        "completion_tokens": 806,
+        "total_tokens": 4785,
+        "reasoning_length": 1330,
+        "content_length": 532
+      },
+      "single_WPS": 3.8600000000000003,
+      "btl_score": 4.978405427111889,
+      "final_score": 3.8440000000000003,
+      "aligned_score": 3.312362394459923,
+      "z_score": 1.2185435916898846,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 9,
+      "is_calibration": true,
+      "calibration_rank": 2
+    }
+  },
+  "2510.14913v1.pdf": {
+    "score": 64,
+    "detail": {
+      "total_score": 64,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出预算感知的判别性验证，有效提升大语言模型推理效率",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#10。",
+      "paper_id": "2510.14913v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811193a1cd651a4606286bdaa34f8",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2920,
+        "completion_tokens": 806,
+        "total_tokens": 3726,
+        "reasoning_length": 1320,
+        "content_length": 528
+      },
+      "single_WPS": 3.9799999999999995,
+      "btl_score": 4.139857289399917,
+      "final_score": 3.904,
+      "aligned_score": 3.227392967453308,
+      "z_score": 1.091089451179962,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 10,
+      "is_calibration": true,
+      "calibration_rank": 2
+    }
+  },
+  "2510.14981v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 60,
+      "responsibility_fairness_score": 60,
+      "summary": "提出耦合扩散采样方法，实现无需训练的多视图图像编辑一致性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#11。",
+      "paper_id": "2510.14981v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811ec609a12a07bd093c8af6cd73c",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3039,
+        "completion_tokens": 806,
+        "total_tokens": 3845,
+        "reasoning_length": 1305,
+        "content_length": 522
+      },
+      "single_WPS": 3.6400000000000006,
+      "btl_score": 3.4166217332808606,
+      "final_score": 3.208,
+      "aligned_score": 3.0802588531856596,
+      "z_score": 0.8703882797784892,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 11,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14928v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 60,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 50,
+      "summary": "提出基于开源生态的ISA迁移新范式，AI辅助自动化迁移任务",
+      "strengths": [
+        "技术创新有亮点",
+        "实验设计合理"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#12。",
+      "paper_id": "2510.14928v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018115645ed0d4333630026f5ad8eec",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2824,
+        "completion_tokens": 806,
+        "total_tokens": 3630,
+        "reasoning_length": 1305,
+        "content_length": 522
+      },
+      "single_WPS": 3.3400000000000003,
+      "btl_score": 4.203001773355907,
+      "final_score": 3.2439999999999998,
+      "aligned_score": 3.0802588531856596,
+      "z_score": 0.8703882797784889,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 12,
+      "is_calibration": true,
+      "calibration_rank": 2
+    }
+  },
+  "2510.14055v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "提出最小Hellinger距离估计器，提高复杂调查设计的稳健性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#13。",
+      "paper_id": "2510.14055v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811a75a1d1d085632f8a3ecaf8eda",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3502,
+        "completion_tokens": 806,
+        "total_tokens": 4308,
+        "reasoning_length": 1305,
+        "content_length": 522
+      },
+      "single_WPS": 3.91,
+      "btl_score": 3.60760889845173,
+      "final_score": 3.144,
+      "aligned_score": 3.0802588531856596,
+      "z_score": 0.8703882797784889,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 13,
+      "is_calibration": true,
+      "calibration_rank": 3
+    }
+  },
+  "2510.14912v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出时间槽协议和TETRIS优化问题，显著提升量子网络中纠缠路由的保真度",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#14。",
+      "paper_id": "2510.14912v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018119fac554efdc53a1cfd96d8ac67",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2882,
+        "completion_tokens": 806,
+        "total_tokens": 3688,
+        "reasoning_length": 1305,
+        "content_length": 522
+      },
+      "single_WPS": 4.09,
+      "btl_score": 3.765725178089463,
+      "final_score": 3.252,
+      "aligned_score": 3.0802588531856596,
+      "z_score": 0.8703882797784893,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 14,
+      "is_calibration": true,
+      "calibration_rank": 3
+    }
+  },
+  "2510.14943v1.pdf": {
+    "score": 58,
+    "detail": {
+      "total_score": 58,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出基于最后标记自我奖励的强化学习新范式，提升LLM推理能力与自奖励能力",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#15。",
+      "paper_id": "2510.14943v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811a02c0f37fba1c1ed162ed2e342",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 4396,
+        "completion_tokens": 805,
+        "total_tokens": 5201,
+        "reasoning_length": 1290,
+        "content_length": 516
+      },
+      "single_WPS": 4.05,
+      "btl_score": 3.3627864835946335,
+      "final_score": 3.2039999999999997,
+      "aligned_score": 2.936435780471985,
+      "z_score": 0.6546536707079773,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 15,
+      "is_calibration": true,
+      "calibration_rank": 3
+    }
+  },
+  "2510.14958v1.pdf": {
+    "score": 56,
+    "detail": {
+      "total_score": 56,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "MathCanvas为LMM提供内生的VCoT能力，提升数学推理的视觉辅助",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#16。",
+      "paper_id": "2510.14958v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018118079a597a4bdd6f3ac8c17f63e",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3813,
+        "completion_tokens": 805,
+        "total_tokens": 4618,
+        "reasoning_length": 1280,
+        "content_length": 512
+      },
+      "single_WPS": 4.08,
+      "btl_score": 2.690514050090224,
+      "final_score": 2.508,
+      "aligned_score": 2.8481553119113956,
+      "z_score": 0.5222329678670934,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 16,
+      "is_calibration": true,
+      "calibration_rank": 3
+    }
+  },
+  "2510.14635v1.pdf": {
+    "score": 56,
+    "detail": {
+      "total_score": 56,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "ATGen通过对抗性强化学习打破静态测试用例生成的难度上限。",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#17。",
+      "paper_id": "2510.14635v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018117c134cbe3aa8ead56319411784",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3356,
+        "completion_tokens": 805,
+        "total_tokens": 4161,
+        "reasoning_length": 1280,
+        "content_length": 512
+      },
+      "single_WPS": 4.02,
+      "btl_score": 3.187826552540027,
+      "final_score": 2.5439999999999996,
+      "aligned_score": 2.8481553119113956,
+      "z_score": 0.5222329678670932,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 17,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14659v1.pdf": {
+    "score": 56,
+    "detail": {
+      "total_score": 56,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出非马尔可夫跳跃过程的自相互作用与大规模偏差渐近原理",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#18。",
+      "paper_id": "2510.14659v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181118aac3a6ee904c78945fc7c64f",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2702,
+        "completion_tokens": 805,
+        "total_tokens": 3507,
+        "reasoning_length": 1280,
+        "content_length": 512
+      },
+      "single_WPS": 4.07,
+      "btl_score": 3.3218861410543092,
+      "final_score": 2.444,
+      "aligned_score": 2.8481553119113956,
+      "z_score": 0.5222329678670932,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 18,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14811v1.pdf": {
+    "score": 56,
+    "detail": {
+      "total_score": 56,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出高效自适应控制策略，显著提升多参数量子测量的精度和鲁棒性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#19。",
+      "paper_id": "2510.14811v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811cb3d2690c2195350f341cf4103",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3832,
+        "completion_tokens": 805,
+        "total_tokens": 4637,
+        "reasoning_length": 1280,
+        "content_length": 512
+      },
+      "single_WPS": 4.1,
+      "btl_score": 3.7118633357341695,
+      "final_score": 2.5519999999999996,
+      "aligned_score": 2.8481553119113956,
+      "z_score": 0.5222329678670935,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 19,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14967v1.pdf": {
+    "score": 52,
+    "detail": {
+      "total_score": 52,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "IGPO通过信息增益优化策略，为多轮LLM代理提供密集监督，提升样本效率",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#20。",
+      "paper_id": "2510.14967v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811b7f669b8c3250cf570a03bc585",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 4009,
+        "completion_tokens": 805,
+        "total_tokens": 4814,
+        "reasoning_length": 1260,
+        "content_length": 504
+      },
+      "single_WPS": 3.83,
+      "btl_score": 2.617723145884473,
+      "final_score": 2.5039999999999996,
+      "aligned_score": 2.6454785934906617,
+      "z_score": 0.21821789023599242,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 20,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14949v1.pdf": {
+    "score": 52,
+    "detail": {
+      "total_score": 52,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出针对方言鲁棒性的通用编码器缓解策略，显著提升方言生成模型性能",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#21。",
+      "paper_id": "2510.14949v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181111dbd8dbdeddc2ca86971d6ddf",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3312,
+        "completion_tokens": 805,
+        "total_tokens": 4117,
+        "reasoning_length": 1260,
+        "content_length": 504
+      },
+      "single_WPS": 3.74,
+      "btl_score": 2.8754921911136204,
+      "final_score": 1.808,
+      "aligned_score": 2.616051770637132,
+      "z_score": 0.17407765595569777,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 21,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14755v1.pdf": {
+    "score": 52,
+    "detail": {
+      "total_score": 52,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出旋转补偿策略，显著提升冷原子干涉仪在动态环境下的性能",
+      "strengths": [
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#22。",
+      "paper_id": "2510.14755v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811595f32431ea0ef1a2e2886e8c4",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3180,
+        "completion_tokens": 805,
+        "total_tokens": 3985,
+        "reasoning_length": 1260,
+        "content_length": 504
+      },
+      "single_WPS": 3.92,
+      "btl_score": 2.6689009953993565,
+      "final_score": 1.8519999999999996,
+      "aligned_score": 2.616051770637132,
+      "z_score": 0.17407765595569788,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 22,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14341v1.pdf": {
+    "score": 52,
+    "detail": {
+      "total_score": 52,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "PathFix通过路径敏感约束自动化修复程序缺陷，提升软件鲁棒性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#23。",
+      "paper_id": "2510.14341v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018112b21a89d493d8c2d5bf33ddbaf",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3554,
+        "completion_tokens": 805,
+        "total_tokens": 4359,
+        "reasoning_length": 1260,
+        "content_length": 504
+      },
+      "single_WPS": 3.67,
+      "btl_score": 2.384413434659152,
+      "final_score": 1.8439999999999996,
+      "aligned_score": 2.6160517706371316,
+      "z_score": 0.17407765595569763,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 23,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.13683v1.pdf": {
+    "score": 52,
+    "detail": {
+      "total_score": 52,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "揭示了SLE与LQG中参数间精确关系，对偏转布朗排列统计有重要应用",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#24。",
+      "paper_id": "2510.13683v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811c8aec0f1d961bc5a0f23d741f1",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2445,
+        "completion_tokens": 805,
+        "total_tokens": 3250,
+        "reasoning_length": 1260,
+        "content_length": 504
+      },
+      "single_WPS": 3.87,
+      "btl_score": 2.4051953760393268,
+      "final_score": 1.744,
+      "aligned_score": 2.6160517706371316,
+      "z_score": 0.17407765595569763,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 24,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14904v1.pdf": {
+    "score": 47,
+    "detail": {
+      "total_score": 47,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出MaskCaptioner，通过联合检测、跟踪和描述视频中的对象轨迹，实现视频对象密集描述的新方法",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#25。",
+      "paper_id": "2510.14904v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018115b23d16af49a0f1c728ba77121",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2643,
+        "completion_tokens": 804,
+        "total_tokens": 3447,
+        "reasoning_length": 1235,
+        "content_length": 494
+      },
+      "single_WPS": 3.99,
+      "btl_score": 2.1723492331418934,
+      "final_score": 1.108,
+      "aligned_score": 2.383948229362868,
+      "z_score": -0.17407765595569788,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 25,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.13697v1.pdf": {
+    "score": 47,
+    "detail": {
+      "total_score": 47,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "通过扩展上下文窗口和RoPE参数，实现了高效的项目级代码补全。",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#26。",
+      "paper_id": "2510.13697v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181143a69b1d6b2bce3e63d3a8a58f",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2718,
+        "completion_tokens": 804,
+        "total_tokens": 3522,
+        "reasoning_length": 1235,
+        "content_length": 494
+      },
+      "single_WPS": 3.88,
+      "btl_score": 2.028000089595715,
+      "final_score": 1.1439999999999997,
+      "aligned_score": 2.383948229362868,
+      "z_score": -0.17407765595569794,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 26,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14786v1.pdf": {
+    "score": 47,
+    "detail": {
+      "total_score": 47,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "揭示了高斯自由场在规则树上的临界层集渗流尺度极限",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#27。",
+      "paper_id": "2510.14786v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181190371721addb09d750a792fa4c",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 1977,
+        "completion_tokens": 804,
+        "total_tokens": 2781,
+        "reasoning_length": 1235,
+        "content_length": 494
+      },
+      "single_WPS": 4.109999999999999,
+      "btl_score": 1.9908077041125596,
+      "final_score": 1.044,
+      "aligned_score": 2.383948229362868,
+      "z_score": -0.17407765595569794,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 27,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14813v1.pdf": {
+    "score": 47,
+    "detail": {
+      "total_score": 47,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "QFI作为热动力学探针，揭示了量子磁体相变和相图中的特征能量尺度",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#28。",
+      "paper_id": "2510.14813v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811e1de6ee4699ecc5ec449c92d12",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3699,
+        "completion_tokens": 804,
+        "total_tokens": 4503,
+        "reasoning_length": 1235,
+        "content_length": 494
+      },
+      "single_WPS": 4.09,
+      "btl_score": 2.5025255171813248,
+      "final_score": 1.1519999999999997,
+      "aligned_score": 2.383948229362868,
+      "z_score": -0.17407765595569777,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 28,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14961v1.pdf": {
+    "score": 47,
+    "detail": {
+      "total_score": 47,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出高效并行采样器，加速循环深度模型生成",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#29。",
+      "paper_id": "2510.14961v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018113ccc7be63d1f360edc49c65530",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3374,
+        "completion_tokens": 804,
+        "total_tokens": 4178,
+        "reasoning_length": 1235,
+        "content_length": 494
+      },
+      "single_WPS": 3.75,
+      "btl_score": 2.0596681248366884,
+      "final_score": 1.8039999999999996,
+      "aligned_score": 2.3545214065093383,
+      "z_score": -0.21821789023599228,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 29,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14968v1.pdf": {
+    "score": 43,
+    "detail": {
+      "total_score": 43,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 90,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "RDD通过检索自动分解演示，提高长时任务规划器的鲁棒性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#30。",
+      "paper_id": "2510.14968v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018119a6a78e5cbd55860dd7cfa5fb5",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2791,
+        "completion_tokens": 804,
+        "total_tokens": 3595,
+        "reasoning_length": 1215,
+        "content_length": 486
+      },
+      "single_WPS": 3.96,
+      "btl_score": 1.3532402636383538,
+      "final_score": 0.40800000000000014,
+      "aligned_score": 2.1518446880886044,
+      "z_score": -0.5222329678670935,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 30,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14384v1.pdf": {
+    "score": 43,
+    "detail": {
+      "total_score": 43,
+      "architecture_primitive_score": 60,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 70,
+      "summary": "提出了一种针对ARM二进制补丁的局部重组装技术，有效降低漏洞风险。",
+      "strengths": [
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#31。",
+      "paper_id": "2510.14384v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018111c0a1ff5a0fe4c6fcba393bfc5",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2388,
+        "completion_tokens": 804,
+        "total_tokens": 3192,
+        "reasoning_length": 1215,
+        "content_length": 486
+      },
+      "single_WPS": 3.5700000000000003,
+      "btl_score": 1.7841155344553017,
+      "final_score": 0.44399999999999973,
+      "aligned_score": 2.1518446880886044,
+      "z_score": -0.5222329678670935,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 31,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14734v1.pdf": {
+    "score": 43,
+    "detail": {
+      "total_score": 43,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "揭示了FRI模型在四维及以上维度的临界强度渐近界限，具有理论创新性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#32。",
+      "paper_id": "2510.14734v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018114033836327769ad4d469784acb",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 1505,
+        "completion_tokens": 804,
+        "total_tokens": 2309,
+        "reasoning_length": 1215,
+        "content_length": 486
+      },
+      "single_WPS": 4.109999999999999,
+      "btl_score": 1.3775658526829628,
+      "final_score": 0.3440000000000001,
+      "aligned_score": 2.1518446880886044,
+      "z_score": -0.5222329678670935,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 32,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14740v1.pdf": {
+    "score": 43,
+    "detail": {
+      "total_score": 43,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出Krylov复杂度作为量子Mpemba效应的探测工具，提供新的物理现象解释视角",
+      "strengths": [
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#33。",
+      "paper_id": "2510.14740v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018110b60dee545339de01d26f3c721",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 1828,
+        "completion_tokens": 804,
+        "total_tokens": 2632,
+        "reasoning_length": 1215,
+        "content_length": 486
+      },
+      "single_WPS": 3.76,
+      "btl_score": 1.8503266361403117,
+      "final_score": 0.45199999999999974,
+      "aligned_score": 2.1518446880886044,
+      "z_score": -0.5222329678670934,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 33,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14919v1.pdf": {
+    "score": 41,
+    "detail": {
+      "total_score": 41,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 70,
+      "summary": "提出基于上下文的扩展模型，准确预测任务性能，为高效长上下文LLM设计提供指导",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#34。",
+      "paper_id": "2510.14919v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018118016f901320d1df42ce7d65781",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3115,
+        "completion_tokens": 804,
+        "total_tokens": 3919,
+        "reasoning_length": 1205,
+        "content_length": 482
+      },
+      "single_WPS": 3.9099999999999997,
+      "btl_score": 1.3046552685710253,
+      "final_score": 1.1039999999999996,
+      "aligned_score": 2.0635642195280153,
+      "z_score": -0.654653670707977,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 34,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14480v1.pdf": {
+    "score": 38,
+    "detail": {
+      "total_score": 38,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "首次在Lean中形式化MEV，为DeFi协议提供机器验证的MEV界限",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#35。",
+      "paper_id": "2510.14480v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018114b375b1fb28b337d9a9708cb07",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3259,
+        "completion_tokens": 803,
+        "total_tokens": 4062,
+        "reasoning_length": 1190,
+        "content_length": 476
+      },
+      "single_WPS": 3.8200000000000003,
+      "btl_score": 0.9704669308769388,
+      "final_score": -0.2560000000000002,
+      "aligned_score": 1.9197411468143406,
+      "z_score": -0.8703882797784891,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 35,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.13733v1.pdf": {
+    "score": 38,
+    "detail": {
+      "total_score": 38,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "揭示了临界分支随机游走驱动下IDLA的相变，对数学理论有重要贡献",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#36。",
+      "paper_id": "2510.13733v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181111b86d56d9c6a566ada5ff434a",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 1875,
+        "completion_tokens": 803,
+        "total_tokens": 2678,
+        "reasoning_length": 1190,
+        "content_length": 476
+      },
+      "single_WPS": 3.83,
+      "btl_score": 1.139010620298654,
+      "final_score": -0.35599999999999987,
+      "aligned_score": 1.9197411468143406,
+      "z_score": -0.8703882797784891,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 36,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14761v1.pdf": {
+    "score": 38,
+    "detail": {
+      "total_score": 38,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 50,
+      "summary": "提出了一种新的半经典初始值表示，解决了高温极限下的发散问题",
+      "strengths": [
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#37。",
+      "paper_id": "2510.14761v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811ac7068cccc4fed36a8dc1100f0",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3677,
+        "completion_tokens": 803,
+        "total_tokens": 4480,
+        "reasoning_length": 1190,
+        "content_length": 476
+      },
+      "single_WPS": 3.7600000000000002,
+      "btl_score": 1.2163290465056074,
+      "final_score": -0.24800000000000022,
+      "aligned_score": 1.9197411468143406,
+      "z_score": -0.8703882797784891,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 37,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14975v1.pdf": {
+    "score": 38,
+    "detail": {
+      "total_score": 38,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 90,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "提出大规模配对数据集和对比性身份损失，有效缓解复制粘贴问题，提升可控性和身份一致性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#38。",
+      "paper_id": "2510.14975v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018111da2f3c8f0ab25ff7f62509587",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3741,
+        "completion_tokens": 803,
+        "total_tokens": 4544,
+        "reasoning_length": 1190,
+        "content_length": 476
+      },
+      "single_WPS": 3.75,
+      "btl_score": 1.4340248315599957,
+      "final_score": -0.2919999999999998,
+      "aligned_score": 1.9197411468143404,
+      "z_score": -0.8703882797784892,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 38,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14936v1.pdf": {
+    "score": 35,
+    "detail": {
+      "total_score": 35,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "提出新颖的WeightLens和CircuitLens方法，提升神经网络可解释性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#39。",
+      "paper_id": "2510.14936v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018116ade9746f80364559f57f6634d",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3271,
+        "completion_tokens": 803,
+        "total_tokens": 4074,
+        "reasoning_length": 1175,
+        "content_length": 470
+      },
+      "single_WPS": 3.83,
+      "btl_score": 0.6954424297954375,
+      "final_score": 0.4039999999999997,
+      "aligned_score": 1.7726070325466923,
+      "z_score": -1.0910894511799616,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 39,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14972v1.pdf": {
+    "score": 33,
+    "detail": {
+      "total_score": 33,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "揭示LLM代码理解中的隐性问题，强调语法感知分词的重要性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#40。",
+      "paper_id": "2510.14972v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181126169d894fcffea4fed15c8e27",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2626,
+        "completion_tokens": 803,
+        "total_tokens": 3429,
+        "reasoning_length": 1165,
+        "content_length": 466
+      },
+      "single_WPS": 3.8600000000000003,
+      "btl_score": 0.0002092091442059226,
+      "final_score": -0.9560000000000002,
+      "aligned_score": 1.6876376055400768,
+      "z_score": -1.2185435916898846,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 40,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14410v1.pdf": {
+    "score": 33,
+    "detail": {
+      "total_score": 33,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 40,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "构建了受控粗糙路径意义下的随机多孤子，量化分析了噪声对孤子动力学的影响。",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#41。",
+      "paper_id": "2510.14410v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181173de32964f1c385dfc7dc9ccf5",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2976,
+        "completion_tokens": 803,
+        "total_tokens": 3779,
+        "reasoning_length": 1165,
+        "content_length": 466
+      },
+      "single_WPS": 3.7,
+      "btl_score": 0.7507553142709855,
+      "final_score": -1.0559999999999998,
+      "aligned_score": 1.6876376055400768,
+      "z_score": -1.2185435916898846,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 41,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14679v1.pdf": {
+    "score": 33,
+    "detail": {
+      "total_score": 33,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "扩展了非线性朗道能级理论，对多任意子谱问题有新见解",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#42。",
+      "paper_id": "2510.14679v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811708f12b63e7eeffee2e42a0b91",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3791,
+        "completion_tokens": 803,
+        "total_tokens": 4594,
+        "reasoning_length": 1165,
+        "content_length": 466
+      },
+      "single_WPS": 3.8899999999999997,
+      "btl_score": 0.9892473258054448,
+      "final_score": -0.9480000000000002,
+      "aligned_score": 1.6876376055400768,
+      "z_score": -1.2185435916898848,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 42,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14952v1.pdf": {
+    "score": 33,
+    "detail": {
+      "total_score": 33,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "直接从语言到动作，减少中间阶段，提高控制精度和反应速度",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "对齐/后训练范式表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#43。",
+      "paper_id": "2510.14952v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181124d4cc4768eea889101430d0d1",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 803,
+        "total_tokens": 4392,
+        "reasoning_length": 1165,
+        "content_length": 466
+      },
+      "single_WPS": 4.08,
+      "btl_score": 0.8453637494474955,
+      "final_score": -0.9919999999999998,
+      "aligned_score": 1.6876376055400766,
+      "z_score": -1.218543591689885,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 43,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14925v1.pdf": {
+    "score": 29,
+    "detail": {
+      "total_score": 29,
+      "architecture_primitive_score": 60,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "提出基于康德哲学的推理系统过自信诊断方法。",
+      "strengths": [
+        "技术创新有亮点",
+        "实验设计合理"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分，全局排名#44。",
+      "paper_id": "2510.14925v1",
+      "api_model": "glm-4",
+      "api_request_id": "2025101811ebdad15ec857b4913d9dca0120",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2672,
+        "completion_tokens": 802,
+        "total_tokens": 3474,
+        "reasoning_length": 1145,
+        "content_length": 458
+      },
+      "single_WPS": 3.3200000000000003,
+      "btl_score": 0.0,
+      "final_score": -0.29600000000000026,
+      "aligned_score": 1.481649845565369,
+      "z_score": -1.5275252316519463,
+      "gap_enforced": true,
+      "category": "cs.CL",
+      "global_rank": 44,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14971v1.pdf": {
+    "score": 29,
+    "detail": {
+      "total_score": 29,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 60,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 40,
+      "summary": "研究拓扑量子场论中有限群的不变量，为群论提供新的视角",
+      "strengths": [
+        "技术创新有亮点",
+        "实验设计合理"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分，全局排名#45。",
+      "paper_id": "2510.14971v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181131af1e1253b20e972ff3d7b57b",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 1310,
+        "completion_tokens": 802,
+        "total_tokens": 2112,
+        "reasoning_length": 1145,
+        "content_length": 458
+      },
+      "single_WPS": 3.52,
+      "btl_score": 0.0,
+      "final_score": -1.6480000000000001,
+      "aligned_score": 1.4555340642658132,
+      "z_score": -1.5666989036012802,
+      "gap_enforced": true,
+      "category": "quant-ph",
+      "global_rank": 45,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14976v1.pdf": {
+    "score": 29,
+    "detail": {
+      "total_score": 29,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 60,
+      "responsibility_fairness_score": 60,
+      "summary": "提出基于邻近交互姿态的动画框架，有效利用先验知识进行交互动画合成",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分，全局排名#46。",
+      "paper_id": "2510.14976v1",
+      "api_model": "glm-4",
+      "api_request_id": "20251018116016237a082a0948528a3a1885",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3241,
+        "completion_tokens": 802,
+        "total_tokens": 4043,
+        "reasoning_length": 1145,
+        "content_length": 458
+      },
+      "single_WPS": 3.6400000000000006,
+      "btl_score": 0.0,
+      "final_score": -1.6919999999999997,
+      "aligned_score": 1.455534064265813,
+      "z_score": -1.5666989036012804,
+      "gap_enforced": true,
+      "category": "cs.CV",
+      "global_rank": 46,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14625v1.pdf": {
+    "score": 29,
+    "detail": {
+      "total_score": 29,
+      "architecture_primitive_score": 50,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 60,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 60,
+      "responsibility_fairness_score": 50,
+      "summary": "深入分析软件测试教育需求，揭示行业与学术间的知识差距",
+      "strengths": [
+        "技术创新有亮点",
+        "实验设计合理"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分，全局排名#47。",
+      "paper_id": "2510.14625v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181156a19702e175e6b8f2283ce2c8",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 3259,
+        "completion_tokens": 802,
+        "total_tokens": 4061,
+        "reasoning_length": 1145,
+        "content_length": 458
+      },
+      "single_WPS": 2.8800000000000003,
+      "btl_score": 0.0,
+      "final_score": -1.6560000000000001,
+      "aligned_score": 1.455534064265813,
+      "z_score": -1.5666989036012804,
+      "gap_enforced": true,
+      "category": "cs.SE",
+      "global_rank": 47,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  },
+  "2510.14153v1.pdf": {
+    "score": 29,
+    "detail": {
+      "total_score": 29,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 70,
+      "summary": "研究随机高阶热方程的解的多尺度渐近行为，提供理论结果和数值示例",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分，全局排名#48。",
+      "paper_id": "2510.14153v1",
+      "api_model": "glm-4",
+      "api_request_id": "202510181105f2104c2849e97945e5ff1d09",
+      "api_created_timestamp": 1760973533,
+      "token_usage": {
+        "prompt_tokens": 2543,
+        "completion_tokens": 802,
+        "total_tokens": 3345,
+        "reasoning_length": 1145,
+        "content_length": 458
+      },
+      "single_WPS": 4.029999999999999,
+      "btl_score": 0.0,
+      "final_score": -1.7559999999999998,
+      "aligned_score": 1.455534064265813,
+      "z_score": -1.5666989036012804,
+      "gap_enforced": true,
+      "category": "math.PR",
+      "global_rank": 48,
+      "is_calibration": false,
+      "calibration_rank": null
+    }
+  }
+}

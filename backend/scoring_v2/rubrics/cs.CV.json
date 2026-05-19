@@ -1,0 +1,103 @@
+{
+  "dimension_defs": [
+    {
+      "name": "architecture_innovation",
+      "description": "架构创新与设计深度",
+      "weight_hint": 0.3
+    },
+    {
+      "name": "methodological_innovation",
+      "description": "方法论创新与实用性",
+      "weight_hint": 0.25
+    },
+    {
+      "name": "technical_depth",
+      "description": "技术深度与复杂性",
+      "weight_hint": 0.2
+    },
+    {
+      "name": "practicality",
+      "description": "实用性与应用价值",
+      "weight_hint": 0.15
+    },
+    {
+      "name": "evidence_quality",
+      "description": "证据质量与可复现性",
+      "weight_hint": 0.1
+    },
+    {
+      "name": "ethics_and_responsibility",
+      "description": "伦理考量与责任",
+      "weight_hint": 0.1
+    }
+  ],
+  "priority": [
+    "architecture_innovation",
+    "methodological_innovation",
+    "technical_depth",
+    "practicality",
+    "evidence_quality",
+    "ethics_and_responsibility"
+  ],
+  "positive_evidence_patterns": {
+    "architecture_innovation": [
+      "提出全新的架构设计或改进",
+      "解决现有架构的局限性",
+      "架构设计具有创新性和突破性"
+    ],
+    "methodological_innovation": [
+      "提出新的方法论或改进现有方法",
+      "方法论具有显著提升性能或效率",
+      "方法论具有广泛的应用前景"
+    ],
+    "technical_depth": [
+      "技术实现复杂且深入",
+      "涉及多个领域的技术融合",
+      "技术难点得到有效解决"
+    ],
+    "practicality": [
+      "方法或模型易于部署和应用",
+      "在真实场景中表现出色",
+      "具有实际应用价值"
+    ],
+    "evidence_quality": [
+      "实验设计严谨，结果可靠",
+      "提供充分的实验证据支持",
+      "结果可复现"
+    ],
+    "ethics_and_responsibility": [
+      "考虑伦理问题，如数据隐私和偏见",
+      "提出缓解措施以减少负面影响",
+      "对潜在风险进行评估"
+    ]
+  },
+  "negative_patterns": {
+    "architecture_innovation": [
+      "仅对现有架构进行微调",
+      "缺乏架构创新性"
+    ],
+    "methodological_innovation": [
+      "方法论缺乏创新性",
+      "方法论未显著提升性能"
+    ],
+    "technical_depth": [
+      "技术实现简单，缺乏深度",
+      "技术难点未得到有效解决"
+    ],
+    "practicality": [
+      "方法或模型难以部署和应用",
+      "在真实场景中表现不佳",
+      "缺乏实际应用价值"
+    ],
+    "evidence_quality": [
+      "实验设计不严谨，结果不可靠",
+      "缺乏实验证据支持",
+      "结果不可复现"
+    ],
+    "ethics_and_responsibility": [
+      "未考虑伦理问题",
+      "未提出缓解措施",
+      "未对潜在风险进行评估"
+    ]
+  }
+}

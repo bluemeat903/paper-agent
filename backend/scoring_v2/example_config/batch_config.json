@@ -1,0 +1,26 @@
+{
+  "comment": "批处理配置示例 - 支持处理多个批次的论文",
+  "batches": {
+    "batch1_cv_papers": {
+      "papers_dir": "/path/to/batch1/papers",
+      "categories": "configs/batch1_categories.json",
+      "calibration": "configs/batch1_calibration.json",
+      "gt": "configs/batch1_gt.json",
+      "output_dir": "./output/batch1",
+      "use_vision": true
+    },
+    "batch2_cl_papers": {
+      "papers_dir": "/path/to/batch2/papers",
+      "categories": "configs/batch2_categories.json",
+      "output_dir": "./output/batch2",
+      "use_vision": false
+    },
+    "batch3_mixed": {
+      "papers_dir": "/path/to/batch3/papers",
+      "categories": "configs/batch3_categories.json",
+      "calibration": "configs/batch3_calibration.json",
+      "output_dir": "./output/batch3",
+      "use_vision": true
+    }
+  }
+}

@@ -1,0 +1,1073 @@
+2025-10-27 10:21:18,078 - __main__ - INFO - Loading paper categories from merged_categories.json
+2025-10-27 10:21:18,078 - __main__ - INFO - Found 48 papers across 5 categories
+2025-10-27 10:21:18,079 - __main__ - INFO - Initializing scoring pipeline...
+2025-10-27 10:21:18,082 - __main__ - INFO - Starting scoring pipeline...
+2025-10-27 10:21:18,082 - main - INFO - Starting V2 scoring pipeline for 48 papers
+2025-10-27 10:21:18,082 - main - INFO - Loading existing rubrics...
+2025-10-27 10:21:18,083 - agents.rubric_builder - WARNING - Rubric not found for math.PR, using default
+2025-10-27 10:21:18,084 - agents.rubric_builder - WARNING - Rubric not found for cs.SE, using default
+2025-10-27 10:21:18,085 - main - INFO - Reading 48 papers...
+2025-10-27 10:21:18,248 - agents.reader - INFO - Extracted from 2510.14952v1.pdf: title=True, abstract=1000 chars, evidence=1351 chars, images=0
+2025-10-27 10:21:18,341 - agents.reader - INFO - Extracted from 2510.14919v1.pdf: title=True, abstract=1000 chars, evidence=1335 chars, images=0
+2025-10-27 10:21:18,446 - agents.reader - INFO - Extracted from 2510.14279v1.pdf: title=True, abstract=1000 chars, evidence=434 chars, images=0
+2025-10-27 10:21:18,520 - agents.reader - INFO - Extracted from 2510.14740v1.pdf: title=True, abstract=674 chars, evidence=498 chars, images=0
+2025-10-27 10:21:18,676 - agents.reader - INFO - Extracted from 2510.14943v1.pdf: title=True, abstract=1000 chars, evidence=1427 chars, images=0
+2025-10-27 10:21:18,892 - agents.reader - INFO - Extracted from 2510.14755v1.pdf: title=True, abstract=0 chars, evidence=825 chars, images=0
+2025-10-27 10:21:18,985 - agents.reader - INFO - Extracted from 2510.14913v1.pdf: title=True, abstract=1000 chars, evidence=1297 chars, images=0
+2025-10-27 10:21:19,059 - agents.reader - INFO - Extracted from 2510.14635v1.pdf: title=True, abstract=1000 chars, evidence=1275 chars, images=0
+2025-10-27 10:21:19,129 - agents.reader - INFO - Extracted from 2510.13733v1.pdf: title=True, abstract=1000 chars, evidence=460 chars, images=0
+2025-10-27 10:21:19,254 - agents.reader - INFO - Extracted from 2510.14744v1.pdf: title=True, abstract=0 chars, evidence=988 chars, images=0
+2025-10-27 10:21:19,409 - agents.reader - INFO - Extracted from 2510.14912v1.pdf: title=True, abstract=0 chars, evidence=1252 chars, images=0
+2025-10-27 10:21:19,540 - agents.reader - INFO - Extracted from 2510.14480v1.pdf: title=True, abstract=0 chars, evidence=422 chars, images=0
+2025-10-27 10:21:19,653 - agents.reader - INFO - Extracted from 2510.14979v1.pdf: title=True, abstract=1000 chars, evidence=1328 chars, images=0
+2025-10-27 10:21:19,728 - agents.reader - INFO - Extracted from 2510.14055v1.pdf: title=True, abstract=1000 chars, evidence=1079 chars, images=0
+2025-10-27 10:21:19,801 - agents.reader - INFO - Extracted from 2510.14786v1.pdf: title=True, abstract=1000 chars, evidence=316 chars, images=0
+2025-10-27 10:21:19,891 - agents.reader - INFO - Extracted from 2510.14949v1.pdf: title=True, abstract=1000 chars, evidence=1238 chars, images=0
+2025-10-27 10:21:19,958 - agents.reader - INFO - Extracted from 2510.14971v1.pdf: title=True, abstract=1000 chars, evidence=70 chars, images=0
+2025-10-27 10:21:20,024 - agents.reader - INFO - Extracted from 2510.14153v1.pdf: title=True, abstract=1000 chars, evidence=130 chars, images=0
+2025-10-27 10:21:20,102 - agents.reader - INFO - Extracted from 2510.14625v1.pdf: title=True, abstract=1000 chars, evidence=1099 chars, images=0
+2025-10-27 10:21:20,206 - agents.reader - INFO - Extracted from 2510.14410v1.pdf: title=True, abstract=1000 chars, evidence=0 chars, images=0
+2025-10-27 10:21:20,287 - agents.reader - INFO - Extracted from 2510.14659v1.pdf: title=True, abstract=1000 chars, evidence=0 chars, images=0
+2025-10-27 10:21:20,392 - agents.reader - INFO - Extracted from 2510.14341v1.pdf: title=True, abstract=0 chars, evidence=1350 chars, images=0
+2025-10-27 10:21:20,465 - agents.reader - INFO - Extracted from 2510.14928v1.pdf: title=True, abstract=0 chars, evidence=978 chars, images=0
+2025-10-27 10:21:20,540 - agents.reader - INFO - Extracted from 2510.14972v1.pdf: title=True, abstract=1000 chars, evidence=914 chars, images=0
+2025-10-27 10:21:20,665 - agents.reader - INFO - Extracted from 2510.14958v1.pdf: title=True, abstract=1000 chars, evidence=1399 chars, images=0
+2025-10-27 10:21:20,765 - agents.reader - INFO - Extracted from 2510.13683v1.pdf: title=True, abstract=1000 chars, evidence=1039 chars, images=0
+2025-10-27 10:21:20,805 - agents.reader - INFO - Extracted from 2510.13697v1.pdf: title=True, abstract=1000 chars, evidence=764 chars, images=0
+2025-10-27 10:21:20,976 - agents.reader - INFO - Extracted from 2510.14976v1.pdf: title=True, abstract=1000 chars, evidence=1401 chars, images=0
+2025-10-27 10:21:21,060 - agents.reader - INFO - Extracted from 2510.14968v1.pdf: title=True, abstract=1000 chars, evidence=1380 chars, images=0
+2025-10-27 10:21:21,142 - agents.reader - INFO - Extracted from 2510.14901v1.pdf: title=True, abstract=1000 chars, evidence=1279 chars, images=0
+2025-10-27 10:21:21,206 - agents.reader - INFO - Extracted from 2510.14761v1.pdf: title=True, abstract=0 chars, evidence=1315 chars, images=0
+2025-10-27 10:21:21,268 - agents.reader - INFO - Extracted from 2510.14936v1.pdf: title=True, abstract=1000 chars, evidence=1253 chars, images=0
+2025-10-27 10:21:21,971 - agents.reader - INFO - Extracted from 2510.14739v1.pdf: title=True, abstract=0 chars, evidence=1244 chars, images=0
+2025-10-27 10:21:22,078 - agents.reader - INFO - Extracted from 2510.14679v1.pdf: title=True, abstract=0 chars, evidence=163 chars, images=0
+2025-10-27 10:21:22,147 - agents.reader - INFO - Extracted from 2510.14925v1.pdf: title=True, abstract=1000 chars, evidence=823 chars, images=0
+2025-10-27 10:21:22,367 - agents.reader - INFO - Extracted from 2510.14981v1.pdf: title=True, abstract=1000 chars, evidence=1368 chars, images=0
+2025-10-27 10:21:22,450 - agents.reader - INFO - Extracted from 2510.14384v1.pdf: title=True, abstract=0 chars, evidence=1565 chars, images=0
+2025-10-27 10:21:22,521 - agents.reader - INFO - Extracted from 2510.14284v1.pdf: title=True, abstract=0 chars, evidence=827 chars, images=0
+2025-10-27 10:21:22,646 - agents.reader - INFO - Extracted from 2510.14955v1.pdf: title=True, abstract=1000 chars, evidence=1364 chars, images=0
+2025-10-27 10:21:22,749 - agents.reader - INFO - Extracted from 2510.14811v1.pdf: title=True, abstract=0 chars, evidence=914 chars, images=0
+2025-10-27 10:21:22,830 - agents.reader - INFO - Extracted from 2510.14734v1.pdf: title=True, abstract=1000 chars, evidence=486 chars, images=0
+2025-10-27 10:21:22,935 - agents.reader - INFO - Extracted from 2510.14904v1.pdf: title=True, abstract=1000 chars, evidence=1168 chars, images=0
+2025-10-27 10:21:23,020 - agents.reader - INFO - Extracted from 2510.14798v1.pdf: title=True, abstract=1000 chars, evidence=316 chars, images=0
+2025-10-27 10:21:23,355 - agents.reader - INFO - Extracted from 2510.14813v1.pdf: title=True, abstract=0 chars, evidence=1021 chars, images=0
+2025-10-27 10:21:23,505 - agents.reader - INFO - Extracted from 2510.14961v1.pdf: title=True, abstract=1000 chars, evidence=1153 chars, images=0
+2025-10-27 10:21:23,604 - agents.reader - INFO - Extracted from 2510.14967v1.pdf: title=True, abstract=1000 chars, evidence=984 chars, images=0
+2025-10-27 10:21:23,701 - agents.reader - INFO - Extracted from 2510.14036v1.pdf: title=True, abstract=1000 chars, evidence=1107 chars, images=0
+2025-10-27 10:21:23,883 - agents.reader - INFO - Extracted from 2510.14975v1.pdf: title=True, abstract=1000 chars, evidence=1331 chars, images=0
+2025-10-27 10:21:23,884 - main - INFO - Read 48 papers successfully
+2025-10-27 10:21:23,884 - main - INFO - Scoring all papers...
+2025-10-27 10:21:23,886 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:23,920 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:23,929 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:23,956 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:23,957 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:23,984 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:23,985 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,011 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,012 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,040 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,041 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,067 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,068 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,095 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,096 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,123 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,128 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,155 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,156 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,183 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,184 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,211 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,212 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,239 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,239 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,266 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,267 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,294 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,294 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,322 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,322 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,349 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,350 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,377 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,377 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,404 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,405 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,432 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,433 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,459 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,460 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,487 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,488 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,515 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,515 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,541 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,542 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,569 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,570 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,597 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,598 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,625 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,626 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,652 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,653 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,678 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,679 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,706 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,706 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,731 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,732 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,761 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,761 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,788 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,789 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,816 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,816 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,843 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,843 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,870 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,871 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,898 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,899 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,924 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,925 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,951 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,952 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:24,979 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:24,979 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,006 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,006 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,031 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,032 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,058 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,059 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,084 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,085 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,110 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,111 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,138 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,138 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,165 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,166 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,193 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:25,194 - agents.single_scorer - INFO - Scoring paper with model glm-4-plus
+2025-10-27 10:21:25,221 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:28,263 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,264 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:28,264 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,401 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,402 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:28,402 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,620 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,620 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:28,620 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,626 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,627 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,628 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 10:21:28,628 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,628 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 10:21:28,628 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,671 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,672 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:28,672 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,683 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,684 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 10:21:28,684 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,690 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,691 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 10:21:28,691 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,719 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,719 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:28,720 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,770 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,771 - services.glm_client - INFO - GLM API response received, length: 221
+2025-10-27 10:21:28,771 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,776 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,776 - services.glm_client - INFO - GLM API response received, length: 276
+2025-10-27 10:21:28,776 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 10:21:28,805 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,805 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 10:21:28,806 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,806 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,807 - services.glm_client - INFO - GLM API response received, length: 232
+2025-10-27 10:21:28,807 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,846 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,847 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:28,847 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,938 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,938 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:28,939 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:28,982 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:28,982 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:28,983 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,019 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,020 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 10:21:29,020 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,023 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,023 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 10:21:29,023 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,097 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,097 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,097 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,115 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,115 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:29,115 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,215 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,215 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,216 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,219 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,220 - services.glm_client - INFO - GLM API response received, length: 244
+2025-10-27 10:21:29,220 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,245 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,246 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,246 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,285 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,286 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,286 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,311 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,312 - services.glm_client - INFO - GLM API response received, length: 217
+2025-10-27 10:21:29,312 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,364 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,365 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,365 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,365 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,366 - services.glm_client - INFO - GLM API response received, length: 232
+2025-10-27 10:21:29,366 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,439 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,440 - services.glm_client - INFO - GLM API response received, length: 276
+2025-10-27 10:21:29,440 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 10:21:29,458 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,458 - services.glm_client - INFO - GLM API response received, length: 219
+2025-10-27 10:21:29,458 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,532 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,533 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,533 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,827 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,828 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,828 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,906 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,907 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:29,907 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:29,929 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:29,930 - services.glm_client - INFO - GLM API response received, length: 246
+2025-10-27 10:21:29,930 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:30,090 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:30,091 - services.glm_client - INFO - GLM API response received, length: 276
+2025-10-27 10:21:30,091 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 10:21:30,173 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:30,174 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:30,174 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:30,431 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:30,432 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:30,432 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:30,731 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:30,731 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:30,732 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:30,742 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:30,743 - services.glm_client - INFO - GLM API response received, length: 390
+2025-10-27 10:21:30,743 - agents.single_scorer - ERROR - Failed to score paper: 'list' object has no attribute 'get'
+2025-10-27 10:21:30,837 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:30,838 - services.glm_client - INFO - GLM API response received, length: 218
+2025-10-27 10:21:30,838 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:31,133 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:31,134 - services.glm_client - INFO - GLM API response received, length: 246
+2025-10-27 10:21:31,134 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:31,227 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:31,228 - services.glm_client - INFO - GLM API response received, length: 244
+2025-10-27 10:21:31,228 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:31,672 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:31,673 - services.glm_client - INFO - GLM API response received, length: 231
+2025-10-27 10:21:31,673 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:32,709 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:32,710 - services.glm_client - INFO - GLM API response received, length: 220
+2025-10-27 10:21:32,711 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:33,153 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:33,154 - services.glm_client - INFO - GLM API response received, length: 617
+2025-10-27 10:21:33,155 - services.glm_client - ERROR - Failed to parse JSON. Raw response: ```json
+{
+  "scores": [
+    {
+      "innovation": 3.5,
+      "algorithm_efficiency": 2.5,
+      "theoretical_depth": 3.0,
+      "experiment_reliability": 3.0,
+      "application_potential": 2.5,
+      "methodological_innovation": 3.0
+    }
+  ],
+  "weighted_scores": {
+    "innovation": 3.5 * 0.40,
+    "algorithm_efficiency": 2.5 * 0.30,
+    "theoretical_depth": 3.0 * 0.20,
+    "experiment_reliability": 3.0 * 0.10,
+    "application_potential": 2.5 * 0.05,
+    "methodological_innovation": 3.0 * 0.05
+  },
+  "final_score": (3.5 * 0.40) + (2.5 * 0.30) + (3.0 * 0.20) + (3.0 * 0.10) + (2.5 * 0.05) + (3.0 * 0.05)
+}
+```
+2025-10-27 10:21:33,155 - services.glm_client - ERROR - Extracted JSON: {
+  "scores": [
+    {
+      "innovation": 3.5,
+      "algorithm_efficiency": 2.5,
+      "theoretical_depth": 3.0,
+      "experiment_reliability": 3.0,
+      "application_potential": 2.5,
+      "methodological_innovation": 3.0
+    }
+  ],
+  "weighted_scores": {
+    "innovation": 3.5 * 0.40,
+    "algorithm_efficiency": 2.5 * 0.30,
+    "theoretical_depth": 3.0 * 0.20,
+    "experiment_reliability": 3.0 * 0.10,
+    "application_potential": 2.5 * 0.05,
+    "methodological_innovation": 3.0 * 0.05
+  },
+  "final_score": (3.5 * 0.40) + (2.5 * 0.30) + (3.0 * 0.20) + (3.0 * 0.10) + (2.5 * 0.05) + (3.0 * 0.05)
+}
+2025-10-27 10:21:33,155 - services.glm_client - ERROR - JSON parse error: Expecting ',' delimiter: line 13 column 23 (char 282)
+2025-10-27 10:21:33,155 - agents.single_scorer - ERROR - Failed to score paper: Expecting ',' delimiter: line 13 column 23 (char 282)
+2025-10-27 10:21:36,919 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:36,920 - services.glm_client - INFO - GLM API response received, length: 1854
+2025-10-27 10:21:36,920 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:38,743 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:38,745 - services.glm_client - INFO - GLM API response received, length: 1715
+2025-10-27 10:21:38,745 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:38,972 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:38,973 - services.glm_client - INFO - GLM API response received, length: 1484
+2025-10-27 10:21:38,973 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:39,842 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:39,843 - services.glm_client - INFO - GLM API response received, length: 1796
+2025-10-27 10:21:39,843 - agents.single_scorer - INFO - Scored paper: WPS=0.00
+2025-10-27 10:21:39,843 - main - INFO - Scored 48 papers
+2025-10-27 10:21:39,843 - main - INFO - Category cs.CV: 10 papers
+2025-10-27 10:21:39,843 - main - INFO - Category cs.CL: 8 papers
+2025-10-27 10:21:39,843 - main - INFO - Category cs.SE: 10 papers
+2025-10-27 10:21:39,843 - main - INFO - Category quant-ph: 10 papers
+2025-10-27 10:21:39,843 - main - INFO - Category math.PR: 10 papers
+2025-10-27 10:21:39,844 - main - INFO - Comparing papers within categories...
+2025-10-27 10:21:39,844 - main - INFO - Starting FULL pairwise comparisons for cs.CV: 45 pairs (C(10,2))
+2025-10-27 10:21:39,844 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14936v1
+2025-10-27 10:21:39,871 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:21:56,202 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:21:56,203 - services.glm_client - INFO - GLM API response received, length: 2264
+2025-10-27 10:21:56,203 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:21:56,203 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:21:57,231 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:22:11,957 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:22:11,959 - services.glm_client - INFO - GLM API response received, length: 2241
+2025-10-27 10:22:11,959 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:22:11,959 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:22:12,988 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:22:45,921 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:22:45,922 - services.glm_client - INFO - GLM API response received, length: 3809
+2025-10-27 10:22:45,923 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:22:45,923 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:22:45,923 - main - INFO - [cs.CV] Completed comparison 1/45: 2510.14979v1 vs 2510.14936v1
+2025-10-27 10:22:45,924 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14952v1
+2025-10-27 10:22:45,951 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:23:10,627 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:23:10,628 - services.glm_client - INFO - GLM API response received, length: 3803
+2025-10-27 10:23:10,628 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:23:10,628 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:23:11,656 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:23:37,150 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:23:37,260 - services.glm_client - INFO - GLM API response received, length: 3857
+2025-10-27 10:23:37,260 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:23:37,260 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:23:38,288 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:24:07,979 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:24:07,980 - services.glm_client - INFO - GLM API response received, length: 3712
+2025-10-27 10:24:07,980 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:24:07,980 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:24:07,980 - main - INFO - [cs.CV] Completed comparison 2/45: 2510.14979v1 vs 2510.14952v1
+2025-10-27 10:24:07,981 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14958v1
+2025-10-27 10:24:08,010 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:24:37,170 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:24:37,172 - services.glm_client - INFO - GLM API response received, length: 3687
+2025-10-27 10:24:37,172 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:24:37,172 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:24:38,199 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:25:03,327 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:25:03,328 - services.glm_client - INFO - GLM API response received, length: 3509
+2025-10-27 10:25:03,328 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:25:03,328 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:25:04,356 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:25:31,233 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:25:31,234 - services.glm_client - INFO - GLM API response received, length: 3662
+2025-10-27 10:25:31,234 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:25:31,234 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:25:31,234 - main - INFO - [cs.CV] Completed comparison 3/45: 2510.14979v1 vs 2510.14958v1
+2025-10-27 10:25:31,235 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14976v1
+2025-10-27 10:25:31,261 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:25:58,112 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:25:58,113 - services.glm_client - INFO - GLM API response received, length: 3946
+2025-10-27 10:25:58,113 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:25:58,114 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:25:59,142 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:26:21,404 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:26:21,405 - services.glm_client - INFO - GLM API response received, length: 3540
+2025-10-27 10:26:21,406 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:26:21,406 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:26:22,434 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:26:50,087 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:26:50,089 - services.glm_client - INFO - GLM API response received, length: 3917
+2025-10-27 10:26:50,089 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:26:50,089 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:26:50,089 - main - INFO - [cs.CV] Completed comparison 4/45: 2510.14979v1 vs 2510.14976v1
+2025-10-27 10:26:50,091 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14968v1
+2025-10-27 10:26:50,119 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:27:23,473 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:27:23,474 - services.glm_client - INFO - GLM API response received, length: 3541
+2025-10-27 10:27:23,474 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:27:23,474 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:27:24,503 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:27:51,436 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:27:51,437 - services.glm_client - INFO - GLM API response received, length: 3497
+2025-10-27 10:27:51,437 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:27:51,437 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:27:52,464 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:28:20,283 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:28:20,284 - services.glm_client - INFO - GLM API response received, length: 3496
+2025-10-27 10:28:20,284 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:28:20,284 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:28:20,284 - main - INFO - [cs.CV] Completed comparison 5/45: 2510.14979v1 vs 2510.14968v1
+2025-10-27 10:28:20,285 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14981v1
+2025-10-27 10:28:20,313 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:28:43,818 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:28:43,819 - services.glm_client - INFO - GLM API response received, length: 3829
+2025-10-27 10:28:43,819 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:28:43,819 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:28:44,847 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:29:12,416 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:29:12,418 - services.glm_client - INFO - GLM API response received, length: 3658
+2025-10-27 10:29:12,418 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:29:12,418 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:29:13,445 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:29:48,528 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:29:48,537 - services.glm_client - INFO - GLM API response received, length: 3829
+2025-10-27 10:29:48,538 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:29:48,538 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:29:48,538 - main - INFO - [cs.CV] Completed comparison 6/45: 2510.14979v1 vs 2510.14981v1
+2025-10-27 10:29:48,539 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14955v1
+2025-10-27 10:29:48,565 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:30:14,380 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:30:14,380 - services.glm_client - INFO - GLM API response received, length: 3485
+2025-10-27 10:30:14,381 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:30:14,381 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:30:15,409 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:30:47,582 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:30:47,584 - services.glm_client - INFO - GLM API response received, length: 3490
+2025-10-27 10:30:47,584 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:30:47,584 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:30:48,617 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:31:21,167 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:31:21,168 - services.glm_client - INFO - GLM API response received, length: 3838
+2025-10-27 10:31:21,168 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:31:21,168 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:31:21,169 - main - INFO - [cs.CV] Completed comparison 7/45: 2510.14979v1 vs 2510.14955v1
+2025-10-27 10:31:21,169 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14904v1
+2025-10-27 10:31:21,198 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:31:48,497 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:31:48,498 - services.glm_client - INFO - GLM API response received, length: 3661
+2025-10-27 10:31:48,499 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:31:48,499 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:31:49,528 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:32:16,652 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:32:16,653 - services.glm_client - INFO - GLM API response received, length: 3972
+2025-10-27 10:32:16,653 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:32:16,653 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:32:17,681 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:32:46,333 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:32:46,344 - services.glm_client - INFO - GLM API response received, length: 3550
+2025-10-27 10:32:46,344 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:32:46,345 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:32:46,345 - main - INFO - [cs.CV] Completed comparison 8/45: 2510.14979v1 vs 2510.14904v1
+2025-10-27 10:32:46,346 - agents.pairwise_referee - INFO - Comparing 2510.14979v1 vs 2510.14975v1
+2025-10-27 10:32:46,373 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:33:15,077 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:33:15,080 - services.glm_client - INFO - GLM API response received, length: 3629
+2025-10-27 10:33:15,080 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:33:15,080 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:33:16,109 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:33:42,829 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:33:42,830 - services.glm_client - INFO - GLM API response received, length: 3777
+2025-10-27 10:33:42,830 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:33:42,830 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:33:43,856 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:34:10,459 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:34:10,460 - services.glm_client - INFO - GLM API response received, length: 3846
+2025-10-27 10:34:10,460 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:34:10,460 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:34:10,460 - main - INFO - [cs.CV] Completed comparison 9/45: 2510.14979v1 vs 2510.14975v1
+2025-10-27 10:34:10,461 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14952v1
+2025-10-27 10:34:10,489 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:34:33,353 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:34:33,354 - services.glm_client - INFO - GLM API response received, length: 3804
+2025-10-27 10:34:33,354 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:34:33,354 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:34:34,382 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:35:01,166 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:35:01,167 - services.glm_client - INFO - GLM API response received, length: 3782
+2025-10-27 10:35:01,167 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:35:01,167 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:35:02,196 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:35:30,731 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:35:30,740 - services.glm_client - INFO - GLM API response received, length: 3906
+2025-10-27 10:35:30,740 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:35:30,740 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:35:30,740 - main - INFO - [cs.CV] Completed comparison 10/45: 2510.14936v1 vs 2510.14952v1
+2025-10-27 10:35:30,741 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14958v1
+2025-10-27 10:35:30,770 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:35:58,892 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:35:58,893 - services.glm_client - INFO - GLM API response received, length: 3859
+2025-10-27 10:35:58,894 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:35:58,894 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:35:59,922 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:36:26,187 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:36:26,189 - services.glm_client - INFO - GLM API response received, length: 3857
+2025-10-27 10:36:26,189 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:36:26,189 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:36:27,214 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:36:51,835 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:36:51,836 - services.glm_client - INFO - GLM API response received, length: 3872
+2025-10-27 10:36:51,837 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:36:51,837 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:36:51,837 - main - INFO - [cs.CV] Completed comparison 11/45: 2510.14936v1 vs 2510.14958v1
+2025-10-27 10:36:51,838 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14976v1
+2025-10-27 10:36:51,863 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:37:13,467 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:37:13,469 - services.glm_client - INFO - GLM API response received, length: 3841
+2025-10-27 10:37:13,469 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:37:13,469 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:37:14,496 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:37:41,099 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:37:41,100 - services.glm_client - INFO - GLM API response received, length: 3919
+2025-10-27 10:37:41,100 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:37:41,100 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:37:42,130 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:38:12,347 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:38:12,355 - services.glm_client - INFO - GLM API response received, length: 3918
+2025-10-27 10:38:12,355 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:38:12,355 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:38:12,355 - main - INFO - [cs.CV] Completed comparison 12/45: 2510.14936v1 vs 2510.14976v1
+2025-10-27 10:38:12,356 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14968v1
+2025-10-27 10:38:12,385 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:38:34,903 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:38:34,904 - services.glm_client - INFO - GLM API response received, length: 3831
+2025-10-27 10:38:34,904 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:38:34,904 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:38:35,932 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:39:00,278 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:39:00,279 - services.glm_client - INFO - GLM API response received, length: 3909
+2025-10-27 10:39:00,279 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:39:00,279 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:39:01,306 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:39:22,586 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:39:22,587 - services.glm_client - INFO - GLM API response received, length: 3900
+2025-10-27 10:39:22,587 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:39:22,587 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:39:22,587 - main - INFO - [cs.CV] Completed comparison 13/45: 2510.14936v1 vs 2510.14968v1
+2025-10-27 10:39:22,592 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14981v1
+2025-10-27 10:39:22,617 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:39:46,040 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:39:46,041 - services.glm_client - INFO - GLM API response received, length: 3913
+2025-10-27 10:39:46,041 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:39:46,042 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:39:47,067 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:40:17,597 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:40:17,598 - services.glm_client - INFO - GLM API response received, length: 4010
+2025-10-27 10:40:17,599 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:40:17,599 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:40:18,625 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:40:47,964 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:40:47,974 - services.glm_client - INFO - GLM API response received, length: 3942
+2025-10-27 10:40:47,974 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:40:47,974 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:40:47,974 - main - INFO - [cs.CV] Completed comparison 14/45: 2510.14936v1 vs 2510.14981v1
+2025-10-27 10:40:47,975 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14955v1
+2025-10-27 10:40:48,003 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:41:14,189 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:41:14,190 - services.glm_client - INFO - GLM API response received, length: 3661
+2025-10-27 10:41:14,191 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:41:14,191 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:41:15,218 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:41:42,525 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:41:42,526 - services.glm_client - INFO - GLM API response received, length: 3661
+2025-10-27 10:41:42,527 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:41:42,527 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:41:43,552 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:42:09,120 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:42:09,121 - services.glm_client - INFO - GLM API response received, length: 3928
+2025-10-27 10:42:09,121 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:42:09,121 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:42:09,121 - main - INFO - [cs.CV] Completed comparison 15/45: 2510.14936v1 vs 2510.14955v1
+2025-10-27 10:42:09,122 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14904v1
+2025-10-27 10:42:09,147 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:42:38,552 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:42:38,553 - services.glm_client - INFO - GLM API response received, length: 4178
+2025-10-27 10:42:38,554 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:42:38,554 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:42:39,579 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:43:04,226 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:43:04,227 - services.glm_client - INFO - GLM API response received, length: 4058
+2025-10-27 10:43:04,227 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:43:04,227 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:43:05,253 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:43:35,654 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:43:35,663 - services.glm_client - INFO - GLM API response received, length: 4012
+2025-10-27 10:43:35,664 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:43:35,664 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:43:35,664 - main - INFO - [cs.CV] Completed comparison 16/45: 2510.14936v1 vs 2510.14904v1
+2025-10-27 10:43:35,665 - agents.pairwise_referee - INFO - Comparing 2510.14936v1 vs 2510.14975v1
+2025-10-27 10:43:35,690 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:44:01,386 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:44:01,387 - services.glm_client - INFO - GLM API response received, length: 3901
+2025-10-27 10:44:01,387 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:44:01,387 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:44:02,413 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:44:29,087 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:44:29,088 - services.glm_client - INFO - GLM API response received, length: 3915
+2025-10-27 10:44:29,088 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:44:29,089 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:44:30,113 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:44:56,596 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:44:56,597 - services.glm_client - INFO - GLM API response received, length: 3920
+2025-10-27 10:44:56,597 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:44:56,597 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:44:56,597 - main - INFO - [cs.CV] Completed comparison 17/45: 2510.14936v1 vs 2510.14975v1
+2025-10-27 10:44:56,598 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14958v1
+2025-10-27 10:44:56,624 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:45:14,591 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:45:14,591 - services.glm_client - INFO - GLM API response received, length: 3479
+2025-10-27 10:45:14,592 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:45:14,592 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:45:15,617 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:45:37,706 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:45:37,707 - services.glm_client - INFO - GLM API response received, length: 3508
+2025-10-27 10:45:37,708 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:45:37,708 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:45:38,733 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:46:00,661 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:46:00,680 - services.glm_client - INFO - GLM API response received, length: 3487
+2025-10-27 10:46:00,681 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:46:00,681 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:46:00,681 - main - INFO - [cs.CV] Completed comparison 18/45: 2510.14952v1 vs 2510.14958v1
+2025-10-27 10:46:00,681 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14976v1
+2025-10-27 10:46:00,707 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:46:21,686 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:46:21,687 - services.glm_client - INFO - GLM API response received, length: 3396
+2025-10-27 10:46:21,688 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:46:21,688 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:46:22,713 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:46:45,245 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:46:45,246 - services.glm_client - INFO - GLM API response received, length: 3422
+2025-10-27 10:46:45,246 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:46:45,247 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:46:46,273 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:47:03,648 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:47:03,649 - services.glm_client - INFO - GLM API response received, length: 3288
+2025-10-27 10:47:03,649 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:47:03,649 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:47:03,649 - main - INFO - [cs.CV] Completed comparison 19/45: 2510.14952v1 vs 2510.14976v1
+2025-10-27 10:47:03,650 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14968v1
+2025-10-27 10:47:03,676 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:47:21,548 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:47:21,549 - services.glm_client - INFO - GLM API response received, length: 3184
+2025-10-27 10:47:21,550 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:47:21,550 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:47:22,581 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:47:36,402 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:47:36,402 - services.glm_client - INFO - GLM API response received, length: 3257
+2025-10-27 10:47:36,403 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:47:36,403 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:47:37,428 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:47:55,192 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:47:55,193 - services.glm_client - INFO - GLM API response received, length: 3175
+2025-10-27 10:47:55,193 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:47:55,193 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:47:55,194 - main - INFO - [cs.CV] Completed comparison 20/45: 2510.14952v1 vs 2510.14968v1
+2025-10-27 10:47:55,194 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14981v1
+2025-10-27 10:47:55,218 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:48:16,874 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:48:16,875 - services.glm_client - INFO - GLM API response received, length: 3569
+2025-10-27 10:48:16,875 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:48:16,875 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:48:17,901 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:48:40,256 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:48:40,257 - services.glm_client - INFO - GLM API response received, length: 3512
+2025-10-27 10:48:40,258 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:48:40,258 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:48:41,283 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:49:00,266 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:49:00,267 - services.glm_client - INFO - GLM API response received, length: 3486
+2025-10-27 10:49:00,267 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:49:00,267 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:49:00,267 - main - INFO - [cs.CV] Completed comparison 21/45: 2510.14952v1 vs 2510.14981v1
+2025-10-27 10:49:00,268 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14955v1
+2025-10-27 10:49:00,292 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:49:14,801 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:49:14,803 - services.glm_client - INFO - GLM API response received, length: 3178
+2025-10-27 10:49:14,803 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:49:14,803 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:49:15,829 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:49:32,223 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:49:32,224 - services.glm_client - INFO - GLM API response received, length: 3178
+2025-10-27 10:49:32,224 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:49:32,224 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:49:33,251 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:49:51,082 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:49:51,083 - services.glm_client - INFO - GLM API response received, length: 3178
+2025-10-27 10:49:51,083 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:49:51,083 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:49:51,083 - main - INFO - [cs.CV] Completed comparison 22/45: 2510.14952v1 vs 2510.14955v1
+2025-10-27 10:49:51,084 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14904v1
+2025-10-27 10:49:51,109 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:50:10,146 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:50:10,147 - services.glm_client - INFO - GLM API response received, length: 3449
+2025-10-27 10:50:10,147 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:50:10,147 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:50:11,174 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:50:30,611 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:50:30,612 - services.glm_client - INFO - GLM API response received, length: 3344
+2025-10-27 10:50:30,612 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:50:30,613 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:50:31,638 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:50:48,532 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:50:48,533 - services.glm_client - INFO - GLM API response received, length: 3366
+2025-10-27 10:50:48,533 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:50:48,533 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:50:48,533 - main - INFO - [cs.CV] Completed comparison 23/45: 2510.14952v1 vs 2510.14904v1
+2025-10-27 10:50:48,534 - agents.pairwise_referee - INFO - Comparing 2510.14952v1 vs 2510.14975v1
+2025-10-27 10:50:48,558 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:51:07,716 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:51:07,716 - services.glm_client - INFO - GLM API response received, length: 3258
+2025-10-27 10:51:07,717 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:51:07,717 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:51:08,742 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:51:30,723 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:51:30,724 - services.glm_client - INFO - GLM API response received, length: 3579
+2025-10-27 10:51:30,725 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:51:30,725 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:51:31,750 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:51:52,600 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:51:52,601 - services.glm_client - INFO - GLM API response received, length: 3544
+2025-10-27 10:51:52,601 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:51:52,601 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:51:52,601 - main - INFO - [cs.CV] Completed comparison 24/45: 2510.14952v1 vs 2510.14975v1
+2025-10-27 10:51:52,602 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14976v1
+2025-10-27 10:51:52,628 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:52:02,253 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:52:02,254 - services.glm_client - INFO - GLM API response received, length: 2256
+2025-10-27 10:52:02,254 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:52:02,254 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:52:03,280 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:52:18,701 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:52:18,702 - services.glm_client - INFO - GLM API response received, length: 2256
+2025-10-27 10:52:18,702 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:52:18,702 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:52:19,734 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:52:34,593 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:52:34,594 - services.glm_client - INFO - GLM API response received, length: 2262
+2025-10-27 10:52:34,594 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:52:34,594 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:52:34,594 - main - INFO - [cs.CV] Completed comparison 25/45: 2510.14958v1 vs 2510.14976v1
+2025-10-27 10:52:34,594 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14968v1
+2025-10-27 10:52:34,619 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:52:53,564 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:52:53,565 - services.glm_client - INFO - GLM API response received, length: 2612
+2025-10-27 10:52:53,565 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:52:53,565 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:52:54,590 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:53:06,201 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:53:06,202 - services.glm_client - INFO - GLM API response received, length: 2276
+2025-10-27 10:53:06,202 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:53:06,202 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:53:07,233 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:53:21,022 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:53:21,023 - services.glm_client - INFO - GLM API response received, length: 2276
+2025-10-27 10:53:21,023 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:53:21,023 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:53:21,023 - main - INFO - [cs.CV] Completed comparison 26/45: 2510.14958v1 vs 2510.14968v1
+2025-10-27 10:53:21,024 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14981v1
+2025-10-27 10:53:21,050 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:53:39,356 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:53:39,357 - services.glm_client - INFO - GLM API response received, length: 2549
+2025-10-27 10:53:39,358 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:53:39,358 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:53:40,384 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:53:53,476 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:53:53,477 - services.glm_client - INFO - GLM API response received, length: 2179
+2025-10-27 10:53:53,478 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:53:53,478 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:53:54,505 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:54:09,212 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:54:09,212 - services.glm_client - INFO - GLM API response received, length: 2573
+2025-10-27 10:54:09,213 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:54:09,213 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:54:09,213 - main - INFO - [cs.CV] Completed comparison 27/45: 2510.14958v1 vs 2510.14981v1
+2025-10-27 10:54:09,213 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14955v1
+2025-10-27 10:54:09,238 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:54:21,910 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:54:21,911 - services.glm_client - INFO - GLM API response received, length: 2248
+2025-10-27 10:54:21,911 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:54:21,911 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:54:22,938 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:54:36,738 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:54:36,739 - services.glm_client - INFO - GLM API response received, length: 2248
+2025-10-27 10:54:36,739 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:54:36,739 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:54:37,765 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:54:52,423 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:54:52,424 - services.glm_client - INFO - GLM API response received, length: 2248
+2025-10-27 10:54:52,424 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:54:52,424 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:54:52,424 - main - INFO - [cs.CV] Completed comparison 28/45: 2510.14958v1 vs 2510.14955v1
+2025-10-27 10:54:52,425 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14904v1
+2025-10-27 10:54:52,451 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:55:09,407 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:55:09,408 - services.glm_client - INFO - GLM API response received, length: 2584
+2025-10-27 10:55:09,408 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:55:09,408 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:55:10,435 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:55:24,003 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:55:24,004 - services.glm_client - INFO - GLM API response received, length: 2576
+2025-10-27 10:55:24,005 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:55:24,005 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:55:25,031 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:55:38,908 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:55:38,909 - services.glm_client - INFO - GLM API response received, length: 2505
+2025-10-27 10:55:38,909 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:55:38,909 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:55:38,909 - main - INFO - [cs.CV] Completed comparison 29/45: 2510.14958v1 vs 2510.14904v1
+2025-10-27 10:55:38,909 - agents.pairwise_referee - INFO - Comparing 2510.14958v1 vs 2510.14975v1
+2025-10-27 10:55:38,937 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:55:50,186 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:55:50,188 - services.glm_client - INFO - GLM API response received, length: 2280
+2025-10-27 10:55:50,188 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:55:50,188 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:55:51,216 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:56:03,911 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:56:03,913 - services.glm_client - INFO - GLM API response received, length: 2266
+2025-10-27 10:56:03,913 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:56:03,913 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:56:04,939 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:56:17,744 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:56:17,745 - services.glm_client - INFO - GLM API response received, length: 2266
+2025-10-27 10:56:17,745 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:56:17,745 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:56:17,745 - main - INFO - [cs.CV] Completed comparison 30/45: 2510.14958v1 vs 2510.14975v1
+2025-10-27 10:56:17,746 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14968v1
+2025-10-27 10:56:17,773 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:56:39,266 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:56:39,267 - services.glm_client - INFO - GLM API response received, length: 3431
+2025-10-27 10:56:39,267 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:56:39,267 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:56:40,296 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:56:59,556 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:56:59,557 - services.glm_client - INFO - GLM API response received, length: 3439
+2025-10-27 10:56:59,558 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:56:59,558 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:57:00,585 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:57:21,545 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:57:21,546 - services.glm_client - INFO - GLM API response received, length: 3442
+2025-10-27 10:57:21,547 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:57:21,547 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:57:21,547 - main - INFO - [cs.CV] Completed comparison 31/45: 2510.14976v1 vs 2510.14968v1
+2025-10-27 10:57:21,547 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14981v1
+2025-10-27 10:57:21,574 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:57:39,451 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:57:39,452 - services.glm_client - INFO - GLM API response received, length: 3622
+2025-10-27 10:57:39,453 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:57:39,453 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:57:40,479 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:58:01,983 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:58:01,984 - services.glm_client - INFO - GLM API response received, length: 3640
+2025-10-27 10:58:01,984 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:58:01,985 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:58:03,017 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:58:21,638 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:58:21,639 - services.glm_client - INFO - GLM API response received, length: 3408
+2025-10-27 10:58:21,640 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:58:21,640 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:58:21,640 - main - INFO - [cs.CV] Completed comparison 32/45: 2510.14976v1 vs 2510.14981v1
+2025-10-27 10:58:21,641 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14955v1
+2025-10-27 10:58:21,668 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:58:37,767 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:58:37,769 - services.glm_client - INFO - GLM API response received, length: 3659
+2025-10-27 10:58:37,769 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:58:37,769 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:58:38,796 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:58:55,615 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:58:55,616 - services.glm_client - INFO - GLM API response received, length: 3302
+2025-10-27 10:58:55,617 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:58:55,617 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:58:56,643 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:59:11,427 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:59:11,428 - services.glm_client - INFO - GLM API response received, length: 3229
+2025-10-27 10:59:11,428 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:59:11,428 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 10:59:11,428 - main - INFO - [cs.CV] Completed comparison 33/45: 2510.14976v1 vs 2510.14955v1
+2025-10-27 10:59:11,429 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14904v1
+2025-10-27 10:59:11,456 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:59:30,168 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:59:30,169 - services.glm_client - INFO - GLM API response received, length: 3501
+2025-10-27 10:59:30,170 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:59:30,170 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 10:59:31,196 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 10:59:51,768 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 10:59:51,769 - services.glm_client - INFO - GLM API response received, length: 3664
+2025-10-27 10:59:51,770 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 10:59:51,770 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 10:59:52,796 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:00:14,023 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:00:14,032 - services.glm_client - INFO - GLM API response received, length: 3213
+2025-10-27 11:00:14,033 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:00:14,033 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:00:14,034 - main - INFO - [cs.CV] Completed comparison 34/45: 2510.14976v1 vs 2510.14904v1
+2025-10-27 11:00:14,034 - agents.pairwise_referee - INFO - Comparing 2510.14976v1 vs 2510.14975v1
+2025-10-27 11:00:14,059 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:00:33,395 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:00:33,396 - services.glm_client - INFO - GLM API response received, length: 3470
+2025-10-27 11:00:33,396 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:00:33,396 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:00:34,422 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:00:54,679 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:00:54,680 - services.glm_client - INFO - GLM API response received, length: 3517
+2025-10-27 11:00:54,680 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:00:54,680 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:00:55,706 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:01:13,317 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:01:13,318 - services.glm_client - INFO - GLM API response received, length: 3233
+2025-10-27 11:01:13,318 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:01:13,318 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:01:13,318 - main - INFO - [cs.CV] Completed comparison 35/45: 2510.14976v1 vs 2510.14975v1
+2025-10-27 11:01:13,319 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14981v1
+2025-10-27 11:01:13,344 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:01:31,375 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:01:31,376 - services.glm_client - INFO - GLM API response received, length: 3312
+2025-10-27 11:01:31,377 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:01:31,377 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:01:32,401 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:01:53,185 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:01:53,186 - services.glm_client - INFO - GLM API response received, length: 3344
+2025-10-27 11:01:53,186 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:01:53,186 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:01:54,211 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:02:15,294 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:02:15,301 - services.glm_client - INFO - GLM API response received, length: 3335
+2025-10-27 11:02:15,301 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:02:15,301 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:02:15,301 - main - INFO - [cs.CV] Completed comparison 36/45: 2510.14968v1 vs 2510.14981v1
+2025-10-27 11:02:15,302 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14955v1
+2025-10-27 11:02:15,328 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:02:35,932 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:02:35,933 - services.glm_client - INFO - GLM API response received, length: 3226
+2025-10-27 11:02:35,933 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:02:35,933 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:02:36,960 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:02:58,414 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:02:58,415 - services.glm_client - INFO - GLM API response received, length: 3578
+2025-10-27 11:02:58,415 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:02:58,415 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:02:59,441 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:03:20,287 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:03:20,288 - services.glm_client - INFO - GLM API response received, length: 3566
+2025-10-27 11:03:20,288 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:03:20,288 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:03:20,288 - main - INFO - [cs.CV] Completed comparison 37/45: 2510.14968v1 vs 2510.14955v1
+2025-10-27 11:03:20,289 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14904v1
+2025-10-27 11:03:20,314 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:03:40,714 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:03:40,715 - services.glm_client - INFO - GLM API response received, length: 3264
+2025-10-27 11:03:40,715 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:03:40,716 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:03:41,741 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:04:07,890 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:04:07,891 - services.glm_client - INFO - GLM API response received, length: 3489
+2025-10-27 11:04:07,891 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:04:07,891 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:04:08,917 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:04:28,122 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:04:28,130 - services.glm_client - INFO - GLM API response received, length: 3189
+2025-10-27 11:04:28,130 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:04:28,130 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:04:28,130 - main - INFO - [cs.CV] Completed comparison 38/45: 2510.14968v1 vs 2510.14904v1
+2025-10-27 11:04:28,131 - agents.pairwise_referee - INFO - Comparing 2510.14968v1 vs 2510.14975v1
+2025-10-27 11:04:28,156 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:04:46,468 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:04:46,469 - services.glm_client - INFO - GLM API response received, length: 3508
+2025-10-27 11:04:46,469 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:04:46,469 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:04:47,494 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:05:06,228 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:05:06,229 - services.glm_client - INFO - GLM API response received, length: 3361
+2025-10-27 11:05:06,229 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:05:06,229 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:05:07,256 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:05:32,859 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:05:32,861 - services.glm_client - INFO - GLM API response received, length: 3350
+2025-10-27 11:05:32,861 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:05:32,861 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:05:32,861 - main - INFO - [cs.CV] Completed comparison 39/45: 2510.14968v1 vs 2510.14975v1
+2025-10-27 11:05:32,862 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14955v1
+2025-10-27 11:05:32,887 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:05:58,115 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:05:58,116 - services.glm_client - INFO - GLM API response received, length: 3792
+2025-10-27 11:05:58,117 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:05:58,117 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:05:59,142 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:06:24,678 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:06:24,679 - services.glm_client - INFO - GLM API response received, length: 3822
+2025-10-27 11:06:24,679 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:06:24,679 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:06:25,707 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:06:50,247 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:06:50,255 - services.glm_client - INFO - GLM API response received, length: 3795
+2025-10-27 11:06:50,255 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:06:50,255 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:06:50,256 - main - INFO - [cs.CV] Completed comparison 40/45: 2510.14981v1 vs 2510.14955v1
+2025-10-27 11:06:50,257 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14904v1
+2025-10-27 11:06:50,283 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:07:11,930 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:07:11,931 - services.glm_client - INFO - GLM API response received, length: 3836
+2025-10-27 11:07:11,932 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:07:11,932 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:07:12,967 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:07:34,427 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:07:34,430 - services.glm_client - INFO - GLM API response received, length: 3779
+2025-10-27 11:07:34,430 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:07:34,431 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:07:35,462 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:08:02,288 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:08:02,295 - services.glm_client - INFO - GLM API response received, length: 3807
+2025-10-27 11:08:02,295 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:08:02,295 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:08:02,295 - main - INFO - [cs.CV] Completed comparison 41/45: 2510.14981v1 vs 2510.14904v1
+2025-10-27 11:08:02,296 - agents.pairwise_referee - INFO - Comparing 2510.14981v1 vs 2510.14975v1
+2025-10-27 11:08:02,327 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:08:28,352 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:08:28,359 - services.glm_client - INFO - GLM API response received, length: 3541
+2025-10-27 11:08:28,359 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:08:28,359 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:08:29,386 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:08:50,243 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:08:50,244 - services.glm_client - INFO - GLM API response received, length: 3841
+2025-10-27 11:08:50,244 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:08:50,244 - agents.pairwise_referee - WARNING - Invalid response on attempt 2, retrying...
+2025-10-27 11:08:51,272 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:09:13,304 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:09:13,316 - services.glm_client - INFO - GLM API response received, length: 3539
+2025-10-27 11:09:13,316 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:09:13,316 - agents.pairwise_referee - ERROR - All attempts failed, using default comparison
+2025-10-27 11:09:13,316 - main - INFO - [cs.CV] Completed comparison 42/45: 2510.14981v1 vs 2510.14975v1
+2025-10-27 11:09:13,317 - agents.pairwise_referee - INFO - Comparing 2510.14955v1 vs 2510.14904v1
+2025-10-27 11:09:13,353 - services.glm_client - INFO - Calling GLM API with model glm-4-plus
+2025-10-27 11:09:35,174 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2025-10-27 11:09:35,175 - services.glm_client - INFO - GLM API response received, length: 3278
+2025-10-27 11:09:35,175 - agents.pairwise_referee - WARNING - Invalid winner: None
+2025-10-27 11:09:35,175 - agents.pairwise_referee - WARNING - Invalid response on attempt 1, retrying...
+2025-10-27 11:09:36,202 - services.glm_client - INFO - Calling GLM API with model glm-4-plus

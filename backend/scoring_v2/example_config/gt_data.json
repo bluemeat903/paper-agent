@@ -1,0 +1,39 @@
+[
+  {
+    "comment": "GT数据用于校准参数。每个子类至少需要3-5篇。",
+    "id": "2510.12345v1",
+    "rank": 1,
+    "category": "cs.CV",
+    "reason": "架构创新，Native-RoPE原语"
+  },
+  {
+    "id": "2510.12346v1",
+    "rank": 2,
+    "category": "cs.CV",
+    "reason": "对齐范式创新，DPO with real videos"
+  },
+  {
+    "id": "2510.12347v1",
+    "rank": 1,
+    "category": "cs.CL",
+    "reason": "推理范式创新，测试时标定"
+  },
+  {
+    "id": "2510.12348v1",
+    "rank": 1,
+    "category": "math.PR",
+    "reason": "严格证明，充分必要条件"
+  },
+  {
+    "id": "2510.12349v1",
+    "rank": 1,
+    "category": "quant-ph",
+    "reason": "界限逼近，鲁棒性验证"
+  },
+  {
+    "id": "2510.12350v1",
+    "rank": 1,
+    "category": "cs.SE",
+    "reason": "规模化实证，生产适配"
+  }
+]

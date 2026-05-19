@@ -1,0 +1,1394 @@
+{
+  "2510.14979v1.pdf": {
+    "score": 100,
+    "detail": {
+      "total_score": 100,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出创新方法解决关键问题并通过实验验证有效性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14979v1",
+      "category": "cs.CV",
+      "calibration_rank": 1,
+      "gap_enforced": false,
+      "is_calibration": true
+    }
+  },
+  "2510.14955v1.pdf": {
+    "score": 94,
+    "detail": {
+      "total_score": 94,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 90,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "在该领域提供新视角并展示显著性能提升成果",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14955v1",
+      "category": "cs.CV",
+      "calibration_rank": 2,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14958v1.pdf": {
+    "score": 89,
+    "detail": {
+      "total_score": 89,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "结合理论分析与实践验证提供可靠解决方案",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14958v1",
+      "category": "cs.CV",
+      "calibration_rank": 3,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14981v1.pdf": {
+    "score": 83,
+    "detail": {
+      "total_score": 83,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 60,
+      "responsibility_fairness_score": 60,
+      "summary": "通过系统化方法推进技术边界取得重要进展",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14981v1",
+      "category": "cs.CV",
+      "calibration_rank": 4,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14949v1.pdf": {
+    "score": 78,
+    "detail": {
+      "total_score": 78,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "针对核心挑战设计新颖框架并验证其优越性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14949v1",
+      "category": "cs.CV",
+      "calibration_rank": 5,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14904v1.pdf": {
+    "score": 72,
+    "detail": {
+      "total_score": 72,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出有效技术方案解决领域核心问题",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14904v1",
+      "category": "cs.CV",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14968v1.pdf": {
+    "score": 67,
+    "detail": {
+      "total_score": 67,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 90,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14968v1",
+      "category": "cs.CV",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14975v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 90,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14975v1",
+      "category": "cs.CV",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14952v1.pdf": {
+    "score": 73,
+    "detail": {
+      "total_score": 73,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14952v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14976v1.pdf": {
+    "score": 50,
+    "detail": {
+      "total_score": 50,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 60,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CV领域进行评分。",
+      "paper_id": "2510.14976v1",
+      "category": "cs.CV",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14284v1.pdf": {
+    "score": 100,
+    "detail": {
+      "total_score": 100,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出创新方法解决关键问题并通过实验验证有效性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14284v1",
+      "category": "math.PR",
+      "calibration_rank": 1,
+      "gap_enforced": false,
+      "is_calibration": true
+    }
+  },
+  "2510.14055v1.pdf": {
+    "score": 94,
+    "detail": {
+      "total_score": 94,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "通过系统化方法推进技术边界取得重要进展",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14055v1",
+      "category": "math.PR",
+      "calibration_rank": 3,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14798v1.pdf": {
+    "score": 89,
+    "detail": {
+      "total_score": 89,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "在该领域提供新视角并展示显著性能提升成果",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14798v1",
+      "category": "math.PR",
+      "calibration_rank": 2,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.13683v1.pdf": {
+    "score": 83,
+    "detail": {
+      "total_score": 83,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "针对核心挑战设计新颖框架并验证其优越性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.13683v1",
+      "category": "math.PR",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14659v1.pdf": {
+    "score": 78,
+    "detail": {
+      "total_score": 78,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "结合理论分析与实践验证提供可靠解决方案",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14659v1",
+      "category": "math.PR",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.13733v1.pdf": {
+    "score": 72,
+    "detail": {
+      "total_score": 72,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.13733v1",
+      "category": "math.PR",
+      "calibration_rank": 6,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14786v1.pdf": {
+    "score": 67,
+    "detail": {
+      "total_score": 67,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出有效技术方案解决领域核心问题",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14786v1",
+      "category": "math.PR",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14734v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14734v1",
+      "category": "math.PR",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14410v1.pdf": {
+    "score": 56,
+    "detail": {
+      "total_score": 56,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 40,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14410v1",
+      "category": "math.PR",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14153v1.pdf": {
+    "score": 50,
+    "detail": {
+      "total_score": 50,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 70,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在math.PR领域进行评分。",
+      "paper_id": "2510.14153v1",
+      "category": "math.PR",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14739v1.pdf": {
+    "score": 100,
+    "detail": {
+      "total_score": 100,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 70,
+      "summary": "提出创新方法解决关键问题并通过实验验证有效性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14739v1",
+      "category": "quant-ph",
+      "calibration_rank": 1,
+      "gap_enforced": false,
+      "is_calibration": true
+    }
+  },
+  "2510.14744v1.pdf": {
+    "score": 94,
+    "detail": {
+      "total_score": 94,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "在该领域提供新视角并展示显著性能提升成果",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14744v1",
+      "category": "quant-ph",
+      "calibration_rank": 2,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14811v1.pdf": {
+    "score": 89,
+    "detail": {
+      "total_score": 89,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "结合理论分析与实践验证提供可靠解决方案",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14811v1",
+      "category": "quant-ph",
+      "calibration_rank": 3,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14912v1.pdf": {
+    "score": 83,
+    "detail": {
+      "total_score": 83,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "通过系统化方法推进技术边界取得重要进展",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14912v1",
+      "category": "quant-ph",
+      "calibration_rank": 3,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14755v1.pdf": {
+    "score": 78,
+    "detail": {
+      "total_score": 78,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "针对核心挑战设计新颖框架并验证其优越性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14755v1",
+      "category": "quant-ph",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14813v1.pdf": {
+    "score": 72,
+    "detail": {
+      "total_score": 72,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "提出有效技术方案解决领域核心问题",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14813v1",
+      "category": "quant-ph",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14740v1.pdf": {
+    "score": 67,
+    "detail": {
+      "total_score": 67,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14740v1",
+      "category": "quant-ph",
+      "calibration_rank": 7,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14761v1.pdf": {
+    "score": 61,
+    "detail": {
+      "total_score": 61,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 50,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14761v1",
+      "category": "quant-ph",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14679v1.pdf": {
+    "score": 56,
+    "detail": {
+      "total_score": 56,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14679v1",
+      "category": "quant-ph",
+      "calibration_rank": 9,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14971v1.pdf": {
+    "score": 50,
+    "detail": {
+      "total_score": 50,
+      "architecture_primitive_score": 70,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 60,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 40,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在quant-ph领域进行评分。",
+      "paper_id": "2510.14971v1",
+      "category": "quant-ph",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14036v1.pdf": {
+    "score": 100,
+    "detail": {
+      "total_score": 100,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 90,
+      "summary": "提出创新方法解决关键问题并通过实验验证有效性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14036v1",
+      "category": "cs.SE",
+      "calibration_rank": 1,
+      "gap_enforced": false,
+      "is_calibration": true
+    }
+  },
+  "2510.14279v1.pdf": {
+    "score": 91,
+    "detail": {
+      "total_score": 91,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "在该领域提供新视角并展示显著性能提升成果",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14279v1",
+      "category": "cs.SE",
+      "calibration_rank": 3,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14635v1.pdf": {
+    "score": 64,
+    "detail": {
+      "total_score": 64,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "结合理论分析与实践验证提供可靠解决方案",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14635v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.13697v1.pdf": {
+    "score": 86,
+    "detail": {
+      "total_score": 86,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "提出有效技术方案解决领域核心问题",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.13697v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14928v1.pdf": {
+    "score": 95,
+    "detail": {
+      "total_score": 95,
+      "architecture_primitive_score": 60,
+      "alignment_posttrain_score": 50,
+      "reasoning_method_score": 70,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 50,
+      "summary": "通过系统化方法推进技术边界取得重要进展",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14928v1",
+      "category": "cs.SE",
+      "calibration_rank": 2,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14341v1.pdf": {
+    "score": 55,
+    "detail": {
+      "total_score": 55,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "针对核心挑战设计新颖框架并验证其优越性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14341v1",
+      "category": "cs.SE",
+      "calibration_rank": 7,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14480v1.pdf": {
+    "score": 68,
+    "detail": {
+      "total_score": 68,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14480v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14972v1.pdf": {
+    "score": 82,
+    "detail": {
+      "total_score": 82,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14972v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14384v1.pdf": {
+    "score": 77,
+    "detail": {
+      "total_score": 77,
+      "architecture_primitive_score": 60,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 90,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 70,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14384v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14625v1.pdf": {
+    "score": 50,
+    "detail": {
+      "total_score": 50,
+      "architecture_primitive_score": 50,
+      "alignment_posttrain_score": 40,
+      "reasoning_method_score": 60,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 60,
+      "responsibility_fairness_score": 50,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.SE领域进行评分。",
+      "paper_id": "2510.14625v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14901v1.pdf": {
+    "score": 100,
+    "detail": {
+      "total_score": 100,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "提出创新方法解决关键问题并通过实验验证有效性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14901v1",
+      "category": "cs.CL",
+      "calibration_rank": 1,
+      "gap_enforced": false,
+      "is_calibration": true
+    }
+  },
+  "2510.14913v1.pdf": {
+    "score": 93,
+    "detail": {
+      "total_score": 93,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 80,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 60,
+      "summary": "在该领域提供新视角并展示显著性能提升成果",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14913v1",
+      "category": "cs.CL",
+      "calibration_rank": 2,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14943v1.pdf": {
+    "score": 86,
+    "detail": {
+      "total_score": 86,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 80,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "通过系统化方法推进技术边界取得重要进展",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀",
+        "证据力度与可复现性表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间"
+      ],
+      "recommendation": "推荐",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14943v1",
+      "category": "cs.CL",
+      "calibration_rank": 3,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  },
+  "2510.14967v1.pdf": {
+    "score": 79,
+    "detail": {
+      "total_score": 79,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "结合理论分析与实践验证提供可靠解决方案",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14967v1",
+      "category": "cs.CL",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14919v1.pdf": {
+    "score": 59,
+    "detail": {
+      "total_score": 59,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 90,
+      "responsibility_fairness_score": 70,
+      "summary": "提出有效技术方案解决领域核心问题",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14919v1",
+      "category": "cs.SE",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14961v1.pdf": {
+    "score": 71,
+    "detail": {
+      "total_score": 71,
+      "architecture_primitive_score": 90,
+      "alignment_posttrain_score": 60,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 70,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 60,
+      "summary": "针对核心挑战设计新颖框架并验证其优越性",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14961v1",
+      "category": "cs.CL",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14925v1.pdf": {
+    "score": 50,
+    "detail": {
+      "total_score": 50,
+      "architecture_primitive_score": 60,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 80,
+      "engineering_practicality_score": 50,
+      "evidence_repro_score": 70,
+      "responsibility_fairness_score": 60,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14925v1",
+      "category": "cs.CL",
+      "calibration_rank": null,
+      "gap_enforced": true,
+      "is_calibration": false
+    }
+  },
+  "2510.14936v1.pdf": {
+    "score": 57,
+    "detail": {
+      "total_score": 57,
+      "architecture_primitive_score": 80,
+      "alignment_posttrain_score": 70,
+      "reasoning_method_score": 90,
+      "engineering_practicality_score": 60,
+      "evidence_repro_score": 80,
+      "responsibility_fairness_score": 70,
+      "summary": "在特定场景展示方法的实用价值",
+      "strengths": [
+        "体系结构/原语创新表现优秀",
+        "推理范式与方法学表现优秀",
+        "工程可用性/无训练落地表现优秀"
+      ],
+      "weaknesses": [
+        "部分维度有提升空间",
+        "可进一步增强实用价值"
+      ],
+      "recommendation": "考虑",
+      "reasoning": "论文在cs.CL领域进行评分。",
+      "paper_id": "2510.14936v1",
+      "category": "cs.CL",
+      "calibration_rank": 8,
+      "gap_enforced": true,
+      "is_calibration": true
+    }
+  }
+}

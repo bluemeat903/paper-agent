@@ -1,0 +1,102 @@
+{
+  "dimension_defs": [
+    {
+      "name": "theoretical_innovation",
+      "description": "理论创新性的定义",
+      "weight_hint": 0.3
+    },
+    {
+      "name": "efficiency_improvement",
+      "description": "效率提升的定义",
+      "weight_hint": 0.25
+    },
+    {
+      "name": "performance_boost",
+      "description": "性能提升的定义",
+      "weight_hint": 0.2
+    },
+    {
+      "name": "methodological_sophistication",
+      "description": "方法学复杂性的定义",
+      "weight_hint": 0.15
+    },
+    {
+      "name": "evidence_clarity",
+      "description": "证据清晰度的定义",
+      "weight_hint": 0.1
+    },
+    {
+      "name": "practical_applicability",
+      "description": "实际应用性的定义",
+      "weight_hint": 0.1
+    }
+  ],
+  "priority": [
+    "theoretical_innovation",
+    "efficiency_improvement",
+    "performance_boost",
+    "methodological_sophistication",
+    "evidence_clarity",
+    "practical_applicability"
+  ],
+  "positive_evidence_patterns": {
+    "theoretical_innovation": [
+      "提出新的理论模型或推导",
+      "揭示新的概念或原理",
+      "对现有理论进行扩展或修正"
+    ],
+    "efficiency_improvement": [
+      "显著降低计算复杂度",
+      "减少资源消耗",
+      "提高处理速度"
+    ],
+    "performance_boost": [
+      "实验结果显著优于现有方法",
+      "提供性能提升的量化数据",
+      "在多个任务上展示性能提升"
+    ],
+    "methodological_sophistication": [
+      "采用复杂的方法或算法",
+      "设计新颖的实验或评估方法",
+      "提出系统化的方法论"
+    ],
+    "evidence_clarity": [
+      "提供详细的实验设置和结果",
+      "进行消融实验验证",
+      "使用公开的基准测试"
+    ],
+    "practical_applicability": [
+      "提出可实际部署的方法",
+      "提供开源代码或数据集",
+      "讨论实际应用场景"
+    ]
+  },
+  "negative_patterns": {
+    "theoretical_innovation": [
+      "缺乏理论贡献",
+      "未提供新的理论模型或推导"
+    ],
+    "efficiency_improvement": [
+      "效率提升不明显",
+      "资源消耗高"
+    ],
+    "performance_boost": [
+      "性能提升有限",
+      "缺乏性能提升的量化数据"
+    ],
+    "methodological_sophistication": [
+      "方法简单，缺乏创新",
+      "实验设计不严谨"
+    ],
+    "evidence_clarity": [
+      "实验设置不详细",
+      "缺乏消融实验",
+      "未使用公开基准测试"
+    ],
+    "practical_applicability": [
+      "不可实际部署",
+      "无开源代码或数据集",
+      "未讨论实际应用场景"
+    ]
+  }
+}
